@@ -45,8 +45,8 @@ function SectionTable({ table }: SectionTableProps) {
         <tbody>
           {table.rows.map((row, index) => (
             <tr key={index}>
-              {table.columns.map((column) => (
-                <td key={column}>{row[column] ?? ""}</td>
+              {table.columns.map((column, cellIndex) => (
+                <td key={column}>{row.cells[cellIndex] ?? ""}</td>
               ))}
             </tr>
           ))}

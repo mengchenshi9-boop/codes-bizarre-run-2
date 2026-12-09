@@ -19,34 +19,24 @@
     {
       "id": "answer",
       "title": "What works today",
-      "body": "A code is only useful on the day you paste it, so every entry on this page carries a status and a date, not just a list. Copy a working code, redeem codes in-game, and if Roblox rejects one marked working, that is exactly the kind of conflict this page exists to catch.",
-      "items": [
-        {
-          "title": "Working",
-          "body": "Redeemable right now. Tap to copy and paste it into the game's code box."
-        },
-        {
-          "title": "Disputed",
-          "body": "Sources disagree. Worth one try; it may already be dead."
-        },
-        {
-          "title": "Expired",
-          "body": "Stopped giving rewards. Kept listed so an expired code never gets confused with a working one."
-        }
-      ]
+      "body": "A code is only useful on the day you paste it, so every row on the board carries a status stamp and a date, not just a string. Today the dataset holds 21 codes: 2 working (UPDATE4 and 400KLIKES), 10 the sources disagree about, and 9 expired. Type in the search field, tap a filter chip — All, Working, Disputed or Expired — and the slips re-slice in place; a working code copies with one tap into Roblox."
     },
     {
       "id": "active-codes",
       "title": "Today's code table",
-      "body": "Every row shows the code, its current status, what each source claims, and the date of the newest claim. Rows go stale fast in a Roblox code game, so the checked date is part of the data, not fine print.",
+      "body": "The board renders every code as a slip: the code string, its reward text, a dated status stamp, what each source claims (both claims shown, side by side, for disputed codes) and the date of the newest claim. The search field narrows by code string and the three status filter chips cut the board down to one status, so you only scan what you came for. Rows go stale fast in a Roblox code game, so the checked date is part of the data, not fine print.",
       "items": [
         {
-          "title": "Status filters",
-          "body": "Filter the table to working, disputed or expired so you only scan what you came for."
+          "title": "Search and filters",
+          "body": "Type any part of a code — \"400K\" — and only matching slips stay; a filter chip cuts the board to Working, Disputed or Expired."
         },
         {
           "title": "One-tap copy",
-          "body": "A working code copies with one tap, no account needed."
+          "body": "A working code copies with one tap, no account needed, and the button flips to Copied to confirm it."
+        },
+        {
+          "title": "Disputed rows expand",
+          "body": "Where sources disagree, a disputed slip opens to show both claims, dated, so you can judge for yourself instead of trusting either site."
         }
       ],
       "table": {
@@ -128,7 +118,7 @@
     {
       "id": "how-we-check",
       "title": "How codes are checked",
-      "body": "This site reads the major code pages for A Bizarre Run and records what each one claims, with the date it was read. When two sources disagree about the same code, the code is marked disputed and both claims are kept on record, neither silently dropped.",
+      "body": "This site reads the major code pages for A Bizarre Run and records what each one claims, with the date it was read. When two sources disagree about the same code, the code is marked disputed and both claims are kept on record in the slip, neither silently dropped. Nothing here refreshes on a schedule: the date beside each row is the last time that claim was read.",
       "table": {
         "caption": "The code pages this site reads, what each claimed, and when it was read.",
         "columns": [
@@ -181,7 +171,7 @@
     {
       "id": "rewards",
       "title": "What codes give",
-      "body": "Codes in A Bizarre Run drop in-game cash, Arrows, Rokas and Spin Tickets. A Shiny Arrow is the rarer pull of the two arrow types, so arrow codes are the ones worth pasting first. The game takes its world from JoJo's Steel Ball Run, which is where names like Roka come from.",
+      "body": "Every slip on the board names what the code gives. Codes in A Bizarre Run drop in-game cash, Arrows, Rokas and Spin Tickets. A Shiny Arrow is the rarer pull of the two arrow types, so arrow codes are the ones worth pasting first. The game takes its world from JoJo's Steel Ball Run, which is where names like Roka come from.",
       "items": [
         {
           "title": "Milestone codes",
@@ -196,7 +186,7 @@
     {
       "id": "expired-codes",
       "title": "Expired codes",
-      "body": "An expired code either never worked, was typo'd, or stopped paying out after its event ended. Roblox game codes almost never come back, so a code marked expired here is not worth a retry — the table keeps it visible only so you know why a paste fails.",
+      "body": "The dataset keeps 9 expired codes listed, dimmed and without copy buttons, so a dead code never sits next to a live one. An expired code either never worked, was typo'd, or stopped paying out after its event ended. Roblox game codes almost never come back, so a code marked expired here is not worth a retry.",
       "items": [
         {
           "title": "Why a working code fails",
@@ -204,7 +194,7 @@
         },
         {
           "title": "Case matters",
-          "body": "Roblox code boxes are exact: paste rather than retype, or a valid code reads as invalid."
+          "body": "Roblox code boxes are exact: paste rather than retype, or a valid code reads as invalid. The copy button hands the exact string to your clipboard."
         }
       ]
     }
@@ -212,19 +202,19 @@
   "faq": [
     {
       "question": "How do I redeem codes in A Bizarre Run?",
-      "answer": "Open A Bizarre Run in Roblox, look for the codes or redeem option in the game's menu, tap or click it, then paste a code from the table above into the box and confirm. Paste rather than type: the box is case-sensitive and a mistyped code reads as invalid. Rewards land in your inventory immediately."
+      "answer": "Open A Bizarre Run in Roblox, look for the codes or redeem option in the game's menu, tap or click it, then paste a code from the board above into the box and confirm. Tap a working code's copy button to put the exact string on your clipboard: the box is case-sensitive and a mistyped code reads as invalid. Rewards land in your inventory immediately."
     },
     {
       "question": "Why do other sites list different working codes?",
-      "answer": "Because they check on different days and update at different speeds. On 8 December 2026 Bloxdaily confirmed only 2 codes working, while RoCodes, checked 9 December, claimed all 21 work. This page shows each code's per-source claims with dates, and marks codes the sources disagree on as disputed rather than adopting the newest source's claim."
+      "answer": "Because they check on different days and update at different speeds. On 8 December 2026 Bloxdaily confirmed only 2 codes working, while RoCodes, checked 9 December, claimed all 21 work. The board shows each code's per-source claims with dates, and marks codes the sources disagree on as disputed rather than adopting the newest source's claim."
     },
     {
       "question": "When do new A Bizarre Run codes drop?",
-      "answer": "No fixed schedule. Codes arrive with game updates, like UPDATE4, or when the game hits a milestone, like 400KLIKES. After a big update or a like-count milestone is the time to check this page again."
+      "answer": "No fixed schedule. Codes arrive with game updates, like UPDATE4, or when the game hits a milestone, like 400KLIKES. After a big update or a like-count milestone is the time to check the board again."
     },
     {
       "question": "Do expired codes ever come back?",
-      "answer": "Almost never. A Bizarre Run codes are tied to an update or an event, and once that ends the code stops paying out for good. That is why expired codes stay listed with their own status: it tells you a failed paste is dead, not a typo."
+      "answer": "Almost never. A Bizarre Run codes are tied to an update or an event, and once that ends the code stops paying out for good. That is why expired codes stay listed with their own stamp: it tells you a failed paste is dead, not a typo."
     },
     {
       "question": "Is this site affiliated with the game or its developers?",
