@@ -110,8 +110,52 @@ export function cacheControlFor(pathname, status) {
   return (status === 200 || status === 304) && (pathname.startsWith("/_next/static/") || pathname.startsWith("/__shipsite/static/")) ? "public, max-age=31536000, immutable" : null;
 }
 
+// Simple per-visitor rate limit for POST /api/_site/contact. Kept in the
+// isolate's memory: it resets on redeploy and is not shared across
+// colos, which is fine for an abuse brake, not for accounting.
+const contactRate = new Map();
+function contactAllowed(ip) {
+  const now = Date.now();
+  const windowMs = 10 * 60 * 1000;
+  let entry = contactRate.get(ip);
+  if (!entry || now - entry.start > windowMs) { entry = { start: now, count: 0 }; contactRate.set(ip, entry); }
+  entry.count += 1;
+  if (contactRate.size > 5000) contactRate.clear();
+  return entry.count <= 5;
+}
+
+const json = (body, status) => new Response(JSON.stringify(body), { status, headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store" } });
+
+// The contact form's endpoint. Stores the message in D1 and answers a
+// short JSON the page's status line reads; nothing is ever rendered raw.
+export async function handleContact(request, env) {
+  if (request.method !== "POST") return json({ ok: false, error: "method_not_allowed" }, 405);
+  if (!env.DB) return json({ ok: false, error: "db_unavailable" }, 503);
+  const ip = request.headers.get("CF-Connecting-IP") ?? "unknown";
+  if (!contactAllowed(ip)) return json({ ok: false, error: "too_many_requests" }, 429);
+  let body;
+  try { body = await request.json(); } catch { return json({ ok: false, error: "bad_json" }, 400); }
+  const email = String(body?.email ?? "").trim();
+  const message = String(body?.message ?? "").trim();
+  if (!email || email.length > 254 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return json({ ok: false, error: "invalid_email" }, 400);
+  if (!message || message.length > 5000) return json({ ok: false, error: "invalid_message" }, 400);
+  const payload = JSON.stringify({ email, message, userAgent: (request.headers.get("User-Agent") ?? "").slice(0, 300) });
+  await env.DB.prepare("INSERT INTO shipsite_contact_messages (id, path, payload, created_at) VALUES (?, ?, ?, ?)")
+    .bind(crypto.randomUUID(), new URL(request.url).pathname, payload, new Date().toISOString())
+    .run();
+  return json({ ok: true });
+}
+
 export default {
   async fetch(request, env) {
+    if (new URL(request.url).pathname === "/api/_site/contact") {
+      try {
+        return await handleContact(request, env);
+      } catch (error) {
+        console.warn(`contact-store-failed: ${error?.message ?? error}`);
+        return json({ ok: false, error: "store_failed" }, 500);
+      }
+    }
     const secureUrl = httpsRedirectFor(request.url);
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
     const response = await env.ASSETS.fetch(request);

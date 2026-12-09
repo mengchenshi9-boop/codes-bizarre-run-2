@@ -3,6 +3,31 @@ import { formatDate } from "@/lib/codes-data";
 
 export { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 
+/** Frozen copy prose may carry markdown-style links: render them as real
+ * anchors instead of printing the raw bracket text. */
+export function Prose({ text }: { text: string }) {
+  const parts = text.split(/(\[[^\]]+\]\([^)]+\))/g);
+  return (
+    <>
+      {parts.map((part, index) => {
+        const match = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
+        if (!match) return <span key={index}>{part}</span>;
+        const external = /^https?:/.test(match[2]);
+        const href = external || match[2].startsWith("#") ? match[2] : `#${match[2]}`;
+        return (
+          <a
+            key={index}
+            href={href}
+            {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+          >
+            {match[1]}
+          </a>
+        );
+      })}
+    </>
+  );
+}
+
 type SectionTableProps = { table: PageTable };
 
 function SectionTable({ table }: SectionTableProps) {
@@ -37,23 +62,37 @@ export function DocSection({ section, headingLevel }: { section: PageSection; he
   const Heading = headingLevel === 2 ? "h2" : "h3";
   const paragraphs = (section.body ?? "").split(/\n\n+/).filter(Boolean);
   return (
-    <section className="doc-section" aria-labelledby={`section-${section.id}`}>
+    <section id={section.id} className="doc-section" aria-labelledby={`section-${section.id}`}>
       <Heading id={`section-${section.id}`}>{section.title}</Heading>
       {paragraphs.map((paragraph, index) => (
-        <p key={index}>{paragraph}</p>
+        <p key={index}><Prose text={paragraph} /></p>
       ))}
       {section.items?.length ? (
         <ul className="doc-list">
-          {section.items.map((item, index) => (
-            <li key={index}>{item}</li>
-          ))}
+          {section.items.map((item, index) =>
+            typeof item === "string" ? (
+              <li key={index}><Prose text={item} /></li>
+            ) : (
+              <li key={index}>
+                <strong className="doc-item-title">{item.title}</strong>
+                <p><Prose text={item.body} /></p>
+              </li>
+            ),
+          )}
         </ul>
       ) : null}
       {section.steps?.length ? (
         <ol className="doc-list">
-          {section.steps.map((step, index) => (
-            <li key={index}>{step}</li>
-          ))}
+          {section.steps.map((step, index) =>
+            typeof step === "string" ? (
+              <li key={index}><Prose text={step} /></li>
+            ) : (
+              <li key={index}>
+                <strong className="doc-item-title">{step.title}</strong>
+                <p><Prose text={step.body} /></p>
+              </li>
+            ),
+          )}
         </ol>
       ) : null}
       {section.table ? <SectionTable table={section.table} /> : null}

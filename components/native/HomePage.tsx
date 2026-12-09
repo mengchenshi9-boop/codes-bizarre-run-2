@@ -2,7 +2,7 @@ import { siteConfig } from "@/lib/site-config";
 import type { NativeRouteProps } from "./registry";
 import CodesExplorer from "./CodesExplorer";
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
-import { DocSection, sectionAnchorId } from "@/components/site/DocParts";
+import { DocSection, sectionAnchorId, Prose } from "@/components/site/DocParts";
 import { uiStringsFor } from "@/lib/ui-strings";
 
 /** The home page: the code board first, its proof and answers below. */
@@ -14,11 +14,11 @@ export default function HomePage({ content }: NativeRouteProps) {
   return (
     <>
       <a className="skip-link" href="#main">{strings.skipToContent}</a>
-      <SiteHeader currentPath="/" />
+      <SiteHeader config={siteConfig} />
       <main id="main">
         <div className="wrap section hero">
           <h1 className="page-title">{content.h1}</h1>
-          <p className="hero-lede">{content.heroText}</p>
+          <p className="hero-lede"><Prose text={content.heroText} /></p>
           <div className="cta-row">
             {(content.ctas ?? []).map((cta) => (
               <a
@@ -48,7 +48,7 @@ export default function HomePage({ content }: NativeRouteProps) {
               {faq.map((entry) => (
                 <div key={entry.question} className="faq-entry">
                   <h3>{entry.question}</h3>
-                  <p>{entry.answer}</p>
+                  <p><Prose text={entry.answer} /></p>
                 </div>
               ))}
             </section>
@@ -58,7 +58,7 @@ export default function HomePage({ content }: NativeRouteProps) {
           </p>
         </div>
       </main>
-      <SiteFooter />
+      <SiteFooter config={siteConfig} />
     </>
   );
 }

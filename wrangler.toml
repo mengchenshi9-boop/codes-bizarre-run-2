@@ -23,6 +23,9 @@ NEXT_PUBLIC_SITE_URL = "https://prj-e40cb244-4f3-codes-bizarre-r.shipsite-previe
 SHIPSITE_ENVIRONMENT = "production"
 
 [env.preview]
+d1_databases = [
+  { binding = "DB", database_name = "codes-bizarre-run-preview", database_id = "ae9b68dd-3b6e-42dd-a52a-7e1af59d39cc" }
+]
 name = "shipsite-site-prj-e40cb244-4f3-codes-bizarre-r-preview"
 workers_dev = true
 
@@ -37,12 +40,14 @@ enabled = true
 
 [env.preview.version_metadata]
 binding = "CF_VERSION_METADATA"
-
 [env.preview.vars]
 NEXT_PUBLIC_SITE_URL = "https://prj-e40cb244-4f3-codes-bizarre-r.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "preview"
 
 [env.production]
+d1_databases = [
+  { binding = "DB", database_name = "codes-bizarre-run-production", database_id = "d2aeb1b3-8a26-4d33-91ad-5b2b7bb8a064" }
+]
 name = "shipsite-site-prj-e40cb244-4f3-codes-bizarre-r"
 workers_dev = true
 
@@ -57,7 +62,6 @@ enabled = true
 
 [env.production.version_metadata]
 binding = "CF_VERSION_METADATA"
-
 [env.production.vars]
 NEXT_PUBLIC_SITE_URL = "https://prj-e40cb244-4f3-codes-bizarre-r.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "production"

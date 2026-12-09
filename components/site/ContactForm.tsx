@@ -19,7 +19,7 @@ export function ContactForm() {
     setSending(true);
     setStatus(strings.contactSending);
     try {
-      const response = await fetch("/api/contact", {
+      const response = await fetch("/api/_site/contact", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({

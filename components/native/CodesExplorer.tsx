@@ -22,24 +22,29 @@ export default function CodesExplorer({ language }: { language: string }) {
     });
   }, [status, query]);
 
-  async function copyCode(row: CodeRow) {
-    try {
-      await navigator.clipboard.writeText(row.code);
-    } catch {
-      // A denied clipboard must not swallow the feedback: the code is on
-      // screen, so the visitor can still select it by hand.
-    }
+  function copyCode(row: CodeRow) {
+    // Feedback first: a clipboard that hangs or is denied must not swallow it.
     setCopied(row.code);
+    void navigator.clipboard?.writeText(row.code).catch(() => {
+      /* denied clipboard: the code is on screen, the visitor can select it */
+    });
     window.setTimeout(() => {
       setCopied((current) => (current === row.code ? null : current));
-    }, 2000);
+    }, 8000);
   }
 
   const statusLabel = (row: CodeRow) =>
     row.status === "working" ? strings.statusWorking : row.status === "disputed" ? strings.statusDisputed : strings.statusExpired;
 
   return (
-    <section id="codes-explorer" className="board" aria-labelledby="codes-explorer-title">
+    <section
+      id="codes-explorer"
+      className="board"
+      aria-labelledby="codes-explorer-title"
+      data-capability="codes-explorer"
+      data-operation="tool-spec"
+      data-state="result"
+    >
       <h2 id="codes-explorer-title" className="board-title">{strings.toolTitle}</h2>
       <p className="board-hint">{strings.toolHint}</p>
       <div className="board-controls">
@@ -49,6 +54,7 @@ export default function CodesExplorer({ language }: { language: string }) {
             id="explorer-status"
             className="tool-input select-input"
             name="status"
+            data-tool-input="status"
             value={status}
             onChange={(event) => setStatus(event.target.value)}
           >
@@ -64,6 +70,7 @@ export default function CodesExplorer({ language }: { language: string }) {
             id="explorer-search"
             className="tool-input"
             name="search"
+            data-tool-input="search"
             type="search"
             placeholder={strings.placeholderSearch}
             value={query}
@@ -71,7 +78,8 @@ export default function CodesExplorer({ language }: { language: string }) {
           />
         </div>
       </div>
-      <p className="board-count" role="status" aria-live="polite">
+      <div data-tool-output>
+        <p className="board-count" role="status" aria-live="polite">
         {formatMessage(strings.countShowing, { shown: rows.length, total: CODES.length })}
         {" · "}
         {formatMessage(strings.checkedOn, { date: formatDate(DATASET_CHECKED) })}
@@ -93,11 +101,12 @@ export default function CodesExplorer({ language }: { language: string }) {
               ))}
               {row.note ? <span className="slip-note">{row.note}</span> : null}
             </p>
-            <div className="slip-actions">
+            <div className="slip-actions capability-actions">
               {row.status === "working" ? (
                 <button
                   type="button"
-                  className={copied === row.code ? "copy-btn is-copied" : "copy-btn"}
+                  data-tool-primary
+                  className={copied === row.code ? "copy-btn is-copied primary" : "copy-btn primary"}
                   onClick={() => void copyCode(row)}
                 >
                   {copied === row.code ? strings.copied : strings.copy}
@@ -113,6 +122,7 @@ export default function CodesExplorer({ language }: { language: string }) {
         ))}
         {rows.length === 0 ? <li className="board-empty">{strings.emptyResult}</li> : null}
       </ul>
+      </div>
     </section>
   );
 }

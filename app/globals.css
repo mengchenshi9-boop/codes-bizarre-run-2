@@ -11,7 +11,7 @@
   --color-foreground: var(--text);
   --color-muted: var(--text-dim);
   --color-accent: var(--accent);
-  --color-accent-ink: var(--accent-ink);
+  --color-accent-ink: var(--accent-contrast);
   --color-secondary: var(--secondary);
 
   --radius-panel: var(--radius-card);
@@ -37,7 +37,7 @@
   top: 0;
   z-index: 40;
   background: var(--surface);
-  border-bottom: 1px solid #38292f;
+  box-shadow: 0 1px 0 rgba(0, 0, 0, 0.35);
 }
 .nav-link {
   color: var(--text);
@@ -55,7 +55,6 @@
 }
 .menu-panel {
   background: var(--surface);
-  border-bottom: 1px solid #38292f;
   box-shadow: 0 12px 24px rgba(0, 0, 0, 0.45);
 }
 
@@ -80,7 +79,7 @@
 .chip:hover { border-color: var(--accent); }
 .chip[aria-pressed="true"] {
   background: var(--accent);
-  color: var(--accent-ink);
+  color: var(--accent-contrast);
   border-color: var(--accent);
 }
 .tool-input {
@@ -130,7 +129,7 @@
   min-height: 44px;
   min-width: 5.5rem;
   background: var(--accent);
-  color: var(--accent-ink);
+  color: var(--accent-contrast);
   border: 0;
   border-radius: var(--radius-ctl);
   font-weight: 700;
@@ -148,7 +147,7 @@
 }
 
 /* status stamps */
-.stamp-working { background: var(--accent); color: var(--accent-ink); }
+.stamp-working { background: var(--accent); color: var(--accent-contrast); }
 .stamp-disputed { background: var(--secondary); color: #0d2420; }
 .stamp-expired { background: #4a3a40; color: #d9c9c7; }
 
@@ -165,6 +164,10 @@
   margin-top: 1.75rem;
 }
 .doc p, .doc li { line-height: 1.65; }
+.doc p a, .doc li a, .hero-lede a, .contact-aside a, .contact-email a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
 .doc p { margin-top: 0.75rem; }
 .toc {
   background: var(--surface);
@@ -259,7 +262,7 @@
   font-family: var(--font-head);
   font-weight: 700;
   background: var(--accent);
-  color: var(--accent-ink);
+  color: var(--accent-contrast);
   border-radius: 8px;
   padding: 0.2rem 0.5rem;
   letter-spacing: 0.02em;
@@ -284,7 +287,6 @@
 
 /* ---------- footer ---------- */
 .site-footer {
-  border-top: 1px solid #38292f;
   background: var(--surface);
   margin-top: 3rem;
 }
@@ -300,18 +302,19 @@
   color: var(--text);
 }
 .footer-link {
-  display: block;
+  display: flex;
+  align-items: center;
   color: var(--text-dim);
   text-decoration: none;
   padding: 0.35rem 0;
-  min-height: 28px;
+  min-height: 44px;
 }
 .footer-link:hover { color: var(--accent); }
 .footer-small {
   color: var(--text-dim);
   font-size: 0.9rem;
   padding-block: 1rem 2rem;
-  border-top: 1px solid #38292f;
+  background: rgba(0, 0, 0, 0.18);
 }
 .footer-small p { margin: 0.35rem 0; }
 

@@ -1,26 +1,33 @@
 "use client";
 
 import { useState } from "react";
-import { siteConfig } from "@/lib/site-config";
+import { usePathname } from "next/navigation";
+import type { SiteConfig } from "@/lib/site-config";
 import { uiStringsFor } from "@/lib/ui-strings";
 
-/** The site's shared header. One row on desktop; a menu drawer on a phone. */
-export function SiteHeader({ currentPath }: { currentPath: string }) {
-  const strings = uiStringsFor(siteConfig.language);
+/** The site's shared header, driven by config: brand, config.nav with
+ * aria-current from usePathname, a menu drawer on a phone. */
+export function SiteHeader({ config, currentPath }: { config: SiteConfig; currentPath?: string }) {
+  const pathname = currentPath ?? usePathname();
+  const strings = uiStringsFor(config.language);
   const [open, setOpen] = useState(false);
 
   const normalize = (href: string) => (href.length > 1 ? href.replace(/\/+$/, "") : href);
-  const isCurrent = (href: string) => normalize(currentPath) === normalize(href);
+  const isCurrent = (href: string) => normalize(pathname ?? "/") === normalize(href);
 
   return (
     <header className="site-header">
       <div className="wrap header-row">
-        <a className="brand" href="/" aria-label={siteConfig.brandName}>
-          <span className="brand-mark" aria-hidden="true">CBR</span>
-          <span className="brand-name">{siteConfig.brandName}</span>
+        <a className="brand" href="/" aria-label={config.brandName}>
+          {config.brandLogo ? (
+            <img className="brand-logo" src={config.brandLogo} alt={config.brandName} />
+          ) : (
+            <span className="brand-mark" aria-hidden="true">CBR</span>
+          )}
+          <span className="brand-name">{config.brandName}</span>
         </a>
-        <nav className="header-nav" aria-label={strings.navHome}>
-          {siteConfig.nav.map((item) => (
+        <nav className="header-nav" aria-label="Main">
+          {config.nav.map((item) => (
             <a
               key={item.href}
               className="nav-link"
@@ -42,9 +49,9 @@ export function SiteHeader({ currentPath }: { currentPath: string }) {
         </button>
       </div>
       {open ? (
-        <nav id="site-menu" className="menu-panel" aria-label={strings.navHome}>
+        <nav id="site-menu" className="menu-panel" aria-label="Main">
           <div className="wrap menu-list">
-            {siteConfig.nav.map((item) => (
+            {config.nav.map((item) => (
               <a
                 key={item.href}
                 className="nav-link"
@@ -62,13 +69,13 @@ export function SiteHeader({ currentPath }: { currentPath: string }) {
   );
 }
 
-/** The site's shared footer: the nav's own groups, the smallprint, the note. */
-export function SiteFooter() {
-  const strings = uiStringsFor(siteConfig.language);
+/** The site's shared footer: config.footerGroups, the smallprint, the note. */
+export function SiteFooter({ config }: { config: SiteConfig }) {
+  const strings = uiStringsFor(config.language);
   const groups =
-    siteConfig.footerGroups && siteConfig.footerGroups.length
-      ? siteConfig.footerGroups
-      : [{ title: strings.navHome, links: siteConfig.nav }];
+    config.footerGroups && config.footerGroups.length
+      ? config.footerGroups
+      : [{ title: strings.navHome, links: config.nav }];
 
   return (
     <footer className="site-footer">
@@ -85,7 +92,7 @@ export function SiteFooter() {
         ))}
       </div>
       <div className="wrap footer-small">
-        {siteConfig.footerNote ? <p>{siteConfig.footerNote}</p> : null}
+        {config.footerNote ? <p>{config.footerNote}</p> : null}
         <p>{strings.copyright.replace("{year}", String(new Date().getFullYear()))}</p>
       </div>
     </footer>

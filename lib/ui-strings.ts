@@ -28,7 +28,7 @@ const primary = {
   copyFailed: "Press Ctrl+C to copy",
   emptyResult: "No code matches that filter.",
   countShowing: "{shown} of {total} codes",
-  checkedOn: "Dataset checked {date}",
+  checkedOn: "Checked {date}",
   navHome: "Codes",
   navContact: "Contact",
   navPrivacy: "Privacy",
@@ -49,6 +49,7 @@ const primary = {
   contactStored: "Message stored. We read every report and check the code the same day.",
   contactFailed: "That did not send. Try again in a moment.",
   contactRetention: "We keep reports for 90 days, only to check the code you name, then delete them.",
+  contactEmailLabel: "Your email",
 } satisfies Record<string, string>;
 
 export type UiStringKey = keyof typeof primary;
