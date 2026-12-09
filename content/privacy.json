@@ -1,0 +1,49 @@
+{
+  "title": "Privacy Policy — Codes Bizarre Run",
+  "description": "What Codes Bizarre Run collects, what it does not, and how a message you send through the contact form is kept and deleted.",
+  "h1": "Privacy Policy",
+  "heroText": "Codes Bizarre Run is an unofficial fan reference for A Bizarre Run codes, run by its owner. This page states what the site collects and keeps. Last updated: 2026-12-09.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "what-we-collect",
+      "title": "What we collect",
+      "body": "The site has no accounts and asks for no sign-up. Browsing the code lists sends nothing about you anywhere we control.",
+      "items": [
+        {
+          "title": "Messages you send",
+          "body": "If you use the contact form, we keep what you typed — the code text, the reward, and any contact detail you chose to add — so we can verify the report and reply. We keep nothing else about you and never sell it."
+        },
+        {
+          "title": "Server logs",
+          "body": "The site's hosting keeps standard technical logs (pages served, timestamps) to run and secure the site. We read them only to fix problems."
+        }
+      ]
+    },
+    {
+      "id": "what-we-dont",
+      "title": "What we do not do",
+      "body": "No advertising trackers are placed by us, no player data is requested at any point, and nothing on the site asks for Roblox credentials. A page that ever asks for your password is not this site.",
+      "items": [
+        {
+          "title": "Deleting a message",
+          "body": "Write through the contact form asking for your message to be deleted and it is removed. Say which code report it was so we can find it."
+        }
+      ]
+    }
+    {
+      "id": "your-files",
+      "title": "Your Files",
+      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as which status filter you used) so the code lists can load quickly on your next visit; nothing you type into the search box leaves your browser."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Privacy Policy",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Codes Bizarre Run"
+    }
+  }
+}

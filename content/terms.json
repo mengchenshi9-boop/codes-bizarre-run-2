@@ -1,0 +1,38 @@
+{
+  "title": "Terms of Service — Codes Bizarre Run",
+  "description": "The terms for using Codes Bizarre Run: an unofficial A Bizarre Run fan reference, no affiliation with the game's developer or Roblox, and no redemption service.",
+  "h1": "Terms of Service",
+  "heroText": "By using Codes Bizarre Run you agree to the terms on this page. The short version: the site is an unofficial fan reference, offered as is, and independent of the game's developer and of Roblox. Last updated: 2026-12-09.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "unofficial",
+      "title": "Unofficial, independent",
+      "body": "Codes Bizarre Run is not made by, affiliated with, sponsored by or endorsed by the developer of A Bizarre Run or by Roblox. Game and platform names are used descriptively to identify the game the codes belong to. The developer's logo is not this site's brand."
+    },
+    {
+      "id": "as-is",
+      "title": "Codes and accuracy",
+      "body": "Code lists change without notice when the developer retires a code. We date every check and mark disputed entries, but a code can expire between our checks and yours. The site is provided as is, with no promise that every listed code works at the moment you read it."
+    },
+    {
+      "id": "use",
+      "title": "Using the site",
+      "body": "You may use and share the lists freely with a link back. Do not submit codes you know to be fake, do not use the contact form for spam or abuse, and do not scrape the site in a way that degrades it for other readers. We may remove submissions that break these terms."
+    },
+    {
+      "id": "liability",
+      "title": "No liability",
+      "body": "Redeeming a code happens inside the game and is between you and the game. We are not responsible for lost items, lost Rokas, moderation actions or purchases made in the game, and nothing on this site is account support."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Terms of Service",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Codes Bizarre Run"
+    }
+  }
+}

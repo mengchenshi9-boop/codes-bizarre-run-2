@@ -1,0 +1,16 @@
+{
+  "name": "Codes Bizarre Run",
+  "short_name": "Codes Bizarre Run",
+  "description": "Every A Bizarre Run code with its reward, working status, each source's claim and the date we last checked it. One tap to copy, updated daily, no sign-in.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#171013",
+  "theme_color": "#171013",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

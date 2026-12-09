@@ -1,0 +1,79 @@
+{
+  "title": "Contact Codes Bizarre Run — Report or Submit A Bizarre Run Codes",
+  "description": "Report an expired code or submit a new one for A Bizarre Run. Use the message form below — no sign-up, no account, and a plain answer on what to include.",
+  "h1": "Contact Codes Bizarre Run",
+  "heroText": "This page is how a code reaches us. Use the message form below to report a code that stopped working, to send one we do not list yet, or to ask about the site itself. Every message lands in the owner's own inbox through this site's form — no email address to copy, no account to make.",
+  "ctas": [
+    {
+      "label": "See today's working codes",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "report-expired",
+      "title": "Report a code that expired",
+      "body": "Codes in A Bizarre Run die quietly: the developer retires them without a patch note, and a list that was true yesterday starts failing today. If a code we mark as a working code gives you nothing, tell us and we flip its status and date it.",
+      "items": [
+        {
+          "title": "What to include",
+          "body": "The exact code text as you typed it, the reward the list promised, and the date you tried it. One line each is enough."
+        },
+        {
+          "title": "What we do with it",
+          "body": "We re-check the code against our sources, move it to the expired codes list, and stamp the change with the date we confirmed it. Your report is what triggers that check."
+        }
+      ]
+    },
+    {
+      "id": "submit-new",
+      "title": "Submit a new code",
+      "body": "New code rewards drop with milestones, updates and developer streams, and they usually surface first in the game's own community before any list catches them. If you found one, send it and we will verify it before it joins the table.",
+      "items": [
+        {
+          "title": "What to include",
+          "body": "The code exactly as it appears, and where you saw it — the official Discord announcement, a stream, or the Codes button screen after redeeming it."
+        },
+        {
+          "title": "How we verify",
+          "body": "We look for a second independent mention and test the reward claim against what the code actually grants — Rokas, a Heavenly Arrow, a Spin Ticket or another in-game item — before marking it working. If we cannot confirm it, it sits as unconfirmed with the date we last tried."
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "What we cannot help with",
+      "body": "This is an unofficial fan reference run by its owner, not connected to the game's developer or to Roblox.",
+      "items": [
+        {
+          "title": "Account and redemption problems",
+          "body": "We never touch player accounts and cannot recover items, rolls or Rokas lost to a failed redeem, a ban, or a purchase made inside the game. The developer's own support channels are the only route for that."
+        },
+        {
+          "title": "Stand offers and tier appeals",
+          "body": "Disputes about where a stand sits on a stand tier list come down to play experience, not a fact we can check. We read them, but the list changes only when patch data or a rework does."
+        }
+      ]
+    },
+    {
+      "id": "other",
+      "title": "Everything else",
+      "body": "Privacy requests, corrections to a guide, or a question about how the list is checked all come through the same form. For how your message is stored, read the [privacy policy](/privacy/); the [terms page](/terms/) covers use of the site, and the [cookie policy](/cookies/) lists what the site sets. If you just want the codes, the homepage carries the full checked table with code rewards and dates."
+    },
+    {
+      "id": "response",
+      "title": "When to expect an answer",
+      "body": "The form is read by one person, so answers are not instant. Code reports move fastest: a working correction is usually checked and applied within a couple of days. Everything else waits its turn."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Contact Codes Bizarre Run",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Codes Bizarre Run"
+    }
+  }
+}

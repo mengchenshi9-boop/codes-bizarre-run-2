@@ -1,0 +1,33 @@
+{
+  "title": "Cookie Policy — Codes Bizarre Run",
+  "description": "Which cookies Codes Bizarre Run sets, which it does not, and how to control them in your browser.",
+  "h1": "Cookie Policy",
+  "heroText": "This page lists every cookie the site can set. The short answer: the code pages work with cookies off. Last updated: 2026-12-09.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "what-we-set",
+      "title": "What the site sets",
+      "body": "The site runs without accounts, so it needs no login cookie. The only storage it uses is a small preference entry that remembers your status filter on the code table between visits — working, disputed or expired — so you do not re-pick it each time. Clearing it changes nothing else."
+    },
+    {
+      "id": "third-party",
+      "title": "Third parties",
+      "body": "We place no advertising or analytics cookies ourselves. If the hosting platform sets a strictly necessary cookie to serve pages and balance load, it is not used to profile you. Check your browser's site-data panel for the live list — it always shows more than this page can."
+    },
+    {
+      "id": "control",
+      "title": "Controlling cookies",
+      "body": "Every browser lets you block or delete cookies per site in its privacy settings; blocking them here costs you only the remembered filter. The [privacy policy](/privacy/) covers the rest of what the site keeps, and the [terms page](/terms/) covers use of the site."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Cookie Policy",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Codes Bizarre Run"
+    }
+  }
+}

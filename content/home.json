@@ -1,0 +1,293 @@
+{
+  "title": "Codes Bizarre Run — Working A Bizarre Run Codes, Dated Daily",
+  "description": "Codes Bizarre Run lists every A Bizarre Run code with its status, each source's claim and the date it was checked — including the codes the big code sites disagree about.",
+  "h1": "A Bizarre Run codes, checked and dated",
+  "heroText": "Working right now: UPDATE4 and 400KLIKES (last checked 9 December 2026). Almost everything else in circulation is disputed: one big code site confirms only these two, another claims all 21 still work. So this page shows each code's status, what each source says, and the date of the newest claim — and when sources disagree, the code is marked disputed, not working. One tap copies a code straight into Roblox. This is an unofficial fan reference: no account, no sign-up.",
+  "ctas": [
+    {
+      "label": "See today's working codes",
+      "href": "/#active-codes",
+      "primary": true
+    },
+    {
+      "label": "Report a code that stopped working",
+      "href": "/contact/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "answer",
+      "title": "What works today",
+      "body": "A code is only useful on the day you paste it, so every entry on this page carries a status and a date, not just a list. Copy a working code, redeem codes in-game, and if Roblox rejects one marked working, that is exactly the kind of conflict this page exists to catch.",
+      "items": [
+        {
+          "title": "Working",
+          "body": "Redeemable right now. Tap to copy and paste it into the game's code box."
+        },
+        {
+          "title": "Disputed",
+          "body": "Sources disagree. Worth one try; it may already be dead."
+        },
+        {
+          "title": "Expired",
+          "body": "Stopped giving rewards. Kept listed so an expired code never gets confused with a working one."
+        }
+      ]
+    },
+    {
+      "id": "active-codes",
+      "title": "Today's code table",
+      "body": "Every row shows the code, its current status, what each source claims, and the date of the newest claim. Rows go stale fast in a Roblox code game, so the checked date is part of the data, not fine print.",
+      "items": [
+        {
+          "title": "Status filters",
+          "body": "Filter the table to working, disputed or expired so you only scan what you came for."
+        },
+        {
+          "title": "One-tap copy",
+          "body": "A working code copies with one tap, no account needed."
+        }
+      ],
+      "table": {
+        "caption": "A Bizarre Run codes with per-source claims and check dates. This is an unofficial fan reference, not affiliated with the game's developers.",
+        "columns": [
+          "Code",
+          "Status",
+          "What sources say",
+          "Last checked"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "UPDATE4",
+              "working",
+              "Listed as working by Bloxdaily (checked 8 Dec 2026) and RoCodes (checked 9 Dec 2026). Tap to copy and redeem codes in-game.",
+              ""
+            ],
+            "status": "working",
+            "recordKey": "code-update4",
+            "evidenceRefs": [
+              "ev_030",
+              "ev_031"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://progameguides.com/roblox/a-bizarre-run-codes/"
+          },
+          {
+            "cells": [
+              "400KLIKES",
+              "working",
+              "A milestone code for 400,000 likes. Both dated sources list it as working.",
+              ""
+            ],
+            "status": "working",
+            "recordKey": "code-400klikes",
+            "evidenceRefs": [
+              "ev_030",
+              "ev_031"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://progameguides.com/roblox/a-bizarre-run-codes/"
+          },
+          {
+            "cells": [
+              "19 further codes",
+              "unconfirmed",
+              "RoCodes claims all 21 codes in circulation work; Bloxdaily confirms only the two above. The other 19 are disputed, so they are not named here as working.",
+              ""
+            ],
+            "status": "unconfirmed",
+            "recordKey": "code-disputed-batch",
+            "evidenceRefs": [
+              "ev_030",
+              "ev_031"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://progameguides.com/roblox/a-bizarre-run-codes/"
+          },
+          {
+            "cells": [
+              "Earlier launch codes",
+              "expired",
+              "No dated source still lists them as redeemable. They stay in the expired codes list below the table so a dead code never sits next to a live one.",
+              ""
+            ],
+            "status": "expired",
+            "recordKey": "code-earlier-launch",
+            "evidenceRefs": [
+              "ev_031"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://progameguides.com/roblox/a-bizarre-run-codes/"
+          }
+        ],
+        "lastCheckedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "how-we-check",
+      "title": "How codes are checked",
+      "body": "This site reads the major code pages for A Bizarre Run and records what each one claims, with the date it was read. When two sources disagree about the same code, the code is marked disputed and both claims are kept on record, neither silently dropped.",
+      "table": {
+        "caption": "The code pages this site reads, what each claimed, and when it was read.",
+        "columns": [
+          "Source",
+          "Last updated",
+          "Claim"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Pro Game Guides",
+              "2026-12-08",
+              "Maintains an A Bizarre Run codes page updated with new codes and removals."
+            ],
+            "recordKey": "src-progameguides",
+            "evidenceRefs": [
+              "ev_029"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://progameguides.com/roblox/a-bizarre-run-codes/"
+          },
+          {
+            "cells": [
+              "RoCodes",
+              "2026-12-09",
+              "States it checks daily and lists all 21 codes as working."
+            ],
+            "recordKey": "src-rocodes",
+            "evidenceRefs": [
+              "ev_030"
+            ],
+            "observedAt": "2026-12-09"
+          },
+          {
+            "cells": [
+              "Bloxdaily",
+              "2026-12-08",
+              "Confirms only 2 of the 21 codes (UPDATE4, 400KLIKES) as working."
+            ],
+            "recordKey": "src-bloxdaily",
+            "evidenceRefs": [
+              "ev_031"
+            ],
+            "observedAt": "2026-12-09"
+          }
+        ],
+        "lastCheckedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "rewards",
+      "title": "What codes give",
+      "body": "Codes in A Bizarre Run drop in-game cash, Arrows, Rokas and Spin Tickets. A Shiny Arrow is the rarer pull of the two arrow types, so arrow codes are the ones worth pasting first. The game takes its world from JoJo's Steel Ball Run, which is where names like Roka come from.",
+      "items": [
+        {
+          "title": "Milestone codes",
+          "body": "Dropped when the game hits a player-count or like milestone, like 400KLIKES at 400,000 likes."
+        },
+        {
+          "title": "Update codes",
+          "body": "Named after the update that shipped them, like UPDATE4 — the fastest way to spot a fresh code."
+        }
+      ]
+    },
+    {
+      "id": "expired-codes",
+      "title": "Expired codes",
+      "body": "An expired code either never worked, was typo'd, or stopped paying out after its event ended. Roblox game codes almost never come back, so a code marked expired here is not worth a retry — the table keeps it visible only so you know why a paste fails.",
+      "items": [
+        {
+          "title": "Why a working code fails",
+          "body": "The likeliest reason is that it expired after the newest dated source was read. Report a code that stopped working on the [contact page](/contact/) and it gets rechecked against the sources the same day."
+        },
+        {
+          "title": "Case matters",
+          "body": "Roblox code boxes are exact: paste rather than retype, or a valid code reads as invalid."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "How do I redeem codes in A Bizarre Run?",
+      "answer": "Open A Bizarre Run in Roblox, look for the codes or redeem option in the game's menu, tap or click it, then paste a code from the table above into the box and confirm. Paste rather than type: the box is case-sensitive and a mistyped code reads as invalid. Rewards land in your inventory immediately."
+    },
+    {
+      "question": "Why do other sites list different working codes?",
+      "answer": "Because they check on different days and update at different speeds. On 8 December 2026 Bloxdaily confirmed only 2 codes working, while RoCodes, checked 9 December, claimed all 21 work. This page shows each code's per-source claims with dates, and marks codes the sources disagree on as disputed rather than adopting the newest source's claim."
+    },
+    {
+      "question": "When do new A Bizarre Run codes drop?",
+      "answer": "No fixed schedule. Codes arrive with game updates, like UPDATE4, or when the game hits a milestone, like 400KLIKES. After a big update or a like-count milestone is the time to check this page again."
+    },
+    {
+      "question": "Do expired codes ever come back?",
+      "answer": "Almost never. A Bizarre Run codes are tied to an update or an event, and once that ends the code stops paying out for good. That is why expired codes stay listed with their own status: it tells you a failed paste is dead, not a typo."
+    },
+    {
+      "question": "Is this site affiliated with the game or its developers?",
+      "answer": "No. Codes Bizarre Run is an unofficial fan reference run independently by its owner. It reads publicly available code pages, records what each claims with dates, and is not affiliated with, sponsored or endorsed by the game's developers."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "name": "Codes Bizarre Run — Working A Bizarre Run Codes, Dated Daily",
+        "description": "Every A Bizarre Run code with its status, each source's claim and the date it was checked.",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Codes Bizarre Run"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How do I redeem codes in A Bizarre Run?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Open A Bizarre Run in Roblox, look for the codes or redeem option in the game's menu, paste a code from the table into the box and confirm. Paste rather than type: the box is case-sensitive."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why do other sites list different working codes?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Because they check on different days and update at different speeds. On 8 December 2026 Bloxdaily confirmed only 2 codes working, while RoCodes, checked 9 December, claimed all 21 work. This page shows each code's per-source claims with dates, and marks codes the sources disagree on as disputed rather than adopting the newest source's claim."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "When do new A Bizarre Run codes drop?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "With game updates like UPDATE4 or at milestones like 400KLIKES; no fixed schedule."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do expired codes ever come back?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Almost never. Codes are tied to an update or event and stop paying out when it ends."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is this site affiliated with the game or its developers?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Codes Bizarre Run is an unofficial fan reference, independent and not affiliated with, sponsored or endorsed by the game's developers."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
