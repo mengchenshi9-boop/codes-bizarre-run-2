@@ -155,12 +155,27 @@
       "verdict": "not_applicable",
       "publicExposure": true,
       "lastModified": "2026-12-09"
+    },
+    {
+      "path": "/tier-list/",
+      "contentKey": "tier-list",
+      "role": "compare",
+      "title": "A Bizarre Run Stand Tier List — Every Stand Ranked",
+      "description": "Ranking every stand in A Bizarre Run from S to C tier, with reasons, standout picks for new players, and how recent updates shifted the list.",
+      "index": true,
+      "navLabel": "Tier List",
+      "lastModified": "2026-12-10",
+      "canonical": "/tier-list/"
     }
   ],
   "nav": [
     {
       "label": "Codes",
       "href": "/"
+    },
+    {
+      "label": "Tier List",
+      "href": "/tier-list/"
     }
   ],
   "navGroups": [],
@@ -922,5 +937,8 @@
       ]
     }
   ],
-  "footerNote": "Codes Bizarre Run is an unofficial fan reference and is not affiliated with the developer of A Bizarre Run or Roblox. Code statuses are checked by hand daily and can change without notice."
+  "footerNote": "Codes Bizarre Run is an unofficial fan reference and is not affiliated with the developer of A Bizarre Run or Roblox. Code statuses are checked by hand daily and can change without notice.",
+  "analyticsTags": {
+    "ga4": "G-DC3DDEE4KW"
+  }
 }

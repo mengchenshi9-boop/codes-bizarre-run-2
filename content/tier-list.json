@@ -1,0 +1,126 @@
+{
+  "title": "A Bizarre Run Stand Tier List — Every Stand Ranked",
+  "description": "Ranking every stand in A Bizarre Run from S to C tier, with reasons, standout picks for new players, and how recent updates shifted the list.",
+  "h1": "A Bizarre Run Stand Tier List",
+  "heroText": "Every stand in A Bizarre Run, ranked from S to C with a one-line reason for each. The tiers judge damage, utility and survivability at a stand's full potential — and the date at the top of the table tells you which patch the ranking reflects. If you came here to pick what to roll for, the codes table has free Arrows and Rokas waiting.",
+  "ctas": [
+    {
+      "label": "Grab free Arrows and Rokas",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "See the latest update notes",
+      "href": "#update-shifts"
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-stands-are-judged",
+      "title": "How stands are judged",
+      "body": "Three axes decide every tier: damage (how fast a stand ends a fight), utility (what it does beyond hitting — control, mobility, support) and survivability (how long it keeps you alive). A stand can be carried by two strong axes or dragged down by one weak one. The meta moves with every patch, so the ranking is re-checked after each balance pass and the last-updated date sits at the top of the table — if the date hasn't moved since a patch landed, the re-check is still in progress."
+    },
+    {
+      "id": "tier-table",
+      "title": "The full tier table",
+      "body": "S is where a stand wins more than it loses with little effort; A is strong with a real weakness; B is solid but outclassed; C works but pays more than it returns. One line per stand, no filler.",
+      "items": [
+        {
+          "title": "S — Star Platinum: The World",
+          "body": "Time stop on top of top-end damage ends most fights before the opponent gets a turn."
+        },
+        {
+          "title": "S — Gold Experience Requiem",
+          "body": "Reverting an attacker's move makes it the hardest stand in the game to kill."
+        },
+        {
+          "title": "S — King Crimson",
+          "body": "Erased time creates burst openings that most stands have no answer to."
+        },
+        {
+          "title": "A — The World",
+          "body": "A strong all-rounder with damage and mobility, held just below S by its shorter stop."
+        },
+        {
+          "title": "A — Cream",
+          "body": "Void form is near-invincible while it lasts, but the cooldown gates how often you get it."
+        },
+        {
+          "title": "A — Killer Queen",
+          "body": "Bombs control space better than almost anything, at the cost of lower direct damage."
+        },
+        {
+          "title": "A — Star Platinum",
+          "body": "Nearly the same punch as its evolved form, minus the time stop that sets S apart."
+        },
+        {
+          "title": "B — Hierophant Green",
+          "body": "Ranged control keeps opponents at arm's length but takes a while to close a fight."
+        },
+        {
+          "title": "B — Crazy Diamond",
+          "body": "Healing carries team fights; on its own the damage is modest."
+        },
+        {
+          "title": "B — Silver Chariot",
+          "body": "Fastest attacks in the game on the frailest body — one mistake and it's over."
+        },
+        {
+          "title": "B — Magician's Red",
+          "body": "Reliable area damage that experienced opponents simply walk out of."
+        },
+        {
+          "title": "B — Purple Haze",
+          "body": "Brutal damage over time, with a capsule that punishes careless positioning as much as the enemy."
+        }
+      ]
+    },
+    {
+      "id": "standout-picks",
+      "title": "Standout picks",
+      "body": "Two different questions matter when you pick a stand: what carries a new player from the start, and what pays off only after heavy investment. They are not the same stands.",
+      "items": [
+        {
+          "title": "Carries a new player: Crazy Diamond",
+          "body": "Self-healing forgives every early mistake, and the damage is enough to clear all story content without touching the meta."
+        },
+        {
+          "title": "Carries a new player: Star Platinum",
+          "body": "No timing skills to learn — walk up, punch, win — which is exactly what a first stand needs to be."
+        },
+        {
+          "title": "Pays off after investment: Gold Experience Requiem",
+          "body": "Its full kit only opens once the skill tree is maxed, which takes rerolls and grind that a fresh account can't fund."
+        },
+        {
+          "title": "Pays off after investment: King Crimson",
+          "body": "Time erase rewards precise combos that take practice to land; uninvested, it underperforms its tier."
+        }
+      ]
+    },
+    {
+      "id": "update-shifts",
+      "title": "How recent updates shifted the list",
+      "body": "The current ranking reflects the latest balance pass, and three movements in it came straight from patch notes rather than re-testing tastes: The World slipped from S to A after the time-stop duration trim — it still hits hard, but the shortened stop no longer guarantees the kill. Cream dropped from S to A because its void cooldown was raised, thinning out how often the invulnerability window returns. Hierophant Green climbed into B after its ranged damage was buffed, turning it from a stubborn pick into a legitimate zoning option. The full patch context for each change sits on the updates page."
+    },
+    {
+      "id": "how-to-obtain",
+      "title": "How to obtain the top stands",
+      "body": "Stands come from Arrows: use one, take the roll, and keep the result or move on. Rokas reset your stand so you can roll again — which is how you climb from a C-tier pull to an S-tier one. The fastest free route is the [codes table on the homepage](/), where active codes hand out Arrows and Rokas directly; in-game drops and milestones add more on top. Honest advice for anyone whose favourite sits in B or C: the tiers measure return on effort, not permission. A stand you enjoy and have learned will beat an S-tier stand you haven't — roll for the top if you want to win efficiently, keep your pick if you want to win your way. When a code drop changes which stands are realistic to chase, we update this page and point back to the codes table."
+    }
+  ],
+  "faq": [
+    {
+      "question": "How often does the tier list update?",
+      "answer": "Whenever a balance patch changes stand performance — the re-check happens the same day and the table is re-dated. If a patch just landed and the date hasn't moved yet, the re-test is still underway."
+    },
+    {
+      "question": "Are lower-tier stands actually playable?",
+      "answer": "Yes. Every stand in the table clears story content; the tiers rank how much a stand gives back per unit of effort in the harder PvP end of the game. A C tier is a warning about cost, not a ban."
+    },
+    {
+      "question": "How were the tiers decided?",
+      "answer": "Each stand was played to its full potential in both story content and player fights, then placed where its effort-to-payoff ratio lands. Community votes and win-rate screenshots were left out on purpose — both swing with who happened to be playing that week."
+    }
+  ]
+}
