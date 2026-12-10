@@ -30,7 +30,7 @@ export default function CodesExplorer({ language }: { language: string }) {
     });
     window.setTimeout(() => {
       setCopied((current) => (current === row.code ? null : current));
-    }, 8000);
+    }, 2000);
   }
 
   const statusLabel = (row: CodeRow) =>
@@ -85,7 +85,12 @@ export default function CodesExplorer({ language }: { language: string }) {
         {formatMessage(strings.checkedOn, { date: formatDate(DATASET_CHECKED) })}
       </p>
       <ul className="slip-list">
-        {rows.map((row) => (
+        {rows.map((row, index) => {
+          // One solid primary per board: the first working row carries it,
+          // the other working rows copy just the same but outlined.
+          const isPrimary = index === rows.findIndex((r) => r.status === "working");
+          const label = copied === row.code ? strings.copied : strings.copy;
+          return (
           <li key={row.code} className="slip">
             <div className="slip-head">
               <span className="slip-code">{row.code}</span>
@@ -105,11 +110,18 @@ export default function CodesExplorer({ language }: { language: string }) {
               {row.status === "working" ? (
                 <button
                   type="button"
-                  data-tool-primary
-                  className={copied === row.code ? "copy-btn is-copied primary" : "copy-btn primary"}
+                  data-tool-primary={isPrimary ? true : undefined}
+                  className={
+                    copied === row.code
+                      ? `copy-btn is-copied ${isPrimary ? "primary" : "copy-btn--tonal"}`
+                      : isPrimary
+                        ? "copy-btn primary"
+                        : "copy-btn copy-btn--tonal"
+                  }
+                  aria-label={`${label}: ${row.code}`}
                   onClick={() => void copyCode(row)}
                 >
-                  {copied === row.code ? strings.copied : strings.copy}
+                  {label}
                 </button>
               ) : (
                 <span className="copy-btn copy-btn--dead" aria-hidden="true">
@@ -119,7 +131,8 @@ export default function CodesExplorer({ language }: { language: string }) {
               <span className="slip-checked">{formatDate(row.lastChecked)}</span>
             </div>
           </li>
-        ))}
+          );
+        })}
         {rows.length === 0 ? <li className="board-empty">{strings.emptyResult}</li> : null}
       </ul>
       </div>

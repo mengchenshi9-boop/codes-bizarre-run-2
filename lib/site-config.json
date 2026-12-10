@@ -6,503 +6,245 @@
   "language": "en",
   "locales": [],
   "routes": [
-  {
-    "path": "/",
-    "contentKey": "home",
-    "title": "Codes Bizarre Run — Working A Bizarre Run Codes, Dated Daily",
-    "description": "Codes Bizarre Run lists every A Bizarre Run code with its status, each source's claim and the date it was checked — including the codes the big code sites disagree about.",
-    "index": true,
-    "canonical": "/",
-    "navLabel": "Codes",
-    "role": "tool",
-    "routeArchetype": "home_tool",
-    "indexPolicy": "index",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/",
-    "coverageMode": "direct_screen",
-    "representativeScreenId": null,
-    "designIrHash": "fd31440d84b5b3dd96cbf68148e533871def10c441581e79255da6f5280105f0",
-    "requiredStates": [
-      "empty",
-      "selected_or_uploaded",
-      "processing",
-      "success",
-      "validation_error",
-      "runtime_error",
-      "reset"
-    ],
-    "requiredActions": [
-      "select_or_upload",
-      "preview_source",
-      "start_or_confirm_processing",
-      "preview_result",
-      "download",
-      "replace_or_reset"
-    ],
-    "copyContractRef": "copy:04a6f1390791643e007e25719ed6af19a658c2e289690956ead269e9b939b710",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-09"
-  },
-  {
-    "path": "/contact/",
-    "contentKey": "contact",
-    "title": "Contact Codes Bizarre Run — Report or Submit A Bizarre Run Codes",
-    "description": "Report an expired code or submit a new one for A Bizarre Run. Use the message form below — no sign-up, no account, and a plain answer on what to include.",
-    "index": false,
-    "canonical": "/contact/",
-    "navLabel": "Contact",
-    "role": "contact",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "noindex",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/contact/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "5688ce677a8ec985019de1d02c6b1577e285c87da2adc7b55aae57cea3b2f857",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:14b7d1568caab8a9eff89fee17b7690ce90210798268638c1bba14bcb1705a3c",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-09"
-  },
-  {
-    "path": "/privacy/",
-    "contentKey": "privacy",
-    "title": "Privacy Policy — Codes Bizarre Run",
-    "description": "What Codes Bizarre Run collects, what it does not, and how a message you send through the contact form is kept and deleted.",
-    "index": false,
-    "canonical": "/privacy/",
-    "navLabel": "Privacy",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/privacy/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "99dbb1b1bf97fa2319fe22169a2ccbf85cc9a2bd7d361a58c9689e41f2d702ad",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:2ce15f2c62f2e917f052cbc035456233d10908ae547e447970a0073041f2f019",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-09"
-  },
-  {
-    "path": "/terms/",
-    "contentKey": "terms",
-    "title": "Terms of Service — Codes Bizarre Run",
-    "description": "The terms for using Codes Bizarre Run: an unofficial A Bizarre Run fan reference, no affiliation with the game's developer or Roblox, and no redemption service.",
-    "index": false,
-    "canonical": "/terms/",
-    "navLabel": "Terms",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/terms/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "6923d21529814fba45a903a0fcd9ad766277ad1b6a6c5e5b4a4e5147690c2e83",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:84cbd68c475e9b7f443c1c42babbae2a2ce8920f87d76848b818b707e292897b",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-09"
-  },
-  {
-    "path": "/cookies/",
-    "contentKey": "cookies",
-    "title": "Cookie Policy — Codes Bizarre Run",
-    "description": "Which cookies Codes Bizarre Run sets, which it does not, and how to control them in your browser.",
-    "index": false,
-    "canonical": "/cookies/",
-    "navLabel": "Cookies",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/cookies/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "fac6cb0ca786bb40a98d30ee62f7efe39788f3fc34742f01169d35e7520ff1fa",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:a5df7cf15c7c10c487733b75b144a8ec3809b5e98d7e6c3201c4c1f6b9dec40f",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-09"
-  }
-],
+    {
+      "path": "/",
+      "contentKey": "home",
+      "title": "Codes Bizarre Run — Working A Bizarre Run Codes, Dated Daily",
+      "description": "Codes Bizarre Run lists every A Bizarre Run code with its status, each source's claim and the date it was checked — including the codes the big code sites disagree about.",
+      "index": true,
+      "canonical": "/",
+      "navLabel": "Codes",
+      "role": "tool",
+      "routeArchetype": "home_tool",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "fd31440d84b5b3dd96cbf68148e533871def10c441581e79255da6f5280105f0",
+      "requiredStates": [
+        "empty",
+        "selected_or_uploaded",
+        "processing",
+        "success",
+        "validation_error",
+        "runtime_error",
+        "reset"
+      ],
+      "requiredActions": [
+        "select_or_upload",
+        "preview_source",
+        "start_or_confirm_processing",
+        "preview_result",
+        "download",
+        "replace_or_reset"
+      ],
+      "copyContractRef": "copy:04a6f1390791643e007e25719ed6af19a658c2e289690956ead269e9b939b710",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-09"
+    },
+    {
+      "path": "/contact/",
+      "contentKey": "contact",
+      "title": "Contact Codes Bizarre Run — Report or Submit A Bizarre Run Codes",
+      "description": "Report an expired code or submit a new one for A Bizarre Run. Use the message form below — no sign-up, no account, and a plain answer on what to include.",
+      "index": false,
+      "canonical": "/contact/",
+      "navLabel": "Contact",
+      "role": "contact",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/contact/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "5688ce677a8ec985019de1d02c6b1577e285c87da2adc7b55aae57cea3b2f857",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:14b7d1568caab8a9eff89fee17b7690ce90210798268638c1bba14bcb1705a3c",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-09"
+    },
+    {
+      "path": "/privacy/",
+      "contentKey": "privacy",
+      "title": "Privacy Policy — Codes Bizarre Run",
+      "description": "What Codes Bizarre Run collects, what it does not, and how a message you send through the contact form is kept and deleted.",
+      "index": false,
+      "canonical": "/privacy/",
+      "navLabel": "Privacy",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/privacy/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "99dbb1b1bf97fa2319fe22169a2ccbf85cc9a2bd7d361a58c9689e41f2d702ad",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:2ce15f2c62f2e917f052cbc035456233d10908ae547e447970a0073041f2f019",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-09"
+    },
+    {
+      "path": "/terms/",
+      "contentKey": "terms",
+      "title": "Terms of Service — Codes Bizarre Run",
+      "description": "The terms for using Codes Bizarre Run: an unofficial A Bizarre Run fan reference, no affiliation with the game's developer or Roblox, and no redemption service.",
+      "index": false,
+      "canonical": "/terms/",
+      "navLabel": "Terms",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/terms/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "6923d21529814fba45a903a0fcd9ad766277ad1b6a6c5e5b4a4e5147690c2e83",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:84cbd68c475e9b7f443c1c42babbae2a2ce8920f87d76848b818b707e292897b",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-09"
+    },
+    {
+      "path": "/cookies/",
+      "contentKey": "cookies",
+      "title": "Cookie Policy — Codes Bizarre Run",
+      "description": "Which cookies Codes Bizarre Run sets, which it does not, and how to control them in your browser.",
+      "index": false,
+      "canonical": "/cookies/",
+      "navLabel": "Cookies",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/cookies/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "fac6cb0ca786bb40a98d30ee62f7efe39788f3fc34742f01169d35e7520ff1fa",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:a5df7cf15c7c10c487733b75b144a8ec3809b5e98d7e6c3201c4c1f6b9dec40f",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-09"
+    }
+  ],
   "nav": [
-  {
-    "label": "Codes",
-    "href": "/"
-  }
-],
+    {
+      "label": "Codes",
+      "href": "/"
+    }
+  ],
   "navGroups": [],
   "navMore": [],
   "design": {
-  "background": "#171013",
-  "surface": "#241a1e",
-  "text": "#f6eceb",
-  "accent": "#ff4d8d",
-  "font": "system-ui, sans-serif"
-},
-  "visual": {
-  "layoutArchetype": "",
-  "navigationModel": "",
-  "heroComposition": "",
-  "radiusFamily": "",
-  "buttonGeometry": "",
-  "surfaceTreatment": "",
-  "backgroundTexture": "",
-  "dataDisplay": "",
-  "iconLanguage": "",
-  "sectionSequence": [
-    "answer",
-    "active-codes",
-    "how-we-check",
-    "rewards",
-    "expired-codes"
-  ],
-  "density": "compact",
-  "motion": "subtle",
-  "motionMotifs": [
-    "",
-    "",
-    ""
-  ],
-  "typeScale": 1.4,
-  "headingWeight": 600,
-  "headingCase": "none",
-  "contentMeasure": 68,
-  "maxWidth": 1120,
-  "colors": {
     "background": "#171013",
     "surface": "#241a1e",
     "text": "#f6eceb",
     "accent": "#ff4d8d",
-    "secondary": "#3fd9c4",
-    "gradient": {
-      "angle": 180,
-      "from": "#331722",
-      "to": "#5d2238"
+    "font": "system-ui, sans-serif"
+  },
+  "visual": {
+    "layoutArchetype": "",
+    "navigationModel": "",
+    "heroComposition": "",
+    "radiusFamily": "",
+    "buttonGeometry": "",
+    "surfaceTreatment": "",
+    "backgroundTexture": "",
+    "dataDisplay": "",
+    "iconLanguage": "",
+    "sectionSequence": [
+      "answer",
+      "active-codes",
+      "how-we-check",
+      "rewards",
+      "expired-codes"
+    ],
+    "density": "compact",
+    "motion": "subtle",
+    "motionMotifs": [
+      "",
+      "",
+      ""
+    ],
+    "typeScale": 1.4,
+    "headingWeight": 600,
+    "headingCase": "none",
+    "contentMeasure": 68,
+    "maxWidth": 1120,
+    "colors": {
+      "background": "#171013",
+      "surface": "#241a1e",
+      "text": "#f6eceb",
+      "accent": "#ff4d8d",
+      "secondary": "#3fd9c4",
+      "gradient": {
+        "angle": 180,
+        "from": "#331722",
+        "to": "#5d2238"
+      },
+      "font": "'Public Sans', 'Helvetica Neue', sans-serif",
+      "headingFont": "'Chakra Petch', 'Segoe UI', sans-serif"
     },
-    "font": "'Public Sans', 'Helvetica Neue', sans-serif",
-    "headingFont": "'Chakra Petch', 'Segoe UI', sans-serif"
-  },
-  "variantDefaults": {
-    "hero": "",
-    "table": "",
-    "footer": ""
-  },
-  "aestheticDirection": "",
-  "customDialect": {
-    "space": {
-      "related": 1,
-      "group": 1.15,
-      "section": 1.3
+    "variantDefaults": {
+      "hero": "",
+      "table": "",
+      "footer": ""
     },
-    "headingTracking": "-0.01em",
-    "displayFloorBoost": 1.1,
-    "textureOpacity": 0,
-    "motion": {
-      "duration": 0.8,
-      "distance": 1,
-      "ease": "cubic-bezier(0.3,0,0.2,1)"
-    }
-  },
-  "firstScreenBrief": "",
-  "brandVoice": {
-    "headline": "Checked today, down to each code.",
-    "lede": "Every A Bizarre Run code with its reward, its status and the date we last checked it — copy, redeem, go."
-  },
-  "signatureObject": "",
-  "subjectInventory": []
-},
-  "composition": {
-  "root": {
-    "type": "shell",
-    "children": [
-      {
-        "type": "nav"
+    "aestheticDirection": "",
+    "customDialect": {
+      "space": {
+        "related": 1,
+        "group": 1.15,
+        "section": 1.3
       },
-      {
-        "type": "row",
-        "children": [
-          {
-            "type": "group",
-            "span": 8,
-            "children": [
-              {
-                "type": "hero",
-                "variant": "short: one headline line and one sentence, no badges, no sec",
-                "emphasis": "lead",
-                "motion": "none"
-              },
-              {
-                "type": "statusStrip",
-                "variant": "dated stamp strip: 'Checked on date' in stamp ink, plus the",
-                "source": "answer",
-                "label": "last-checked"
-              }
-            ]
-          },
-          {
-            "type": "group",
-            "span": 4,
-            "sticky": true,
-            "collapse": "stack",
-            "children": [
-              {
-                "type": "prose",
-                "variant": "one short answer paragraph, 2-3 lines",
-                "source": "answer",
-                "emphasis": "quiet"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "tool",
-        "variant": "the check-slip board: a search field, three status filter ch",
-        "source": "active-codes",
-        "capability": "codes-explorer",
-        "motion": "rows for disputed codes expand to show both sources side by"
-      },
-      {
-        "type": "row",
-        "children": [
-          {
-            "type": "group",
-            "span": 5,
-            "children": [
-              {
-                "type": "prose",
-                "variant": "how the daily check runs, short paragraphs",
-                "source": "how-we-check",
-                "emphasis": "normal"
-              }
-            ]
-          },
-          {
-            "type": "group",
-            "span": 7,
-            "children": [
-              {
-                "type": "cards",
-                "variant": "reward slips: one card per reward family, value text large,",
-                "source": "rewards",
-                "span": 12
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "row",
-        "children": [
-          {
-            "type": "group",
-            "span": 12,
-            "children": [
-              {
-                "type": "table",
-                "variant": "retired slips: dimmed rows, no copy buttons, expiry verdict",
-                "source": "expired-codes",
-                "emphasis": "quiet",
-                "mobilePresentation": "cards"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "actions",
-        "variant": "one closing line and one link back to the table anchor",
-        "source": "how-we-check",
-        "label": "back-to-tool"
-      },
-      {
-        "type": "footer"
+      "headingTracking": "-0.01em",
+      "displayFloorBoost": 1.1,
+      "textureOpacity": 0,
+      "motion": {
+        "duration": 0.8,
+        "distance": 1,
+        "ease": "cubic-bezier(0.3,0,0.2,1)"
       }
-    ]
-  }
-},
-  "routeCompositions": {
-  "/contact/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "variant": "one headline naming the page and one sentence",
-          "emphasis": "lead"
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 5,
-              "collapse": "stack",
-              "children": [
-                {
-                  "type": "prose",
-                  "variant": "what to include and when to expect an answer",
-                  "source": "limits",
-                  "emphasis": "quiet"
-                },
-                {
-                  "type": "prose",
-                  "source": "response",
-                  "emphasis": "quiet"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "prose",
-          "source": "submit-new",
-          "emphasis": "normal"
-        },
-        {
-          "type": "prose",
-          "source": "other",
-          "emphasis": "quiet"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
+    },
+    "firstScreenBrief": "",
+    "brandVoice": {
+      "headline": "Checked today, down to each code.",
+      "lede": "Every A Bizarre Run code with its reward, its status and the date we last checked it — copy, redeem, go."
+    },
+    "signatureObject": "",
+    "subjectInventory": []
   },
-  "/privacy/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "emphasis": "lead"
-        },
-        {
-          "type": "prose",
-          "source": "what-we-collect",
-          "emphasis": "normal"
-        },
-        {
-          "type": "prose",
-          "source": "what-we-dont",
-          "emphasis": "normal"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/terms/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "emphasis": "lead"
-        },
-        {
-          "type": "prose",
-          "source": "unofficial",
-          "emphasis": "normal"
-        },
-        {
-          "type": "prose",
-          "source": "as-is",
-          "emphasis": "normal"
-        },
-        {
-          "type": "prose",
-          "source": "use",
-          "emphasis": "normal"
-        },
-        {
-          "type": "prose",
-          "source": "liability",
-          "emphasis": "normal"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/cookies/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "emphasis": "lead"
-        },
-        {
-          "type": "prose",
-          "source": "what-we-set",
-          "emphasis": "normal"
-        },
-        {
-          "type": "prose",
-          "source": "third-party",
-          "emphasis": "normal"
-        },
-        {
-          "type": "prose",
-          "source": "control",
-          "emphasis": "normal"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/": {
+  "composition": {
     "root": {
       "type": "shell",
       "children": [
@@ -611,303 +353,574 @@
         }
       ]
     }
-  }
-},
+  },
+  "routeCompositions": {
+    "/contact/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "one headline naming the page and one sentence",
+            "emphasis": "lead"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 5,
+                "collapse": "stack",
+                "children": [
+                  {
+                    "type": "prose",
+                    "variant": "what to include and when to expect an answer",
+                    "source": "limits",
+                    "emphasis": "quiet"
+                  },
+                  {
+                    "type": "prose",
+                    "source": "response",
+                    "emphasis": "quiet"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "prose",
+            "source": "submit-new",
+            "emphasis": "normal"
+          },
+          {
+            "type": "prose",
+            "source": "other",
+            "emphasis": "quiet"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/privacy/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "emphasis": "lead"
+          },
+          {
+            "type": "prose",
+            "source": "what-we-collect",
+            "emphasis": "normal"
+          },
+          {
+            "type": "prose",
+            "source": "what-we-dont",
+            "emphasis": "normal"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/terms/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "emphasis": "lead"
+          },
+          {
+            "type": "prose",
+            "source": "unofficial",
+            "emphasis": "normal"
+          },
+          {
+            "type": "prose",
+            "source": "as-is",
+            "emphasis": "normal"
+          },
+          {
+            "type": "prose",
+            "source": "use",
+            "emphasis": "normal"
+          },
+          {
+            "type": "prose",
+            "source": "liability",
+            "emphasis": "normal"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/cookies/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "emphasis": "lead"
+          },
+          {
+            "type": "prose",
+            "source": "what-we-set",
+            "emphasis": "normal"
+          },
+          {
+            "type": "prose",
+            "source": "third-party",
+            "emphasis": "normal"
+          },
+          {
+            "type": "prose",
+            "source": "control",
+            "emphasis": "normal"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 8,
+                "children": [
+                  {
+                    "type": "hero",
+                    "variant": "short: one headline line and one sentence, no badges, no sec",
+                    "emphasis": "lead",
+                    "motion": "none"
+                  },
+                  {
+                    "type": "statusStrip",
+                    "variant": "dated stamp strip: 'Checked on date' in stamp ink, plus the",
+                    "source": "answer",
+                    "label": "last-checked"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 4,
+                "sticky": true,
+                "collapse": "stack",
+                "children": [
+                  {
+                    "type": "prose",
+                    "variant": "one short answer paragraph, 2-3 lines",
+                    "source": "answer",
+                    "emphasis": "quiet"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "tool",
+            "variant": "the check-slip board: a search field, three status filter ch",
+            "source": "active-codes",
+            "capability": "codes-explorer",
+            "motion": "rows for disputed codes expand to show both sources side by"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 5,
+                "children": [
+                  {
+                    "type": "prose",
+                    "variant": "how the daily check runs, short paragraphs",
+                    "source": "how-we-check",
+                    "emphasis": "normal"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "cards",
+                    "variant": "reward slips: one card per reward family, value text large,",
+                    "source": "rewards",
+                    "span": 12
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 12,
+                "children": [
+                  {
+                    "type": "table",
+                    "variant": "retired slips: dimmed rows, no copy buttons, expiry verdict",
+                    "source": "expired-codes",
+                    "emphasis": "quiet",
+                    "mobilePresentation": "cards"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "actions",
+            "variant": "one closing line and one link back to the table anchor",
+            "source": "how-we-check",
+            "label": "back-to-tool"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    }
+  },
   "capabilities": [],
   "toolSpecs": [
-  {
-    "id": "codes-explorer",
-    "title": "A Bizarre Run code checker",
-    "jtbd": "The visitor filters the checked A Bizarre Run codes dataset by status and search, reads each code row with reward, status, per-source claims and the date last checked, and copies a working code with one tap.",
-    "inputs": [
-      {
-        "id": "status",
-        "kind": "select",
-        "label": "Status",
-        "options": [
-          {
-            "value": "all",
-            "label": "All"
-          },
-          {
-            "value": "working",
-            "label": "Working"
-          },
-          {
-            "value": "disputed",
-            "label": "Disputed"
-          },
-          {
-            "value": "expired",
-            "label": "Expired"
-          }
-        ]
+    {
+      "id": "codes-explorer",
+      "title": "A Bizarre Run code checker",
+      "jtbd": "The visitor filters the checked A Bizarre Run codes dataset by status and search, reads each code row with reward, status, per-source claims and the date last checked, and copies a working code with one tap.",
+      "inputs": [
+        {
+          "id": "status",
+          "kind": "select",
+          "label": "Status",
+          "options": [
+            {
+              "value": "all",
+              "label": "All"
+            },
+            {
+              "value": "working",
+              "label": "Working"
+            },
+            {
+              "value": "disputed",
+              "label": "Disputed"
+            },
+            {
+              "value": "expired",
+              "label": "Expired"
+            }
+          ]
+        },
+        {
+          "id": "search",
+          "kind": "text",
+          "label": "Search codes",
+          "placeholder": "e.g. UPDATE4"
+        }
+      ],
+      "output": {
+        "label": "Code slips",
+        "description": "One row per code: code string, reward text, dated status stamp, each source's claim (both shown for disputed codes), and a copy button on working codes. Copying a code shows Copied feedback on the pre"
       },
-      {
-        "id": "search",
-        "kind": "text",
-        "label": "Search codes",
-        "placeholder": "e.g. UPDATE4"
-      }
+      "acceptance": [
+        {
+          "id": "acc-working-visible",
+          "given": {
+            "status": "all"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "UPDATE4"
+            },
+            {
+              "kind": "contains",
+              "value": "400KLIKES"
+            },
+            {
+              "kind": "contains",
+              "value": "Working"
+            },
+            {
+              "kind": "contains",
+              "value": "Checked"
+            }
+          ]
+        },
+        {
+          "id": "acc-filter-expired",
+          "given": {
+            "status": "expired"
+          },
+          "expect": [
+            {
+              "kind": "not-contains",
+              "value": "UPDATE4"
+            },
+            {
+              "kind": "contains",
+              "value": "Expired"
+            }
+          ]
+        },
+        {
+          "id": "acc-copy-feedback",
+          "given": {
+            "search": "UPDATE4",
+            "status": "working"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "Copied"
+            }
+          ]
+        },
+        {
+          "id": "acc-search-narrow",
+          "given": {
+            "search": "400K",
+            "status": "all"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "400KLIKES"
+            },
+            {
+              "kind": "not-contains",
+              "value": "UPDATE4"
+            }
+          ]
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "Nothing is uploaded; filtering and copy happen in the visitor's browser."
+    }
+  ],
+  "runtimeRequirements": {
+    "requiresCapability": true,
+    "requiredCapabilityOperations": [],
+    "toolPromises": [
+      "The visitor filters the checked A Bizarre Run codes dataset by status and search, reads each code row with reward, status, per-source claims and the date last checked, and copies a working code with one tap."
     ],
-    "output": {
-      "label": "Code slips",
-      "description": "One row per code: code string, reward text, dated status stamp, each source's claim (both shown for disputed codes), and a copy button on working codes. Copying a code shows Copied feedback on the pre"
-    },
-    "acceptance": [
-      {
-        "id": "acc-working-visible",
-        "given": {
-          "status": "all"
-        },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "UPDATE4"
-          },
-          {
-            "kind": "contains",
-            "value": "400KLIKES"
-          },
-          {
-            "kind": "contains",
-            "value": "Working"
-          },
-          {
-            "kind": "contains",
-            "value": "Checked"
-          }
-        ]
-      },
-      {
-        "id": "acc-filter-expired",
-        "given": {
-          "status": "expired"
-        },
-        "expect": [
-          {
-            "kind": "not-contains",
-            "value": "UPDATE4"
-          },
-          {
-            "kind": "contains",
-            "value": "Expired"
-          }
-        ]
-      },
-      {
-        "id": "acc-copy-feedback",
-        "given": {
-          "search": "UPDATE4",
-          "status": "working"
-        },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "Copied"
-          }
-        ]
-      },
-      {
-        "id": "acc-search-narrow",
-        "given": {
-          "search": "400K",
-          "status": "all"
-        },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "400KLIKES"
-          },
-          {
-            "kind": "not-contains",
-            "value": "UPDATE4"
-          }
-        ]
-      }
-    ],
-    "execution": "client",
-    "privacy": "in-browser",
-    "privacyNote": "Nothing is uploaded; filtering and copy happen in the visitor's browser."
-  }
-],
-  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":[],"toolPromises":["The visitor filters the checked A Bizarre Run codes dataset by status and search, reads each code row with reward, status, per-source claims and the date last checked, and copies a working code with one tap."],"requiresAuth":false,"requiresBilling":false},
+    "requiresAuth": false,
+    "requiresBilling": false
+  },
   "publicSalesAllowed": false,
-  "freeFirstLaunch": null,
-  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "runtimePrivacy": {
+    "analytics": "aggregate",
+    "requiresConsent": false
+  },
   "demandSelectionHash": "7e54a62457714b7314c3f09714cb36bcc389810b9bba2d6630b29c1b0cf71c91",
   "assetPlan": [
-  {
-    "path": "/images/entities/code-update4.svg",
-    "subject": "UPDATE4",
-    "purpose": "",
-    "alt": "UPDATE4",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "code-update4",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/code-400klikes.svg",
-    "subject": "400KLIKES",
-    "purpose": "",
-    "alt": "400KLIKES",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "code-400klikes",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/code-disputed-batch.svg",
-    "subject": "19 further codes",
-    "purpose": "",
-    "alt": "19 further codes",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "code-disputed-batch",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/code-earlier-launch.svg",
-    "subject": "Earlier launch codes",
-    "purpose": "",
-    "alt": "Earlier launch codes",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "code-earlier-launch",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/src-progameguides.svg",
-    "subject": "Pro Game Guides",
-    "purpose": "",
-    "alt": "Pro Game Guides",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "src-progameguides",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/src-rocodes.svg",
-    "subject": "RoCodes",
-    "purpose": "",
-    "alt": "RoCodes",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "src-rocodes",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/src-bloxdaily.svg",
-    "subject": "Bloxdaily",
-    "purpose": "",
-    "alt": "Bloxdaily",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "src-bloxdaily",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  }
-],
+    {
+      "path": "/images/entities/code-update4.svg",
+      "subject": "UPDATE4",
+      "purpose": "",
+      "alt": "UPDATE4",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "code-update4",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/code-400klikes.svg",
+      "subject": "400KLIKES",
+      "purpose": "",
+      "alt": "400KLIKES",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "code-400klikes",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/code-disputed-batch.svg",
+      "subject": "19 further codes",
+      "purpose": "",
+      "alt": "19 further codes",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "code-disputed-batch",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/code-earlier-launch.svg",
+      "subject": "Earlier launch codes",
+      "purpose": "",
+      "alt": "Earlier launch codes",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "code-earlier-launch",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/src-progameguides.svg",
+      "subject": "Pro Game Guides",
+      "purpose": "",
+      "alt": "Pro Game Guides",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "src-progameguides",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/src-rocodes.svg",
+      "subject": "RoCodes",
+      "purpose": "",
+      "alt": "RoCodes",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "src-rocodes",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/src-bloxdaily.svg",
+      "subject": "Bloxdaily",
+      "purpose": "",
+      "alt": "Bloxdaily",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "src-bloxdaily",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    }
+  ],
   "recipeCss": ":root{--background:#171013;--surface:#241a1e;--surface-2:#2e2126;--text:#f6eceb;--text-dim:#c9b8b6;--accent:#ff4d8d;--accent-contrast:#2a0d18;--secondary:#3fd9c4;--radius-card:16px;--radius-slip:12px;--radius-ctl:10px;--font-head:'Chakra Petch','Segoe UI',sans-serif;--font-body:'Public Sans','Helvetica Neue',sans-serif}html{background:var(--background);color:var(--text);font-family:var(--font-body);line-height:1.6;font-size:17px}body{margin:0}h1,h2,h3{font-family:var(--font-head);font-weight:600;letter-spacing:-0.01em;text-wrap:balance}p,li,figcaption{text-wrap:pretty}a{color:var(--secondary)}.stamp{display:inline-flex;align-items:center;gap:.4em;background:var(--accent);color:var(--accent-contrast);border-radius:999px;padding:.2em .8em;font-family:var(--font-head);font-weight:600;font-size:.85rem}.stamp--retired{background:#4a3a40;color:#d9c9c7}.stamp--dual{background:var(--secondary);color:#0d2420}:focus-visible{outline:3px solid var(--secondary);outline-offset:2px}button,.chip,input,select,textarea{font-family:var(--font-body);border-radius:var(--radius-ctl)}button{min-height:44px;cursor:pointer}button:disabled,[aria-disabled='true']{opacity:.45;cursor:not-allowed}.btn-primary{background:var(--accent);color:var(--accent-contrast);border:0;padding:.7em 1.4em;font-weight:600}.btn-primary:hover{background:#ff6aa0}.btn-primary:active{background:#e83a7c}.btn-copied{background:var(--secondary);color:#0d2420}@media (max-width:900px){html{font-size:16px}button{min-height:52px}}@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}",
   "qualityContractVersion": "site-factory-v2.1@2.1.0",
   "runtimeCapabilityTruth": {
-  "executableCapabilityIds": [
-    "codes-explorer"
+    "executableCapabilityIds": [
+      "codes-explorer"
+    ],
+    "authE2E": false,
+    "billingE2E": false,
+    "backendMode": "WORKER_REQUIRED"
+  },
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;700&display=swap",
+    "https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;700&display=swap"
   ],
-  "authE2E": false,
-  "billingE2E": false,
-  "backendMode": "WORKER_REQUIRED"
-},
-  "fontLinks": ["https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;700&display=swap"],
   "ogImage": null,
   "brandLogo": "/brand/logo.svg",
   "footerGroups": [
-  {
-    "title": "Codes",
-    "links": [
-      {
-        "label": "Working codes",
-        "href": "/"
-      },
-      {
-        "label": "Report or submit a code",
-        "href": "/contact/"
-      }
-    ]
-  },
-  {
-    "title": "Site",
-    "links": [
-      {
-        "label": "Privacy",
-        "href": "/privacy/"
-      },
-      {
-        "label": "Terms",
-        "href": "/terms/"
-      },
-      {
-        "label": "Cookies",
-        "href": "/cookies/"
-      }
-    ]
-  }
-],
+    {
+      "title": "Codes",
+      "links": [
+        {
+          "label": "Working codes",
+          "href": "/"
+        },
+        {
+          "label": "Report or submit a code",
+          "href": "/contact/"
+        }
+      ]
+    },
+    {
+      "title": "Site",
+      "links": [
+        {
+          "label": "Privacy",
+          "href": "/privacy/"
+        },
+        {
+          "label": "Terms",
+          "href": "/terms/"
+        },
+        {
+          "label": "Cookies",
+          "href": "/cookies/"
+        }
+      ]
+    }
+  ],
   "footerNote": "Codes Bizarre Run is an unofficial fan reference and is not affiliated with the developer of A Bizarre Run or Roblox. Code statuses are checked by hand daily and can change without notice."
 }
