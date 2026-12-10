@@ -14,7 +14,7 @@ _(none yet)_
 _(none yet)_
 
 ## Product decisions
-_(none yet)_
+- 2026-12-10 · Analytics loads only via components/AnalyticsTags.tsx (production build only, reads lib/site-config.json → analyticsTags per key; ids never hardcoded); vendor hosts are allowlisted in scripts/csp-script-hosts.mjs. — why: 2026-12 repair: Shipsite found GA4 missing from the live production page; tags must stay config-driven so a later id change needs no code. (from run_bca578ce-c05)
 
 ## Open issues
 - 2026-12-09 · render_draft 首页首屏第三次因 owner Cloudflare 浏览器每日额度耗尽（owner_browser_unavailable:daily_allowance_spent）未出图；首页草稿已存档且 self_check 前置校验全绿，QA 阶段直接对存档草稿补渲染即可。 — why: 2026-12-09 设计轮再次命中同一配额阻塞；契约 check_design 已通过（components 与 tool_specs 断言已按门要求改写：断言须用 contains/not-contains 等，given 不得含 action 键；组件规范需在 prose 里带英文术语 primary button/secondary button/text input/slider 才被识别）。 [seen 2×] (from run_731514e8-4a2-design)
