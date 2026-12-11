@@ -246,7 +246,19 @@
 .hero { padding-block: 2rem 3rem; }
 .page-title { font-size: clamp(1.9rem, 4.5vw, 2.8rem); line-height: 1.15; margin: 0 0 0.9rem; }
 .hero-lede { max-width: 44rem; color: var(--text-dim); font-size: 1.05rem; }
-.cta-row { display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 1.25rem 0 1.75rem; }
+.cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: 1.25rem 0 1.75rem;
+  /* The CTA row reads at its box edge: the site's own surface-card
+   * treatment (same tokens as .toc) so the row starts on the content
+   * edge the page's other blocks share, not at the button's text inset. */
+  padding: 1rem 1.25rem;
+  background: var(--surface);
+  border: 1px solid #3a2a31;
+  border-radius: var(--radius-card);
+}
 .btn-secondary {
   display: inline-flex;
   align-items: center;
