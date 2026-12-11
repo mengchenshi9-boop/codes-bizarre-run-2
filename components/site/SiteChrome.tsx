@@ -3,10 +3,13 @@
 import { useState } from "react";
 import { usePathname } from "next/navigation";
 import type { SiteConfig } from "@/lib/site-config";
+import { SiteEvents } from "@/components/SiteEvents";
 import { uiStringsFor } from "@/lib/ui-strings";
 
 /** The site's shared header, driven by config: brand, config.nav with
- * aria-current from usePathname, a menu drawer on a phone. */
+ * aria-current from usePathname, a menu drawer on a phone. SiteEvents rides
+ * here (it renders nothing) so every page that shows the header reports
+ * page_view and export presses to the site's own record. */
 export function SiteHeader({ config, currentPath }: { config: SiteConfig; currentPath?: string }) {
   const pathname = currentPath ?? usePathname();
   const strings = uiStringsFor(config.language);
@@ -16,7 +19,9 @@ export function SiteHeader({ config, currentPath }: { config: SiteConfig; curren
   const isCurrent = (href: string) => normalize(pathname ?? "/") === normalize(href);
 
   return (
-    <header className="site-header">
+    <>
+      <SiteEvents />
+      <header className="site-header">
       <div className="wrap header-row">
         <a className="brand" href="/" aria-label={config.brandName}>
           {config.brandLogo ? (
@@ -65,7 +70,8 @@ export function SiteHeader({ config, currentPath }: { config: SiteConfig; curren
           </div>
         </nav>
       ) : null}
-    </header>
+      </header>
+    </>
   );
 }
 

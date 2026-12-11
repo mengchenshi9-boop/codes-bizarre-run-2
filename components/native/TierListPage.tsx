@@ -4,6 +4,7 @@ import { siteConfig } from "@/lib/site-config";
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import { DocSection, Prose } from "@/components/site/DocParts";
 import { uiStringsFor } from "@/lib/ui-strings";
+import { DATASET_CHECKED, formatDate } from "@/lib/codes-data";
 
 type TierRow = { tier: string; stand: string; reason: string };
 
@@ -33,7 +34,14 @@ function TierTableSection({ section }: { section: PageSection }) {
         <p key={index}><Prose text={paragraph} /></p>
       ))}
       {rows.length ? (
-        <div className="table-scroll">
+        <div>
+          {/* The how-stands-are-judged copy promises the last-updated date
+           * at the top of the table: this is that date, the same one the
+           * code board shows for its dataset. */}
+          <p className="doc-checked">
+            Table last updated: <time dateTime={DATASET_CHECKED}>{formatDate(DATASET_CHECKED)}</time>
+          </p>
+          <div className="table-scroll">
           <table className="data-table">
             <caption>{section.title}</caption>
             <thead>
@@ -53,6 +61,7 @@ function TierTableSection({ section }: { section: PageSection }) {
               ))}
             </tbody>
           </table>
+        </div>
         </div>
       ) : null}
     </section>

@@ -29,6 +29,7 @@ const primary = {
   emptyResult: "No code matches that filter.",
   countShowing: "{shown} of {total} codes",
   checkedOn: "Checked {date}",
+  claimsSameAs: "Same dated verdicts as {code} — read them on the row above.",
   navHome: "Codes",
   navContact: "Contact",
   navPrivacy: "Privacy",
