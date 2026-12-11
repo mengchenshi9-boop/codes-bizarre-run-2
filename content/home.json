@@ -1,8 +1,8 @@
 {
-  "title": "Codes Bizarre Run — Working A Bizarre Run Codes, Dated Daily",
+  "title": "Codes Bizarre Run — Working A Bizarre Run Codes, Checked By Hand",
   "description": "Codes Bizarre Run lists every A Bizarre Run code with its status, each source's claim and the date it was checked — including the codes the big code sites disagree about.",
-  "h1": "Codes Bizarre Run: every code checked daily",
-  "heroText": "Working right now: UPDATE4 and 400KLIKES (last checked 9 December 2026). Almost everything else in circulation is disputed: one big code site confirms only these two, another claims all 21 still work. So this page shows each code's status, what each source says, and the date of the newest claim — and when sources disagree, the code is marked disputed, not working. One tap copies a code straight into Roblox. This is an unofficial fan reference: no account, no sign-up.",
+  "h1": "Codes Bizarre Run: every code checked by hand, every check dated",
+  "heroText": "Working right now: UPDATE4 and 400KLIKES. Almost everything else in circulation is disputed: one big code site confirms only these two, another claims all 21 still work. So this page shows each code's status, what each source says, and the date each source was last read — and when sources disagree, the code is marked disputed, not working. One tap copies a code straight into Roblox. This is an unofficial fan reference: no account, no sign-up.",
   "ctas": [
     {
       "label": "See today's working codes",
@@ -304,7 +304,7 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "name": "Codes Bizarre Run — Working A Bizarre Run Codes, Dated Daily",
+        "name": "Codes Bizarre Run — Working A Bizarre Run Codes, Checked By Hand",
         "description": "Every A Bizarre Run code with its status, each source's claim and the date it was checked.",
         "publisher": {
           "@type": "Organization",

@@ -1,6 +1,6 @@
 {
-  "title": "A Bizarre Run Codes — Working Codes Checked Daily",
-  "description": "Every A Bizarre Run code with its reward, working status, each source's claim and the date we last checked it. One tap to copy, updated daily, no sign-in.",
+  "title": "A Bizarre Run Codes — Working Codes Checked By Hand",
+  "description": "Every A Bizarre Run code with its reward, working status, each source's claim and the date we last checked it. One tap to copy, every check dated, no sign-in.",
   "brandName": "Codes Bizarre Run",
   "domain": "codes-bizarre-run-2.shipsite-preview.dev",
   "language": "en",
@@ -9,7 +9,7 @@
     {
       "path": "/",
       "contentKey": "home",
-      "title": "Codes Bizarre Run — Working A Bizarre Run Codes, Dated Daily",
+      "title": "Codes Bizarre Run — Working A Bizarre Run Codes, Checked By Hand",
       "description": "Codes Bizarre Run lists every A Bizarre Run code with its status, each source's claim and the date it was checked — including the codes the big code sites disagree about.",
       "index": true,
       "canonical": "/",
@@ -971,7 +971,7 @@
       ]
     }
   ],
-  "footerNote": "Codes Bizarre Run is an unofficial fan reference and is not affiliated with the developer of A Bizarre Run or Roblox. Code statuses are checked by hand daily and can change without notice.",
+  "footerNote": "Codes Bizarre Run is an unofficial fan reference and is not affiliated with the developer of A Bizarre Run or Roblox. Code statuses are checked by hand and every check is dated; they can change without notice.",
   "analyticsTags": {
     "ga4": "G-DC3DDEE4KW"
   }

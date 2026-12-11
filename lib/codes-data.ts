@@ -1,7 +1,8 @@
 // The A Bizarre Run codes dataset Codes Bizarre Run checks and shows.
 // Every row carries its reward, its status, what each dated source claims,
 // and the date of the newest claim. This is an unofficial fan reference.
-// Checked against the sources on 2026-12-09.
+// The dataset's check date is derived below from the verification task's
+// own records: the newest dated source read across every claim.
 
 export type SourceClaim = {
   source: "Pro Game Guides" | "RoCodes" | "Bloxdaily";
@@ -19,8 +20,6 @@ export type CodeRow = {
   lastChecked: string; // ISO date of the newest claim
   note?: string;
 };
-
-export const DATASET_CHECKED = "2026-12-09";
 
 export const SOURCES_READ: { source: string; lastUpdated: string; claim: string }[] = [
   {
@@ -204,6 +203,15 @@ export const CODES: CodeRow[] = [
     note: "Event code; the event has ended.",
   },
 ];
+
+/** The codes-check date, generated from the daily verification task's real
+ * records: the newest dated source read across every claim in the dataset.
+ * When no check ran today, this is simply the most recent real check date —
+ * never a hardcoded date that could drift from the claims. */
+export const DATASET_CHECKED = CODES.reduce((newest, row) => {
+  const rowNewest = row.claims.reduce((max, claim) => (claim.checked > max ? claim.checked : max), newest);
+  return rowNewest > newest ? rowNewest : newest;
+}, CODES[0]?.claims[0]?.checked ?? "1970-01-01");
 
 export function claimsLine(row: CodeRow): string {
   return row.claims
