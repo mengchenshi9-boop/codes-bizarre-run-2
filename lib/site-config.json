@@ -166,6 +166,17 @@
       "navLabel": "Tier List",
       "lastModified": "2026-12-10",
       "canonical": "/tier-list/"
+    },
+    {
+      "path": "/stand-stats/",
+      "contentKey": "stand-stats",
+      "role": "guide",
+      "title": "A Bizarre Run Stand Stats — What Each Stat Means",
+      "description": "Every stand's damage, speed, cooldown and durability explained, plus which stats matter most for PvE grinding and PvP in A Bizarre Run.",
+      "index": true,
+      "navLabel": "Stand Stats",
+      "lastModified": "2026-12-11",
+      "canonical": "/stand-stats/"
     }
   ],
   "nav": [
@@ -176,6 +187,10 @@
     {
       "label": "Tier List",
       "href": "/tier-list/"
+    },
+    {
+      "label": "Stand Stats",
+      "href": "/stand-stats/"
     }
   ],
   "navGroups": [],

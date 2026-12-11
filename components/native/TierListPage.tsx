@@ -109,6 +109,11 @@ export default function TierListPage({ content }: NativeRouteProps) {
                 <p><Prose text={entry.answer} /></p>
               </div>
             ))}
+            <p className="doc-checked">
+              Want the numbers behind the tiers?{" "}
+              <a href="/stand-stats/">A Bizarre Run Stand Stats, Explained</a>{" "}
+              breaks down each stand's damage, speed, cooldown and durability.
+            </p>
           </article>
         </div>
       </main>
