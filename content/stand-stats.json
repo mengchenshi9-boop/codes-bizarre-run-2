@@ -94,6 +94,29 @@
       ]
     },
     {
+      "id": "stats-in-a-real-fight",
+      "title": "What each stat means in a real fight, with one example per stat",
+      "body": "A definition tells you what a stat tracks; a fight tells you what it buys. Here is each of the four stats with one stand from the table above doing the work.",
+      "items": [
+        {
+          "title": "Damage: Star Platinum: The World ends exchanges early",
+          "body": "Very high damage on high speed means its fights are over before the opponent's plan starts. Purple Haze plays the same card at range: very high damage-over-time clears a pack whether or not it lives to see the end of it."
+        },
+        {
+          "title": "Speed: Silver Chariot never lets the fight start",
+          "body": "Very high speed on the frailest body in the table (very low durability) means it lands the first hit, the second and the third — the fight it wins is the one the other stand never gets to begin."
+        },
+        {
+          "title": "Cooldown: Star Platinum: The World vs King Crimson",
+          "body": "A short cooldown keeps the time stop nearly always up; King Crimson's long one means every time erase has to be timed, which is exactly where a good opponent gets their window."
+        },
+        {
+          "title": "Durability: Cream and Crazy Diamond turn mistakes into recoveries",
+          "body": "Very high durability — Cream on raw bulk behind its void form, Crazy Diamond on self-healing that wins trades it was losing — turns a misread into a recovered position instead of a loss."
+        }
+      ]
+    },
+    {
       "id": "pve-vs-pvp",
       "title": "Which stats to weight: PvE grinding vs PvP",
       "body": "The same four stats don't carry equal weight in both halves of the game, and the table above shows why.",
@@ -113,9 +136,38 @@
       ]
     },
     {
+      "id": "archetype-weighting",
+      "title": "Stat weighting by stand archetype (melee, ranged, time-stop)",
+      "body": "The same four stats don't matter equally to every stand — weight them by what the stand is for. Three archetypes cover the current dataset:",
+      "items": [
+        {
+          "title": "Melee brawlers — weight speed and durability",
+          "body": "Star Platinum, Star Platinum: The World, Crazy Diamond and Silver Chariot all live inside the opponent's range. Speed decides who starts each exchange and durability decides who survives losing one; damage is welcome, but these stands usually carry enough of it."
+        },
+        {
+          "title": "Ranged and zoning stands — weight cooldown and damage",
+          "body": "Hierophant Green, Magician's Red, Killer Queen and Purple Haze control space from outside melee range, so their specials are the whole kit: a short cooldown keeps the pressure on and damage decides whether the zone actually kills. Durability is the stat they can afford to be weak in — if enemies reach them, the fight has already gone wrong."
+        },
+        {
+          "title": "Time-stop and burst stands — weight cooldown first",
+          "body": "The World, Star Platinum: The World and King Crimson revolve around one decisive window. Cooldown decides how often that window opens; damage decides whether the combo inside it ends the fight. King Crimson shows the cost of getting the balance wrong: very high damage on a long cooldown gives sharp opponents a beat to punish between stops."
+        }
+      ]
+    },
+    {
+      "id": "balance-patch-history",
+      "title": "How recent balance patches moved these stats",
+      "body": "Raw stat values shift with every balance pass — a rating that read very high in one patch can come back merely high in the next — but a stand's shape, what it is strong at and what it pays for that strength, holds between patches. That is why the table above rates the four stats instead of printing raw values: the shape is the part a patch rarely moves. The tier list is re-checked after every patch on the same dataset, and when a pass does shift a number, [the updates page](/updates/) records what changed and which codes it brought — check it before trusting an older guide's numbers."
+    },
+    {
+      "id": "stats-and-tier-list",
+      "title": "Reading stats and the tier list together",
+      "body": "The [stand tier list](/tier-list/) ranks all twelve stands from S to C on the same tested dataset as the stat table above, so the two never disagree: the tier list tells you where a stand lands, the stat line tells you why. Read together, the rankings become actionable — a lower-tier stand with one very high stat can still be the right pick for the mode that weights that stat, like Killer Queen, whose low damage keeps it out of the top tiers while its short cooldown makes it a genuine PvP pick. And when a tier list and a stat table come from different datasets, that is the sign to trust neither; ours come from the same rows."
+    },
+    {
       "id": "codes-and-stands",
       "title": "How codes connect to stands",
-      "body": "Stands come from Arrows: use one, take the roll, keep the result or move on. Rokas reset your stand so you can roll again — which is how you move from a poor pull to a stand whose stat line you actually want. Both items come from code rewards: the codes we verify hand out Arrows and Rokas directly, and nothing else you need for rolling. One thing we deliberately don't claim: no code on our verified list grants a direct stat boost to your stand, so any page telling you otherwise is making it up. Stat lines are fixed per stand — the only lever codes give you is more rolls."
+      "body": "Stands come from Arrows: use one, take the roll, keep the result or move on. Rokas reset your stand so you can roll again — which is how you move from a poor pull to a stand whose stat line you actually want. Both items come from code rewards: the codes we verify hand out Arrows and Rokas directly, and nothing else you need for rolling. One thing we deliberately don't claim: no code on our verified list grants a direct stat boost to your stand, so any page telling you otherwise is making it up. Stat lines are fixed per stand — play unlocks more of the line you rolled, but the line itself never moves, and the only lever codes give you is more rolls."
     },
     {
       "id": "next-steps",
@@ -123,14 +175,5 @@
       "body": "Ready to roll for a stand with the stat line you want? The [codes list on the homepage](/) is where the free Arrows and Rokas come from — each code carries its own sources, conflict notes and check date. Once you've pulled something, see where it lands with the reasons behind every ranking on the [stand tier list](/tier-list/), which uses the same dataset as the stat table above. When a balance pass shifts a number, [the updates page](/updates/) records what changed and which codes it brought."
     }
   ],
-  "faq": [
-    {
-      "question": "Why ratings instead of raw numbers?",
-      "answer": "Raw stat values shift with every balance pass, but a stand's shape — what it's strong at, what it pays for it — holds between patches. Ratings describe that shape as it plays at full potential, and the whole table is re-checked after each patch the same way the tier list is."
-    },
-    {
-      "question": "Can I raise a stand's stats after pulling it?",
-      "answer": "Not directly. A stand's stat line is its stat line — what changes is how much of it you unlock through investment and play. If the line itself doesn't suit the mode you play, the fix is a Roka and another roll, not grinding."
-    }
-  ]
+  "faq": []
 }
