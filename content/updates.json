@@ -95,11 +95,7 @@
   "faq": [
     {
       "question": "How often does A Bizarre Run update?",
-      "answer": "The game runs on a weekly update rhythm, with extra drops outside that cadence when milestones hit — like-goal rewards, for example — and occasional compensation releases after shutdowns. Each of those gets its own dated entry in the log, not just the scheduled weekly ones."
-    },
-    {
-      "question": "When do new codes drop?",
-      "answer": "Almost always alongside one of those events: a weekly update, a like milestone being reached, or a compensation release. That's why the log records the codes each update added — the fastest way to catch a new code is to know when the update that carried it went live."
+      "answer": "The game runs on a weekly update rhythm, with extra drops outside that cadence when milestones hit — like-goal rewards, for example — and occasional compensation releases after shutdowns. Codes almost always drop alongside those weekly updates, like-milestone releases or compensation releases, so when an update goes live the fastest way to catch its fresh code is to jump back to the [homepage codes table](/) and copy it while it redeems. Each of those gets its own dated entry in the log, not just the scheduled weekly ones."
     },
     {
       "question": "Why doesn't a code from an old update work anymore?",
