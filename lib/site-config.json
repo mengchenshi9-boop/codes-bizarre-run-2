@@ -177,6 +177,17 @@
       "navLabel": "Stand Stats",
       "lastModified": "2026-12-11",
       "canonical": "/stand-stats/"
+    },
+    {
+      "path": "/updates/",
+      "contentKey": "updates",
+      "role": "guide",
+      "title": "A Bizarre Run Updates — What Changed & New Codes",
+      "description": "Every A Bizarre Run update dated line by line, with the codes each one added or expired and stand balance changes — verified sources, no Discord digging.",
+      "index": true,
+      "navLabel": "Updates",
+      "lastModified": "2026-12-11",
+      "canonical": "/updates/"
     }
   ],
   "nav": [
@@ -191,6 +202,10 @@
     {
       "label": "Stand Stats",
       "href": "/stand-stats/"
+    },
+    {
+      "label": "Updates",
+      "href": "/updates/"
     }
   ],
   "navGroups": [],
@@ -927,6 +942,10 @@
         {
           "label": "Working codes",
           "href": "/"
+        },
+        {
+          "label": "Update history",
+          "href": "/updates/"
         },
         {
           "label": "Report or submit a code",

@@ -1,0 +1,109 @@
+{
+  "title": "A Bizarre Run Updates — What Changed & New Codes",
+  "description": "Every A Bizarre Run update dated line by line, with the codes each one added or expired and stand balance changes — verified sources, no Discord digging.",
+  "h1": "A Bizarre Run Updates: What Changed and New Codes",
+  "heroText": "Every A Bizarre Run update matters twice: once for what it changes in the game, and once for the codes it brings or kills. This page logs both, line by line — what shipped, which codes the update added or expired, and any stand balance changes — with the sources and observation dates behind each entry. It stays in sync with the codes table on the homepage, so the history and today's working codes never disagree.",
+  "ctas": [
+    {
+      "label": "See today's working codes",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Read the stand tier list",
+      "href": "/tier-list/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "latest-update",
+      "title": "The newest update, and the codes it brought",
+      "body": "The top entry of the log is always the most recent update, dated the day we verified it. It answers the two questions you came with: what actually changed in the game, and which codes that update added. When an update ships new codes, they go live in the new-code block on the homepage the same day we confirm them — each one with its own sources and check date, so you can redeem without wondering whether the code is real.",
+      "items": [
+        {
+          "title": "What shipped",
+          "body": "The update's actual content — new stands, reworks, fixes, event changes — in one or two plain lines, not pasted patch-note walls."
+        },
+        {
+          "title": "Codes it added",
+          "body": "Every code the update introduced, listed with its reward and the date we confirmed it working, carried over from our verification notes."
+        },
+        {
+          "title": "Codes it retired",
+          "body": "If the update expired codes — event windows closing, old milestone rewards being switched off — the entry says which ones, so a code that worked last week doesn't ambush you this week."
+        }
+      ]
+    },
+    {
+      "id": "update-history",
+      "title": "Every update, line by line",
+      "body": "Below the newest entry, the history runs in order: one dated line per update, oldest to newest, so you can see the game's rhythm and find exactly when a code you remember entered or left the pool. A line is deliberately short — it's a record, not an essay.",
+      "items": [
+        {
+          "title": "Date",
+          "body": "The day the update was observed and verified — the same observation date that appears on every code entry it touched."
+        },
+        {
+          "title": "What shipped",
+          "body": "The change itself, named in a line: a new stand, an event, a rebalance, a fix wave."
+        },
+        {
+          "title": "Codes added or expired",
+          "body": "The codes the update created or killed, so the history doubles as a code timeline when you're trying to work out where a code came from."
+        },
+        {
+          "title": "Balance changes",
+          "body": "Which stands moved and how — kept brief here, expanded under stand balance below."
+        }
+      ]
+    },
+    {
+      "id": "codes-per-update",
+      "title": "What each update meant for codes",
+      "body": "An update's code record is only useful if it matches what the codes do today, so every entry is rechecked against the homepage codes table. If an update added a code that has since stopped working, the history keeps the record of when it was added, while the table moves it to the expired block — the past stays intact, the present stays honest. The same recheck runs the other way: a code listed as working in an old entry that still redeems today stays flagged working in the table, with its sources and observation dates shown side by side. When sources disagree about a code, we show the disagreement rather than quietly picking a side — how we settle it is covered under verification below. Today's states, with each code's own sources and check date, live in the [codes table on the homepage](/)."
+    },
+    {
+      "id": "stand-balance",
+      "title": "Stand balance changes, update by update",
+      "body": "When a patch touches stands, the update log records which stands moved and which of their numbers changed. Because a balance change on paper and a balance change in a fight aren't the same thing, the effects are read through the same tested dataset the rankings use: what each changed number does in practice is explained on the [stand stats page](/stand-stats/), and every patch is followed by a re-check of where each stand lands, with the reasoning behind the new order on the [tier list](/tier-list/). Read together, the three tell you not just that King Crimson's cooldown shifted, but what that shift costs you in an actual fight."
+    },
+    {
+      "id": "how-verified",
+      "title": "How update notes are verified",
+      "body": "Every entry in this log is checked against named public sources before it's written down — no forum rumours, no secondhand screenshots. Each source is dated with the day we observed it, so you can judge freshness for yourself instead of trusting an undated list.",
+      "items": [
+        {
+          "title": "Official sources first",
+          "body": "The game's own announcements and its official Discord code channel are checked for every update, and anything they state is taken as the primary record of what shipped and which codes were released."
+        },
+        {
+          "title": "Code-listing sites as corroboration",
+          "body": "The major public code pages — Pro Game Guides, RoCodes and Bloxdaily — are checked for the same update, and their claims about which codes work are recorded with their observation dates."
+        },
+        {
+          "title": "The newer-source rule",
+          "body": "When two sources disagree about a code's state, the one with the newer observation date wins — and the disagreement itself is shown on the code's entry rather than averaged away, so you always know what's certain and what isn't."
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Where to go next",
+      "body": "If you came here to redeem rather than read: the [homepage codes table](/) is the working list — every code that redeems today, each with its reward, sources and check date, verified daily. Once you've cashed in your Arrows and Rokas and rolled a stand, the [tier list](/tier-list/) tells you whether to keep it or roll again, and the [stand stats page](/stand-stats/) explains exactly what you're working with."
+    }
+  ],
+  "faq": [
+    {
+      "question": "How often does A Bizarre Run update?",
+      "answer": "The game runs on a weekly update rhythm, with extra drops outside that cadence when milestones hit — like-goal rewards, for example — and occasional compensation releases after shutdowns. Each of those gets its own dated entry in the log, not just the scheduled weekly ones."
+    },
+    {
+      "question": "When do new codes drop?",
+      "answer": "Almost always alongside one of those events: a weekly update, a like milestone being reached, or a compensation release. That's why the log records the codes each update added — the fastest way to catch a new code is to know when the update that carried it went live."
+    },
+    {
+      "question": "Why doesn't a code from an old update work anymore?",
+      "answer": "Codes are time-limited by the developers: when the event or release window they belonged to closes, the code stops redeeming, and there's nothing a code site can do about it. The update history keeps the record of when it was added so you can see its full lifespan, and the homepage table is where the current working-or-expired state is kept up to date."
+    }
+  ]
+}
