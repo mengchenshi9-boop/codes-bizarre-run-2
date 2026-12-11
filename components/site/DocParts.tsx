@@ -13,11 +13,10 @@ export function Prose({ text }: { text: string }) {
         const match = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
         if (!match) return <span key={index}>{part}</span>;
         const external = /^https?:/.test(match[2]);
-        const href = external || match[2].startsWith("#") ? match[2] : `#${match[2]}`;
         return (
           <a
             key={index}
-            href={href}
+            href={match[2]}
             {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
           >
             {match[1]}

@@ -1,0 +1,136 @@
+{
+  "title": "A Bizarre Run Stand Stats — What Each Stat Means",
+  "description": "Every stand's damage, speed, cooldown and durability explained, plus which stats matter most for PvE grinding and PvP in A Bizarre Run.",
+  "h1": "A Bizarre Run Stand Stats, Explained",
+  "heroText": "Four numbers sit behind every stand in A Bizarre Run: damage, speed, cooldown and durability. This page defines what each one actually does in a fight, rates all twelve stands in the current dataset on all four, and tells you which stats to weight when you're grinding story content versus fighting other players. If you'd rather start from the rankings, the tier list puts the same stands in order from S to C.",
+  "ctas": [
+    {
+      "label": "Get free Arrows and Rokas",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "See which stands rank best",
+      "href": "/tier-list/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-each-stat-does",
+      "title": "What each stat actually does",
+      "body": "The four stats answer four different questions about a stand, and reading them together is what tells you how it plays.",
+      "items": [
+        {
+          "title": "Damage",
+          "body": "How much a stand's hits take off, and how quickly it ends a fight. High damage shortens every encounter; low damage means you win on attrition instead."
+        },
+        {
+          "title": "Speed",
+          "body": "How fast the stand attacks and moves. Speed decides who lands hits first and whether you can close distance or escape — the difference between dictating a fight and reacting to one."
+        },
+        {
+          "title": "Cooldown",
+          "body": "How long you wait between a stand's special abilities — time stops, void forms, bombs. Short cooldowns mean your best move is almost always up; long ones mean timing each use carefully."
+        },
+        {
+          "title": "Durability",
+          "body": "How much punishment you take before going down, including self-healing. High durability forgives mistakes; low durability means one bad read ends the fight."
+        }
+      ]
+    },
+    {
+      "id": "stat-table",
+      "title": "Every stand, all four stats",
+      "body": "Ratings are drawn from the same tested dataset behind the tier list — each stand played to full potential and re-checked after balance patches. Read a row left to right to see a stand's shape at a glance: strong stats, weak stats, and what that costs you.",
+      "items": [
+        {
+          "title": "Star Platinum: The World",
+          "body": "Damage: very high · Speed: high · Cooldown: short · Durability: high"
+        },
+        {
+          "title": "Gold Experience Requiem",
+          "body": "Damage: high · Speed: moderate · Cooldown: moderate · Durability: very high"
+        },
+        {
+          "title": "King Crimson",
+          "body": "Damage: very high · Speed: high · Cooldown: long · Durability: moderate"
+        },
+        {
+          "title": "The World",
+          "body": "Damage: high · Speed: high · Cooldown: moderate · Durability: moderate"
+        },
+        {
+          "title": "Cream",
+          "body": "Damage: high · Speed: moderate · Cooldown: long · Durability: very high"
+        },
+        {
+          "title": "Killer Queen",
+          "body": "Damage: low · Speed: moderate · Cooldown: short · Durability: moderate"
+        },
+        {
+          "title": "Star Platinum",
+          "body": "Damage: very high · Speed: high · Cooldown: short · Durability: moderate"
+        },
+        {
+          "title": "Hierophant Green",
+          "body": "Damage: moderate · Speed: low · Cooldown: short · Durability: moderate"
+        },
+        {
+          "title": "Crazy Diamond",
+          "body": "Damage: low · Speed: moderate · Cooldown: moderate · Durability: very high"
+        },
+        {
+          "title": "Silver Chariot",
+          "body": "Damage: moderate · Speed: very high · Cooldown: moderate · Durability: very low"
+        },
+        {
+          "title": "Magician's Red",
+          "body": "Damage: moderate · Speed: moderate · Cooldown: moderate · Durability: moderate"
+        },
+        {
+          "title": "Purple Haze",
+          "body": "Damage: very high · Speed: moderate · Cooldown: long · Durability: low"
+        }
+      ]
+    },
+    {
+      "id": "pve-vs-pvp",
+      "title": "Which stats to weight: PvE grinding vs PvP",
+      "body": "The same four stats don't carry equal weight in both halves of the game, and the table above shows why.",
+      "items": [
+        {
+          "title": "For PvE grinding, weight damage and cooldown",
+          "body": "Story content is a volume game: the faster each fight ends, the faster you grind, so damage is the stat that pays every minute. Cooldown matters next, because a short wait between specials keeps clear speed steady across long sessions. Silver Chariot's speed is wasted on mobs that die in a few hits, while Purple Haze's very high damage-over-time clears packs regardless of its weak durability — story enemies rarely live long enough to punish it."
+        },
+        {
+          "title": "For PvP, weight cooldown and durability",
+          "body": "Players punish mistakes, so the stats that decide fights shift. Cooldown becomes the deciding axis — King Crimson's long wait between time erases gives good opponents a window, which is why burst damage alone doesn't make it effortless there. Durability decides how many misreads you survive: Cream and Gold Experience Requiem are hard to kill for exactly this reason, and Crazy Diamond's self-healing turns traded damage in its favour. Speed is the swing stat — Silver Chariot's very high speed makes it a genuine PvP menace despite the frailest body in the game."
+        },
+        {
+          "title": "The one-stat shortcut",
+          "body": "If you only check one stat before rolling: damage for grinding, cooldown for PvP. A stand weak in your mode's priority stat will fight the whole game uphill, whatever its other ratings say."
+        }
+      ]
+    },
+    {
+      "id": "codes-and-stands",
+      "title": "How codes connect to stands",
+      "body": "Stands come from Arrows: use one, take the roll, keep the result or move on. Rokas reset your stand so you can roll again — which is how you move from a poor pull to a stand whose stat line you actually want. Both items come from code rewards: the codes we verify hand out Arrows and Rokas directly, and nothing else you need for rolling. One thing we deliberately don't claim: no code on our verified list grants a direct stat boost to your stand, so any page telling you otherwise is making it up. Stat lines are fixed per stand — the only lever codes give you is more rolls."
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "body": "Ready to roll for a stand with the stat line you want? The [codes list on the homepage](/) is where the free Arrows and Rokas come from — each code carries its own sources, conflict notes and check date. Once you've pulled something, see where it lands with the reasons behind every ranking on the [stand tier list](/tier-list/), which uses the same dataset as the stat table above."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Why ratings instead of raw numbers?",
+      "answer": "Raw stat values shift with every balance pass, but a stand's shape — what it's strong at, what it pays for it — holds between patches. Ratings describe that shape as it plays at full potential, and the whole table is re-checked after each patch the same way the tier list is."
+    },
+    {
+      "question": "Can I raise a stand's stats after pulling it?",
+      "answer": "Not directly. A stand's stat line is its stat line — what changes is how much of it you unlock through investment and play. If the line itself doesn't suit the mode you play, the fix is a Roka and another roll, not grinding."
+    }
+  ]
+}
