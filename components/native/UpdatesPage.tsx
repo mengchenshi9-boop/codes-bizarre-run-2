@@ -3,6 +3,7 @@ import { siteConfig } from "@/lib/site-config";
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import { DocSection, Prose } from "@/components/site/DocParts";
 import { uiStringsFor } from "@/lib/ui-strings";
+import { DATASET_CHECKED, formatDate } from "@/lib/codes-data";
 
 /** A Bizarre Run Updates — the guide page: what each update changed,
  * which codes it brought or retired, and how the entries are verified.
@@ -20,6 +21,12 @@ export default function UpdatesPage({ content }: NativeRouteProps) {
         <div className="wrap section doc prose-col">
           <article>
             <h1 className="page-title">{content.h1}</h1>
+            {/* The page strategy commits to show_last_updated: the log is
+             * only useful dated, so the real dataset check date shows here,
+             * the same date the homepage codes table and the data pages use. */}
+            <p className="doc-checked">
+              Log last updated: <time dateTime={DATASET_CHECKED}>{formatDate(DATASET_CHECKED)}</time>
+            </p>
             <p className="hero-lede"><Prose text={content.heroText} /></p>
             {ctas.length ? (
               <div className="cta-row">
