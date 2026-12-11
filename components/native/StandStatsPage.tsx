@@ -122,8 +122,9 @@ export default function StandStatsPage({ content }: NativeRouteProps) {
             ))}
             <p className="doc-checked">
               Reading this beside the rankings helps: the <a href="/tier-list/">stand tier list</a> judges
-              the same stands on damage, utility and survivability, and the{" "}
-              <a href="/">codes table</a> has the free Arrows and Rokas to roll for them.
+              the same stands on damage, utility and survivability, the{" "}
+              <a href="/">codes table</a> has the free Arrows and Rokas to roll for them, and{" "}
+              <a href="/updates/">the updates page</a> explains what each patch changed in these numbers.
             </p>
           </article>
         </div>
