@@ -113,6 +113,91 @@ export function cacheControlFor(pathname, status) {
 // Simple per-visitor rate limit for POST /api/_site/contact. Kept in the
 // isolate's memory: it resets on redeploy and is not shared across
 // colos, which is fine for an abuse brake, not for accounting.
+/** Task events (page views, task_start/complete/error steps) into D1 shipsite_events. */
+const EVENT_NAME = /^[a-z][a-z0-9_]{1,39}$/;
+// Never accepted: buying steps belong to the payment platform's own record, not the site's.
+const RESERVED_EVENTS = /^(checkout_|purchase$|refund$)/;
+const eventRate = new Map();
+const EVENT_WINDOW_MS = 10 * 60 * 1000;
+const EVENT_LIMIT = 600;
+
+function eventAllowed(key) {
+  const now = Date.now();
+  let entry = eventRate.get(key);
+  if (!entry || now - entry.start > EVENT_WINDOW_MS) {
+    entry = { start: now, count: 0 };
+    eventRate.set(key, entry);
+  }
+  entry.count += 1;
+  if (eventRate.size > 10000) eventRate.clear();
+  return entry.count <= EVENT_LIMIT;
+}
+
+const eventHex = () => Array.from(crypto.getRandomValues(new Uint8Array(8)), (b) => b.toString(16).padStart(2, "0")).join("");
+
+/** Props stay a few short scalar values; anything a visitor could have typed never lands in the record. */
+function eventProps(raw) {
+  if (!raw || typeof raw !== "object" || Array.isArray(raw)) return {};
+  const out = {};
+  for (const [key, value] of Object.entries(raw).slice(0, 12)) {
+    if (!/^[a-z][a-z0-9_]{0,39}$/.test(key)) continue;
+    if (typeof value === "number" && Number.isFinite(value)) out[key] = Math.round(value * 1000) / 1000;
+    else if (typeof value === "boolean") out[key] = value;
+    else if (typeof value === "string" && value.length <= 100) out[key] = value;
+  }
+  return out;
+}
+
+// The table's shape (migrations/0002_events.sql, 0003_events_sid.sql) is made
+// sure of lazily, once per isolate: a fresh database the deploy or the local
+// checker starts with (no migrations applied) still records its first event
+// instead of failing it. Idempotent, so the migrations stay harmless.
+let eventsSchemaReady = null;
+function ensureEventsSchema(db) {
+  if (!eventsSchemaReady) {
+    eventsSchemaReady = db.batch([
+      db.prepare("CREATE TABLE IF NOT EXISTS shipsite_events (id TEXT PRIMARY KEY, name TEXT, path TEXT, props TEXT, occurred_at TEXT, sid TEXT NOT NULL DEFAULT '')"),
+      db.prepare("CREATE INDEX IF NOT EXISTS idx_shipsite_events_occurred_at ON shipsite_events (occurred_at)"),
+    ]).then(() => true).catch((error) => { eventsSchemaReady = null; throw error; });
+  }
+  return eventsSchemaReady;
+}
+
+async function handleEvent(request, env) {
+  if (request.method !== "POST") return json({ ok: false, error: "method_not_allowed" }, 405);
+  if (!env.DB) return json({ ok: false, error: "db_unavailable" }, 503);
+  await ensureEventsSchema(env.DB);
+  // QA's visits carry their own id; rate limiting must not hold a probe back.
+  const visitor = request.headers.get("x-shipsite-qa-visit") || request.headers.get("CF-Connecting-IP") || "unknown";
+  if (!eventAllowed(visitor)) return json({ ok: false, error: "too_many_requests" }, 429);
+  let body;
+  try {
+    body = await request.json();
+  } catch {
+    return json({ ok: false, error: "bad_json" }, 400);
+  }
+  const name = typeof body?.name === "string" ? body.name : "";
+  if (!EVENT_NAME.test(name)) return json({ ok: false, error: "invalid_name" }, 400);
+  if (RESERVED_EVENTS.test(name)) return json({ ok: false, error: "reserved_name" }, 400);
+  const path = typeof body?.path === "string" && body.path.startsWith("/") && body.path.length <= 200 ? body.path : "/";
+  const props = eventProps(body?.props);
+  const sid = typeof body?.sid === "string" && /^[0-9a-f]{16}$/.test(body.sid) ? body.sid : "";
+  await env.DB.prepare("INSERT INTO shipsite_events (id, name, path, props, occurred_at, sid) VALUES (?, ?, ?, ?, ?, ?)")
+    .bind(`evt_${eventHex()}`, name, path, JSON.stringify(props), new Date().toISOString(), sid)
+    .run();
+  // Housekeeping now and then: the record keeps 90 days.
+  if (Math.random() < 0.02) {
+    try {
+      await env.DB.prepare("DELETE FROM shipsite_events WHERE occurred_at < ?")
+        .bind(new Date(Date.now() - 90 * 24 * 3600 * 1000).toISOString())
+        .run();
+    } catch {
+      // housekeeping is best-effort
+    }
+  }
+  return json({ ok: true });
+}
+
 const contactRate = new Map();
 function contactAllowed(ip) {
   const now = Date.now();
@@ -153,6 +238,14 @@ export default {
         return await handleContact(request, env);
       } catch (error) {
         console.warn(`contact-store-failed: ${error?.message ?? error}`);
+        return json({ ok: false, error: "store_failed" }, 500);
+      }
+    }
+    if (new URL(request.url).pathname === "/api/_site/events") {
+      try {
+        return await handleEvent(request, env);
+      } catch (error) {
+        console.warn(`event-store-failed: ${error?.message ?? error}`);
         return json({ ok: false, error: "store_failed" }, 500);
       }
     }

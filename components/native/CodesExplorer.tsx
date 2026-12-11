@@ -1,17 +1,49 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { CODES, DATASET_CHECKED, formatDate, type CodeRow } from "@/lib/codes-data";
 import { formatMessage, uiStringsFor } from "@/lib/ui-strings";
+import { attemptId, track } from "@/lib/shipsite-events";
 
 /** The code board: filter the checked dataset by status and search, read
  * every source's dated claim per code, copy the working ones in one tap.
- * Everything runs in the visitor's browser; nothing is uploaded. */
+ * The tool itself runs in the visitor's browser; only anonymous step counts
+ * (task_start / task_complete / task_error, never the typed search text) are
+ * reported, as the privacy page states. */
 export default function CodesExplorer({ language }: { language: string }) {
   const strings = uiStringsFor(language);
   const [status, setStatus] = useState("all");
   const [query, setQuery] = useState("");
   const [copied, setCopied] = useState<string | null>(null);
+
+  // Step instrumentation (the plan's events, prd.md §5): every copy press,
+  // every filter change and every settled search is one task event with its
+  // own attempt id, so the funnel reads per-step usage — a retry or a second
+  // copy is its own row, never swallowed by the kit's 1s dedupe. The search
+  // event carries the result count, never the typed text.
+  const press = useRef(0);
+  const attemptFor = () => {
+    press.current += 1;
+    return `${attemptId()}.${press.current}`;
+  };
+
+  useEffect(() => {
+    track("task_start", { entry: "view", status_filter: "all" });
+  }, []);
+
+  const searchTimer = useRef<number | null>(null);
+  const lastSearch = useRef<string | null>(null);
+  function reportSearch(settled: string) {
+    if (settled === lastSearch.current) return;
+    lastSearch.current = settled;
+    const q = settled.toLowerCase();
+    const results = CODES.filter((row) => {
+      if (status !== "all" && row.status !== status) return false;
+      if (!q) return true;
+      return row.code.toLowerCase().includes(q) || row.reward.toLowerCase().includes(q);
+    }).length;
+    track("task_start", { entry: "search", results, attempt_id: attemptFor() });
+  }
 
   const rows = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -23,11 +55,17 @@ export default function CodesExplorer({ language }: { language: string }) {
   }, [status, query]);
 
   function copyCode(row: CodeRow) {
+    const attempt = attemptFor();
     // Feedback first: a clipboard that hangs or is denied must not swallow it.
     setCopied(row.code);
-    void navigator.clipboard?.writeText(row.code).catch(() => {
-      /* denied clipboard: the code is on screen, the visitor can select it */
-    });
+    if (navigator.clipboard?.writeText) {
+      navigator.clipboard.writeText(row.code).then(
+        () => track("task_complete", { attempt_id: attempt, code: row.code, status: row.status }),
+        () => track("task_error", { attempt_id: attempt, code: row.code, reason: "clipboard_denied" }),
+      );
+    } else {
+      track("task_error", { attempt_id: attempt, code: row.code, reason: "clipboard_unavailable" });
+    }
     window.setTimeout(() => {
       setCopied((current) => (current === row.code ? null : current));
     }, 2000);
@@ -56,7 +94,11 @@ export default function CodesExplorer({ language }: { language: string }) {
             name="status"
             data-tool-input="status"
             value={status}
-            onChange={(event) => setStatus(event.target.value)}
+            onChange={(event) => {
+              const value = event.target.value;
+              setStatus(value);
+              track("task_start", { entry: "filter", status_filter: value, attempt_id: attemptFor() });
+            }}
           >
             <option value="all">{strings.filterAll}</option>
             <option value="working">{strings.filterWorking}</option>
@@ -74,7 +116,12 @@ export default function CodesExplorer({ language }: { language: string }) {
             type="search"
             placeholder={strings.placeholderSearch}
             value={query}
-            onChange={(event) => setQuery(event.target.value)}
+            onChange={(event) => {
+              const value = event.target.value;
+              setQuery(value);
+              if (searchTimer.current !== null) window.clearTimeout(searchTimer.current);
+              searchTimer.current = window.setTimeout(() => reportSearch(value.trim()), 500);
+            }}
           />
         </div>
       </div>
