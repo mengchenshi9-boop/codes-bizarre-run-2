@@ -4,6 +4,7 @@ import { siteConfig } from "@/lib/site-config";
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import { DocSection, Prose } from "@/components/site/DocParts";
 import { uiStringsFor } from "@/lib/ui-strings";
+import { DATASET_CHECKED, formatDate } from "@/lib/codes-data";
 
 /** One stand's stat line, split on the approved words' own separators
  * ("Damage: very high · Speed: high · …") so each stat lands in its own
@@ -40,7 +41,13 @@ function StatTableSection({ section }: { section: PageSection }) {
         <p key={index}><Prose text={paragraph} /></p>
       ))}
       {rows.length && columns.length ? (
-        <div className="table-scroll">
+        <div>
+          {/* The stats copy promises the same re-checked dataset date the
+           * tier list shows: this is that date. */}
+          <p className="doc-checked">
+            Table last updated: <time dateTime={DATASET_CHECKED}>{formatDate(DATASET_CHECKED)}</time>
+          </p>
+          <div className="table-scroll">
           <table className="data-table">
             <caption>{section.title}</caption>
             <thead>
@@ -62,6 +69,7 @@ function StatTableSection({ section }: { section: PageSection }) {
               ))}
             </tbody>
           </table>
+        </div>
         </div>
       ) : (
         <DocSection section={section} headingLevel={2} />
