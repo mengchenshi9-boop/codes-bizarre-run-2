@@ -74,6 +74,12 @@ export default function CodesExplorer({ language }: { language: string }) {
   const statusLabel = (row: CodeRow) =>
     row.status === "working" ? strings.statusWorking : row.status === "disputed" ? strings.statusDisputed : strings.statusExpired;
 
+  // A slip whose dated verdicts (and note) are identical to the slip above it
+  // restates the same source lines word for word, which reads the board as a
+  // wall of repeated text; point at the row above instead of repeating it.
+  const claimsKey = (row: CodeRow) =>
+    row.claims.map((claim) => `${claim.source}|${claim.claim}|${claim.checked}`).join(";") + (row.note ? `|${row.note}` : "");
+
   return (
     <section
       id="codes-explorer"
@@ -137,6 +143,8 @@ export default function CodesExplorer({ language }: { language: string }) {
           // the other working rows copy just the same but outlined.
           const isPrimary = index === rows.findIndex((r) => r.status === "working");
           const label = copied === row.code ? strings.copied : strings.copy;
+          const prev = index > 0 ? rows[index - 1] : null;
+          const sameAsPrev = prev !== null && claimsKey(prev) === claimsKey(row);
           return (
           <li key={row.code} className="slip">
             <div className="slip-head">
@@ -145,12 +153,16 @@ export default function CodesExplorer({ language }: { language: string }) {
             </div>
             <p className="slip-reward">{row.reward}</p>
             <p className="slip-claims">
-              {row.claims.map((claim) => (
-                <span key={claim.source} className="slip-claim">
-                  <strong>{claim.source}</strong>{" — "}
-                  {claim.claim}, {formatDate(claim.checked)}
-                </span>
-              ))}
+              {sameAsPrev && prev ? (
+                <span className="slip-claim">{formatMessage(strings.claimsSameAs, { code: prev.code })}</span>
+              ) : (
+                row.claims.map((claim) => (
+                  <span key={claim.source} className="slip-claim">
+                    <strong>{claim.source}</strong>{" — "}
+                    {claim.claim}, {formatDate(claim.checked)}
+                  </span>
+                ))
+              )}
               {row.note ? <span className="slip-note">{row.note}</span> : null}
             </p>
             <div className="slip-actions capability-actions">
@@ -158,6 +170,7 @@ export default function CodesExplorer({ language }: { language: string }) {
                 <button
                   type="button"
                   data-tool-primary={isPrimary ? true : undefined}
+                  data-shipsite-export="copy"
                   className={
                     copied === row.code
                       ? `copy-btn is-copied ${isPrimary ? "primary" : "copy-btn--tonal"}`
