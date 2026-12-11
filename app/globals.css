@@ -223,7 +223,7 @@
    say" over three); the board scrolls horizontally anyway, so keep the
    labels readable instead of crushing the columns. */
 @media (max-width: 640px) {
-  .data-table th { min-width: 9rem; }
+  .data-table th { min-width: 11rem; }
 }
 
 /* contact form */
