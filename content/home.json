@@ -197,13 +197,91 @@
           "body": "Roblox code boxes are exact: paste rather than retype, or a valid code reads as invalid. The copy button hands the exact string to your clipboard."
         }
       ]
+    },
+    {
+      "id": "redeem-steps",
+      "title": "Step-by-step: redeeming a code in A Bizarre Run",
+      "body": "Redeeming takes under a minute once you know where the box is. Each step assumes the board at the top of this page is open in another tab, so a working code is one tap away.",
+      "steps": [
+        {
+          "title": "Launch the game",
+          "body": "Open A Bizarre Run in Roblox and stay in the main area until the in-game menu buttons finish loading."
+        },
+        {
+          "title": "Copy a working code",
+          "body": "On the board above, tap the Copy button on a code marked working — the exact string lands on your clipboard."
+        },
+        {
+          "title": "Open the codes box",
+          "body": "Find the codes or redeem option in the game's menu and tap or click it (where it sits is the next section)."
+        },
+        {
+          "title": "Paste, don't type",
+          "body": "Paste the code into the box: it is case-sensitive, and a single retyped character out of place reads as invalid."
+        },
+        {
+          "title": "Confirm",
+          "body": "Confirm the redeem. Rewards land in your inventory immediately — no restart, no extra step."
+        },
+        {
+          "title": "If the box says invalid",
+          "body": "Do not retry blind. Work out which kind of invalid you have — the section below names all three."
+        }
+      ]
+    },
+    {
+      "id": "codes-button-location",
+      "title": "Where the codes button sits in-game",
+      "body": "A Bizarre Run keeps its redeem option in the game's own menus, not in Roblox's settings: look for a button labelled Codes among the menu buttons on screen. In this family of Roblox games it usually sits beside the shop and quest buttons so it can be reached without leaving the lobby. Tap it and the redemption box opens over the screen; paste the code, confirm, and the box tells you straight away whether the code was accepted. If you cannot see a Codes button, open the main menu — some builds keep the redeem option behind it — and if it is still not there, rejoin the game: menus finish loading after the map does."
+    },
+    {
+      "id": "invalid-code-meanings",
+      "title": "'Invalid code': expired vs typo vs disputed, what each means",
+      "body": "The in-game box gives the same two-word answer to three different problems, so before retrying, work out which one you have:",
+      "items": [
+        {
+          "title": "Expired",
+          "body": "The code was real and its event has ended, so it will never pay out again. Every expired code stays listed with its own stamp in the expired codes section below, so a failed paste reads as dead rather than mysterious."
+        },
+        {
+          "title": "Typo",
+          "body": "The code still works, but what reached the box is not the code: Roblox code boxes are exact, and one wrong capital or a trailing space reads as invalid. Paste from the Copy button instead of retyping — it hands over the exact string."
+        },
+        {
+          "title": "Disputed",
+          "body": "This site's own label: the dated sources disagree about whether the code still works. It may redeem fine, or the box may say invalid — a disputed code is worth one paste, and its slip on the board shows both claims with dates so you know why it is flagged."
+        }
+      ]
+    },
+    {
+      "id": "redeem-checklist",
+      "title": "Redeem checklist for brand-new players",
+      "body": "New to the game? Run down this list before deciding a code does not work — most first-time failures are on it:",
+      "items": [
+        {
+          "title": "Status first",
+          "body": "Only paste codes the board marks working today; disputed codes are a gamble and expired ones are dead."
+        },
+        {
+          "title": "Copy, don't type",
+          "body": "One tap on a slip's Copy button beats retyping a case-sensitive string."
+        },
+        {
+          "title": "Right game, loaded menu",
+          "body": "Redeem inside A Bizarre Run itself, once the in-game menus have finished loading."
+        },
+        {
+          "title": "Paste and confirm",
+          "body": "The box confirms a working code on the spot, and the reward is already in your inventory when it closes."
+        },
+        {
+          "title": "Still invalid?",
+          "body": "Check the expired list below the board, then report the code on the [contact page](/contact/) so it gets rechecked against the sources the same day."
+        }
+      ]
     }
   ],
   "faq": [
-    {
-      "question": "How do I redeem codes in A Bizarre Run?",
-      "answer": "Open A Bizarre Run in Roblox, look for the codes or redeem option in the game's menu, tap or click it, then paste a code from the board above into the box and confirm. Tap a working code's copy button to put the exact string on your clipboard: the box is case-sensitive and a mistyped code reads as invalid. Rewards land in your inventory immediately."
-    },
     {
       "question": "Why do other sites list different working codes?",
       "answer": "Because they check on different days and update at different speeds. On 8 December 2026 Bloxdaily confirmed only 2 codes working, while RoCodes, checked 9 December, claimed all 21 work. The board shows each code's per-source claims with dates, and marks codes the sources disagree on as disputed rather than adopting the newest source's claim."
@@ -236,14 +314,6 @@
       {
         "@type": "FAQPage",
         "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "How do I redeem codes in A Bizarre Run?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Open A Bizarre Run in Roblox, look for the codes or redeem option in the game's menu, paste a code from the table into the box and confirm. Paste rather than type: the box is case-sensitive."
-            }
-          },
           {
             "@type": "Question",
             "name": "Why do other sites list different working codes?",
