@@ -1,4 +1,5 @@
 import { siteConfig } from "@/lib/site-config";
+import type { UiStringKey } from "@/lib/ui-strings";
 import type { NativeRouteProps } from "../native/registry";
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import { DocSection, Prose } from "@/components/site/DocParts";
@@ -7,13 +8,13 @@ import { uiStringsFor } from "@/lib/ui-strings";
 /** A legal document page: title and summary up top, a page index, then the
  * sections with working anchor targets. Each legal page is its own component;
  * they share the document renderer, not a layout. */
-export function LegalDocument({ content }: NativeRouteProps) {
+export function LegalDocument({ content, skipKey }: NativeRouteProps & { skipKey: UiStringKey }) {
   const strings = uiStringsFor(siteConfig.language);
   const sections = content.sections ?? [];
 
   return (
     <>
-      <a className="skip-link" href="#main">{strings.skipToContent}</a>
+      <a className="skip-link" href="#main">{strings[skipKey]}</a>
       <SiteHeader config={siteConfig} />
       <main id="main">
         <div className="wrap section doc prose-col">
