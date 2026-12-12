@@ -62,7 +62,9 @@ export default function UpdatesPage({ content }: NativeRouteProps) {
               Digging into a stand this update changed?{" "}
               <a href="/stand-stats/">A Bizarre Run Stand Stats, Explained</a>{" "}
               reads each changed number in a real fight, and the{" "}
-              <a href="/tier-list/">stand tier list</a> shows where it ranks now.
+              <a href="/tier-list/">stand tier list</a> shows where it ranks now,
+              and <a href="/about/">How We Check Every Code</a> explains how each
+              code's status is verified before it reaches you.
             </p>
           </article>
         </div>

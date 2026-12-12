@@ -123,7 +123,9 @@ export default function TierListPage({ content }: NativeRouteProps) {
               <a href="/stand-stats/">A Bizarre Run Stand Stats, Explained</a>{" "}
               breaks down each stand's damage, speed, cooldown and durability, and{" "}
               <a href="/updates/">the updates page</a> tracks what each patch changed
-              and which codes it brought.
+              and which codes it brought, and{" "}
+              <a href="/about/">How We Check Every Code</a> explains how each
+              status on the code board is verified.
             </p>
           </article>
         </div>
