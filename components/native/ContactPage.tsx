@@ -12,7 +12,7 @@ export default function ContactPage({ content }: NativeRouteProps) {
 
   return (
     <>
-      <a className="skip-link" href="#main">{strings.skipToContent}</a>
+      <a className="skip-link" href="#main">{strings.skipContact}</a>
       <SiteHeader config={siteConfig} />
       <main id="main">
         <div className="wrap section">

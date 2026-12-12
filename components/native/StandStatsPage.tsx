@@ -87,7 +87,7 @@ export default function StandStatsPage({ content }: NativeRouteProps) {
 
   return (
     <>
-      <a className="skip-link" href="#main">{strings.skipToContent}</a>
+      <a className="skip-link" href="#main">{strings.skipStandStats}</a>
       <SiteHeader config={siteConfig} />
       <main id="main">
         <div className="wrap section doc prose-col">

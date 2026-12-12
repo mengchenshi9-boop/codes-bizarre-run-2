@@ -77,7 +77,7 @@ export default function TierListPage({ content }: NativeRouteProps) {
 
   return (
     <>
-      <a className="skip-link" href="#main">{strings.skipToContent}</a>
+      <a className="skip-link" href="#main">{strings.skipTierList}</a>
       <SiteHeader config={siteConfig} />
       <main id="main">
         <div className="wrap section doc prose-col">

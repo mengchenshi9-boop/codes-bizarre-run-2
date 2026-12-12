@@ -16,7 +16,7 @@ export default function AboutPage({ content, route }: NativeRouteProps) {
 
   return (
     <>
-      <a className="skip-link" href="#main">{strings.skipToContent}</a>
+      <a className="skip-link" href="#main">{strings.skipAbout}</a>
       <SiteHeader config={siteConfig} />
       <main id="main">
         <div className="wrap section doc prose-col">
