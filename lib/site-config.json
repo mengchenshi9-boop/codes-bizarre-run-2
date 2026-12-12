@@ -188,6 +188,17 @@
       "navLabel": "Updates",
       "lastModified": "2026-12-11",
       "canonical": "/updates/"
+    },
+    {
+      "path": "/about/",
+      "contentKey": "about",
+      "role": "about",
+      "title": "How We Check Every Code — Codes Bizarre Run",
+      "description": "How Codes Bizarre Run verifies every A Bizarre Run code: tested in-game daily, cross-checked against update notes, and moved to expired when dead. See our method.",
+      "index": true,
+      "navLabel": "About",
+      "lastModified": "2026-12-12",
+      "canonical": "/about/"
     }
   ],
   "nav": [
@@ -206,6 +217,10 @@
     {
       "label": "Updates",
       "href": "/updates/"
+    },
+    {
+      "label": "About",
+      "href": "/about/"
     }
   ],
   "navGroups": [],
