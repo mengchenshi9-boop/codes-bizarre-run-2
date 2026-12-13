@@ -50,7 +50,7 @@ const primary = {
   copyright: "© {year} Codes Bizarre Run",
   faqTitle: "Questions people ask",
   tocTitle: "On this page",
-  backToTool: "Back to the code board",
+  backToTool: "Back to Copy a code",
   labelEmail: "Your email",
   labelMessage: "Your message",
   submitContact: "Send message",
