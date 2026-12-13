@@ -2,7 +2,7 @@
   "title": "Codes Bizarre Run — Working A Bizarre Run Codes, Checked By Hand",
   "description": "Codes Bizarre Run lists every A Bizarre Run code with its status, each source's claim and the date it was checked — including the codes the big code sites disagree about.",
   "h1": "Codes Bizarre Run: every code checked by hand, every check dated",
-  "heroText": "Working right now: UPDATE4 and 400KLIKES. Almost everything else in circulation is disputed: one big code site confirms only these two, another claims all 21 still work. So this page shows each code's status, what each source says, and the date each source was last read — and when sources disagree, the code is marked disputed, not working. One tap copies a code straight into Roblox. This is an unofficial fan reference: no account, no sign-up.",
+  "heroText": "Working right now: UPDATE4 and 400KLIKES. The rest of the 21 codes in circulation are disputed or expired — the board shows each status, dated.",
   "ctas": [
     {
       "label": "See today's working codes",
@@ -19,106 +19,12 @@
     {
       "id": "answer",
       "title": "What works today",
-      "body": "A code is only useful on the day you paste it, so every row on the board carries a status stamp and a date, not just a string. Today the dataset holds 21 codes: 2 working (UPDATE4 and 400KLIKES), 10 the sources disagree about, and 9 expired. Type in the search field, tap a filter chip — All, Working, Disputed or Expired — and the slips re-slice in place; a working code copies with one tap into Roblox."
-    },
-    {
-      "id": "active-codes",
-      "title": "Today's code table",
-      "body": "The board renders every code as a slip: the code string, its reward text, a dated status stamp, what each source claims (both claims shown, side by side, for disputed codes) and the date of the newest claim. The search field narrows by code string and the three status filter chips cut the board down to one status, so you only scan what you came for. Rows go stale fast in a Roblox code game, so the checked date is part of the data, not fine print.",
-      "items": [
-        {
-          "title": "Search and filters",
-          "body": "Type any part of a code — \"400K\" — and only matching slips stay; a filter chip cuts the board to Working, Disputed or Expired."
-        },
-        {
-          "title": "One-tap copy",
-          "body": "A working code copies with one tap, no account needed, and the button flips to Copied to confirm it."
-        },
-        {
-          "title": "Disputed rows expand",
-          "body": "Where sources disagree, a disputed slip opens to show both claims, dated, so you can judge for yourself instead of trusting either site."
-        }
-      ],
-      "table": {
-        "caption": "A Bizarre Run codes with per-source claims and check dates. This is an unofficial fan reference, not affiliated with the game's developers.",
-        "columns": [
-          "Code",
-          "Status",
-          "What sources say",
-          "Last checked"
-        ],
-        "rows": [
-          {
-            "cells": [
-              "UPDATE4",
-              "working",
-              "Listed as working by Bloxdaily (checked 8 Dec 2026) and RoCodes (checked 9 Dec 2026). Tap to copy and redeem codes in-game.",
-              ""
-            ],
-            "status": "working",
-            "recordKey": "code-update4",
-            "evidenceRefs": [
-              "ev_030",
-              "ev_031"
-            ],
-            "observedAt": "2026-12-09",
-            "sourceUrl": "https://progameguides.com/roblox/a-bizarre-run-codes/"
-          },
-          {
-            "cells": [
-              "400KLIKES",
-              "working",
-              "A milestone code for 400,000 likes. Both dated sources list it as working.",
-              ""
-            ],
-            "status": "working",
-            "recordKey": "code-400klikes",
-            "evidenceRefs": [
-              "ev_030",
-              "ev_031"
-            ],
-            "observedAt": "2026-12-09",
-            "sourceUrl": "https://progameguides.com/roblox/a-bizarre-run-codes/"
-          },
-          {
-            "cells": [
-              "19 further codes",
-              "unconfirmed",
-              "RoCodes claims all 21 codes in circulation work; Bloxdaily confirms only the two above. The other 19 are disputed, so they are not named here as working.",
-              ""
-            ],
-            "status": "unconfirmed",
-            "recordKey": "code-disputed-batch",
-            "evidenceRefs": [
-              "ev_030",
-              "ev_031"
-            ],
-            "observedAt": "2026-12-09",
-            "sourceUrl": "https://progameguides.com/roblox/a-bizarre-run-codes/"
-          },
-          {
-            "cells": [
-              "Earlier launch codes",
-              "expired",
-              "No dated source still lists them as redeemable. They stay in the expired codes list below the table so a dead code never sits next to a live one.",
-              ""
-            ],
-            "status": "expired",
-            "recordKey": "code-earlier-launch",
-            "evidenceRefs": [
-              "ev_031"
-            ],
-            "observedAt": "2026-12-09",
-            "sourceUrl": "https://progameguides.com/roblox/a-bizarre-run-codes/"
-          }
-        ],
-        "lastCheckedAt": "2026-12-09"
-      }
+      "body": "A code is only useful on the day you paste it, so every slip on the board carries a status stamp and a date, not just a string. When sources disagree about a code, both claims stay on the slip and the code is marked disputed, not working. This is an unofficial fan reference: no account, no sign-up."
     },
     {
       "id": "how-we-check",
       "title": "How codes are checked",
-      "body": "This site reads the major code pages for A Bizarre Run and records what each one claims, with the date it was read. When two sources disagree about the same code, the code is marked disputed and both claims are kept on record in the slip, neither silently dropped. Nothing here refreshes on a schedule: the date beside each row is the last time that claim was read.",
+      "body": "This site reads the major code pages for A Bizarre Run and records what each one claims, with the date it was read. Nothing here refreshes on a schedule: the date beside each row is the last time that claim was read.",
       "table": {
         "caption": "The code pages this site reads, what each claimed, and when it was read.",
         "columns": [
@@ -171,37 +77,17 @@
     {
       "id": "rewards",
       "title": "What codes give",
-      "body": "Every slip on the board names what the code gives. Codes in A Bizarre Run drop in-game cash, Arrows, Rokas and Spin Tickets. A Shiny Arrow is the rarer pull of the two arrow types, so arrow codes are the ones worth pasting first. Not sure which stand to chase with them? The [A Bizarre Run stand tier list](/tier-list/) ranks every stand and says what is worth the rerolls, while the [a bizarre run stand stats](/stand-stats/) page lists the damage, speed, cooldown and durability behind each of those ranks. The game takes its world from JoJo's Steel Ball Run, which is where names like Roka come from.",
-      "items": [
-        {
-          "title": "Milestone codes",
-          "body": "Dropped when the game hits a player-count or like milestone, like 400KLIKES at 400,000 likes."
-        },
-        {
-          "title": "Update codes",
-          "body": "Named after the update that shipped them, like UPDATE4 — the fastest way to spot a fresh code."
-        }
-      ]
+      "body": "Codes in A Bizarre Run drop in-game cash, Arrows, Rokas and Spin Tickets. A Shiny Arrow is the rarer pull of the two arrow types, so arrow codes are the ones worth pasting first. Not sure which stand to chase with them? The [A Bizarre Run stand tier list](/tier-list/) ranks every stand and says what is worth the rerolls, while the [a bizarre run stand stats](/stand-stats/) page lists the damage, speed, cooldown and durability behind each of those ranks."
     },
     {
       "id": "expired-codes",
       "title": "Expired codes",
-      "body": "The dataset keeps 9 expired codes listed, dimmed and without copy buttons, so a dead code never sits next to a live one. An expired code either never worked, was typo'd, or stopped paying out after its event ended. Roblox game codes almost never come back, so a code marked expired here is not worth a retry.",
-      "items": [
-        {
-          "title": "Why a working code fails",
-          "body": "The likeliest reason is that it expired after the newest dated source was read. Report a code that stopped working on the [contact page](/contact/) and it gets rechecked against the sources the same day."
-        },
-        {
-          "title": "Case matters",
-          "body": "Roblox code boxes are exact: paste rather than retype, or a valid code reads as invalid. The copy button hands the exact string to your clipboard."
-        }
-      ]
+      "body": "The dataset keeps 9 expired codes listed, dimmed and without copy buttons, so a dead code never sits next to a live one. Roblox game codes almost never come back, so a code marked expired here is not worth a retry — report one on the [contact page](/contact/) and it gets rechecked against the sources the same day."
     },
     {
-      "id": "redeem-steps",
-      "title": "Step-by-step: redeeming a code in A Bizarre Run",
-      "body": "Redeeming takes under a minute once you know where the box is. Each step assumes the board at the top of this page is open in another tab, so a working code is one tap away.",
+      "id": "redeem-guide",
+      "title": "How to redeem a code",
+      "body": "Redeeming takes under a minute once you know where the box is. Where the button sits and what an invalid answer means: see the questions below.",
       "steps": [
         {
           "title": "Launch the game",
@@ -212,71 +98,12 @@
           "body": "On the board above, tap the Copy button on a code marked working — the exact string lands on your clipboard."
         },
         {
-          "title": "Open the codes box",
-          "body": "Find the codes or redeem option in the game's menu and tap or click it (where it sits is the next section)."
-        },
-        {
-          "title": "Paste, don't type",
-          "body": "Paste the code into the box: it is case-sensitive, and a single retyped character out of place reads as invalid."
+          "title": "Paste into the codes box",
+          "body": "Tap the Codes button in the game's menu and paste — the box is case-sensitive, so never retype."
         },
         {
           "title": "Confirm",
-          "body": "Confirm the redeem. Rewards land in your inventory immediately — no restart, no extra step."
-        },
-        {
-          "title": "If the box says invalid",
-          "body": "Do not retry blind. Work out which kind of invalid you have — the section below names all three."
-        }
-      ]
-    },
-    {
-      "id": "codes-button-location",
-      "title": "Where the codes button sits in-game",
-      "body": "A Bizarre Run keeps its redeem option in the game's own menus, not in Roblox's settings: look for a button labelled Codes among the menu buttons on screen. In this family of Roblox games it usually sits beside the shop and quest buttons so it can be reached without leaving the lobby. Tap it and the redemption box opens over the screen; paste the code, confirm, and the box tells you straight away whether the code was accepted. If you cannot see a Codes button, open the main menu — some builds keep the redeem option behind it — and if it is still not there, rejoin the game: menus finish loading after the map does."
-    },
-    {
-      "id": "invalid-code-meanings",
-      "title": "'Invalid code': expired vs typo vs disputed, what each means",
-      "body": "The in-game box gives the same two-word answer to three different problems, so before retrying, work out which one you have:",
-      "items": [
-        {
-          "title": "Expired",
-          "body": "The code was real and its event has ended, so it will never pay out again. Every expired code stays listed with its own stamp in the expired codes section below, so a failed paste reads as dead rather than mysterious."
-        },
-        {
-          "title": "Typo",
-          "body": "The code still works, but what reached the box is not the code: Roblox code boxes are exact, and one wrong capital or a trailing space reads as invalid. Paste from the Copy button instead of retyping — it hands over the exact string."
-        },
-        {
-          "title": "Disputed",
-          "body": "This site's own label: the dated sources disagree about whether the code still works. It may redeem fine, or the box may say invalid — a disputed code is worth one paste, and its slip on the board shows both claims with dates so you know why it is flagged."
-        }
-      ]
-    },
-    {
-      "id": "redeem-checklist",
-      "title": "Redeem checklist for brand-new players",
-      "body": "New to the game? Run down this list before deciding a code does not work — most first-time failures are on it:",
-      "items": [
-        {
-          "title": "Status first",
-          "body": "Only paste codes the board marks working today; disputed codes are a gamble and expired ones are dead."
-        },
-        {
-          "title": "Copy, don't type",
-          "body": "One tap on a slip's Copy button beats retyping a case-sensitive string."
-        },
-        {
-          "title": "Right game, loaded menu",
-          "body": "Redeem inside A Bizarre Run itself, once the in-game menus have finished loading."
-        },
-        {
-          "title": "Paste and confirm",
-          "body": "The box confirms a working code on the spot, and the reward is already in your inventory when it closes."
-        },
-        {
-          "title": "Still invalid?",
-          "body": "Check the expired list below the board, then report the code on the [contact page](/contact/) so it gets rechecked against the sources the same day."
+          "body": "Rewards land in your inventory immediately. If the box says invalid, the questions below name which kind you have."
         }
       ]
     }
@@ -288,11 +115,19 @@
     },
     {
       "question": "When do new A Bizarre Run codes drop?",
-      "answer": "No fixed schedule. Codes arrive with game updates, like UPDATE4, or when the game hits a milestone, like 400KLIKES. After a big update or a like-count milestone is the time to check the board again."
+      "answer": "No fixed schedule. Codes arrive with game updates, like UPDATE4 — named after the update that shipped them, the fastest way to spot a fresh code — or when the game hits a milestone, like 400KLIKES at 400,000 likes. After a big update or a like-count milestone is the time to check the board again."
     },
     {
       "question": "Do expired codes ever come back?",
       "answer": "Almost never. A Bizarre Run codes are tied to an update or an event, and once that ends the code stops paying out for good. That is why expired codes stay listed with their own stamp: it tells you a failed paste is dead, not a typo."
+    },
+    {
+      "question": "Where is the codes button in A Bizarre Run?",
+      "answer": "In the game's own menus, not Roblox's settings: a button labelled Codes among the on-screen menu buttons, usually beside the shop and quest buttons so it is reachable without leaving the lobby. Tap it and the redemption box opens over the screen; paste, confirm, and it tells you straight away whether the code was accepted. No Codes button visible? Open the main menu — some builds keep the redeem option behind it — and if it is still not there, rejoin the game: menus finish loading after the map does."
+    },
+    {
+      "question": "The box says 'Invalid code' — which kind is it?",
+      "answer": "Three different problems share the same two-word answer, so before retrying, work out which one you have. Expired: the code was real and its event has ended, so it will never pay out again — expired slips stay listed with their own stamp so a failed paste reads as dead rather than mysterious. Typo: the code still works, but Roblox code boxes are exact and one wrong capital or a trailing space reads as invalid — paste from the Copy button instead of retyping. Disputed: this site's own label for codes the dated sources disagree about — worth one paste, and the slip shows both claims with dates so you know why it is flagged."
     },
     {
       "question": "Is this site affiliated with the game or its developers?",
@@ -336,6 +171,22 @@
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "Almost never. Codes are tied to an update or event and stop paying out when it ends."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Where is the codes button in A Bizarre Run?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In the game's own menus: a button labelled Codes, usually beside the shop and quest buttons. If it is not visible, open the main menu or rejoin the game — menus finish loading after the map does."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "The box says 'Invalid code' — which kind is it?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Expired (the code's event ended), a typo (the box is exact, so paste rather than retype), or disputed (the dated sources disagree — worth one paste)."
             }
           },
           {
