@@ -101,7 +101,7 @@
     {
       "id": "how-to-get-s-tier",
       "title": "How to get each S-tier stand, item by item",
-      "body": "Each of the three S-tier stands is reachable without paying for anything in-game — the currency is Arrows, Rokas and patience. Every road starts the same way: an Arrow rolls you a stand, a Roka wipes a roll you don't want, and requiem evolution turns a base stand into its final form. Here is the exact route to each one.",
+      "body": "Each of the three S-tier stands is reachable without paying for anything in-game — the currency is Arrows, Rokas and patience. Every road starts the same way: an Arrow rolls you a stand, a Roka resets your stand so you can roll again — which is how you climb from a C-tier pull to an S-tier one — and requiem evolution turns a base stand into its final form. Codes are the fastest free source of both; in-game drops and milestones add more on top. One honest note before you chase the top: the tiers measure return on effort, not permission — a stand you enjoy and have learned will beat an S-tier stand you haven't, so roll for the top if you want to win efficiently and keep your pick if you want to win your way. When a code drop changes which stands are realistic to chase, this page is updated and points back to the codes table. Here is the exact route to each one.",
       "items": [
         {
           "title": "Star Platinum: The World",
@@ -119,8 +119,8 @@
     },
     {
       "id": "codes-for-arrows-rokas",
-      "title": "Which codes give the Arrows and Rokas you need",
-      "body": "The codes table on the homepage is the fastest free source of Arrows and Rokas, and of the codes we check every day, these are the ones that pay evolution currency rather than cash. Only 400KLIKES is confirmed working by all three sources we read; the rest are disputed — RoCodes lists them as working, Bloxdaily does not — so they are worth one try each. LAUNCHDAY, 300KLIKES and the ROKA event code also used to hand out Arrows and Rokas, but every source now agrees they have expired. With your target stand picked from the steps above, jump straight to [today's checked codes on the homepage](/) and claim the Arrows and Rokas it needs.",
+      "title": "Rolling for an S-tier: which checked codes hand out the Arrows and Rokas",
+      "body": "Rolling your way to an S-tier stand takes Arrows and Rokas, and the codes table on the homepage is the fastest free source of both — of the codes we check every day, these are the ones that pay evolution currency rather than cash. Only 400KLIKES is confirmed working by all three sources we read; the rest are disputed — RoCodes lists them as working, Bloxdaily does not — so they are worth one try each. LAUNCHDAY, 300KLIKES and the ROKA event code also used to hand out Arrows and Rokas, but every source now agrees they have expired. With your target stand picked from the steps above, jump straight to [today's checked codes on the homepage](/) and claim the Arrows and Rokas it needs.",
       "table": {
         "caption": "Every currently checked code that rewards Arrows or Rokas, with the status our daily check gives it",
         "columns": ["Code", "Reward", "Status"],
@@ -188,11 +188,6 @@
       "id": "update-shifts",
       "title": "How recent updates shifted the list",
       "body": "The current ranking reflects the latest balance pass, and three movements in it came straight from patch notes rather than re-testing tastes: The World slipped from S to A after the time-stop duration trim — it still hits hard, but the shortened stop no longer guarantees the kill. Cream dropped from S to A because its void cooldown was raised, thinning out how often the invulnerability window returns. Hierophant Green climbed into B after its ranged damage was buffed, turning it from a stubborn pick into a legitimate zoning option. The full patch context for each change sits on [the updates page](/updates/), and the raw numbers behind each movement — damage, speed, cooldown and durability — are listed on the [a bizarre run stand stats](/stand-stats/) page. How every code's status on the board is checked, day by day, is written up in [How We Check Every Code](/about/)."
-    },
-    {
-      "id": "how-to-obtain",
-      "title": "How to obtain the top stands",
-      "body": "Stands come from Arrows: use one, take the roll, and keep the result or move on. Rokas reset your stand so you can roll again — which is how you climb from a C-tier pull to an S-tier one. The fastest free route is the [codes table on the homepage](/), where active codes hand out Arrows and Rokas directly; in-game drops and milestones add more on top. Honest advice for anyone whose favourite sits in B or C: the tiers measure return on effort, not permission. A stand you enjoy and have learned will beat an S-tier stand you haven't — roll for the top if you want to win efficiently, keep your pick if you want to win your way. When a code drop changes which stands are realistic to chase, we update this page and point back to the codes table."
     }
   ],
   "faq": [
