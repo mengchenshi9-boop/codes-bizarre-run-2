@@ -1,6 +1,6 @@
 {
   "title": "A Bizarre Run Stand Tier List — Every Stand Ranked",
-  "description": "Ranking every stand in A Bizarre Run from S to C tier, with reasons, standout picks for new players, and how recent updates shifted the list.",
+  "description": "Ranking every stand in A Bizarre Run from S to C tier, with reasons, standout picks, how to get each S-tier stand item by item, the best stands for PvP and for grinding story mode, and how recent updates shifted the list.",
   "h1": "A Bizarre Run Stand Tier List",
   "heroText": "Every stand in A Bizarre Run, ranked from S to C with a one-line reason for each. The tiers judge damage, utility and survivability at a stand's full potential — and the date at the top of the table tells you which patch the ranking reflects. If you came here to pick what to roll for, the codes table has free Arrows and Rokas waiting.",
   "ctas": [
@@ -95,6 +95,92 @@
         {
           "title": "Pays off after investment: King Crimson",
           "body": "Time erase rewards precise combos that take practice to land; uninvested, it underperforms its tier."
+        }
+      ]
+    },
+    {
+      "id": "how-to-get-s-tier",
+      "title": "How to get each S-tier stand, item by item",
+      "body": "Each of the three S-tier stands is reachable without paying for anything in-game — the currency is Arrows, Rokas and patience. Every road starts the same way: an Arrow rolls you a stand, a Roka wipes a roll you don't want, and requiem evolution turns a base stand into its final form. Here is the exact route to each one.",
+      "items": [
+        {
+          "title": "Star Platinum: The World",
+          "body": "Roll Star Platinum with a regular Arrow (it is one of the more common high-tier pulls), keep it, level it up, then evolve it into The World form. The evolution item is the bottleneck — requiem-tier items drop far less often than regular Arrows — so bank every Arrow code before you attempt it, and keep a spare Roka in case an early roll lands on Star Platinum's weaker variants."
+        },
+        {
+          "title": "Gold Experience Requiem",
+          "body": "Roll Gold Experience with a regular Arrow, then evolve it into Requiem form. Two things to budget for: the requiem evolution itself, and the skill-tree investment the standout picks above mention — its full kit only pays off once the tree is maxed, which takes story grinding after the pull."
+        },
+        {
+          "title": "King Crimson",
+          "body": "No evolution chain — King Crimson comes straight off a regular Arrow, which makes it the cheapest S-tier to chase. Expect several attempts, so hoard Rokas: each wiped roll costs one. Once your target stand is picked from the steps above, jump straight to [today's checked codes on the homepage](/) and claim the free Arrows and Rokas it needs."
+        }
+      ]
+    },
+    {
+      "id": "codes-for-arrows-rokas",
+      "title": "Which codes give the Arrows and Rokas you need",
+      "body": "The codes table on the homepage is the fastest free source of Arrows and Rokas, and of the codes we check every day, these are the ones that pay evolution currency rather than cash. Only 400KLIKES is confirmed working by all three sources we read; the rest are disputed — RoCodes lists them as working, Bloxdaily does not — so they are worth one try each. LAUNCHDAY, 300KLIKES and the ROKA event code also used to hand out Arrows and Rokas, but every source now agrees they have expired. With your target stand picked from the steps above, jump straight to [today's checked codes on the homepage](/) and claim the Arrows and Rokas it needs.",
+      "table": {
+        "caption": "Every currently checked code that rewards Arrows or Rokas, with the status our daily check gives it",
+        "columns": ["Code", "Reward", "Status"],
+        "rows": [
+          { "cells": ["400KLIKES", "1 Arrow", "Working"] },
+          { "cells": ["FREEARROW", "1 Arrow", "Disputed"] },
+          { "cells": ["ARROWBUFF", "2 Arrows", "Disputed"] },
+          { "cells": ["SHINYARROW", "1 Shiny Arrow", "Disputed"] },
+          { "cells": ["RELEASE", "1 Roka", "Disputed"] },
+          { "cells": ["ROKAGIVE", "1 Roka", "Disputed"] }
+        ]
+      }
+    },
+    {
+      "id": "best-for-pvp",
+      "title": "Best stands for PvP",
+      "body": "Player fights reward control and burst: anything that removes an opponent's turn or their ability to answer climbs the PvP ranking faster than raw damage does. From the table above, five stands carry fights.",
+      "items": [
+        {
+          "title": "Star Platinum: The World",
+          "body": "Time stop on top of top-end damage ends most fights before the opponent gets a turn — the definition of a PvP opener."
+        },
+        {
+          "title": "Gold Experience Requiem",
+          "body": "Reverting an attacker's move punishes every committed combo, which is why it is the hardest stand in the game to kill in a duel."
+        },
+        {
+          "title": "King Crimson",
+          "body": "Erased time creates burst openings that most stands have no answer to; it wins the neutral game against anyone slower."
+        },
+        {
+          "title": "Cream",
+          "body": "Void form is near-invincible while it lasts — a free engage or disengage every cooldown, if you respect the gap between uses."
+        },
+        {
+          "title": "Killer Queen",
+          "body": "Bombs control space better than almost anything, forcing opponents to fight on your terms rather than theirs. Once your PvP pick is locked, grab the Arrows and Rokas to roll for it on [today's checked codes table on the homepage](/)."
+        }
+      ]
+    },
+    {
+      "id": "best-for-grinding",
+      "title": "Best stands for grinding story mode",
+      "body": "Story mode rewards the opposite of PvP: area damage that clears waves quickly and sustain that removes downtime between fights. Speed of clear, not control, is the axis.",
+      "items": [
+        {
+          "title": "Star Platinum",
+          "body": "Walk up, punch, win — no timing skills to learn, which is exactly what long grinding sessions need. Nearly the same punch as its evolved form without the S-tier effort to get it."
+        },
+        {
+          "title": "Magician's Red",
+          "body": "Reliable area damage clears each wave before enemies close in; what opponents walk out of in PvP is exactly what story mobs cannot."
+        },
+        {
+          "title": "Purple Haze",
+          "body": "Brutal damage over time melts packs while you keep moving — the capsule that punishes careless positioning matters far less against AI."
+        },
+        {
+          "title": "Crazy Diamond",
+          "body": "Self-healing removes downtime between fights entirely, and healing carries team runs — the default pick when you are the one keeping friends alive. When the grind is for evolution currency rather than levels, [today's checked codes on the homepage](/) hand out the Arrows and Rokas your next roll needs."
         }
       ]
     },
