@@ -19,7 +19,7 @@
     {
       "id": "answer",
       "title": "What works today",
-      "body": "A code is only useful on the day you paste it, so every slip on the board carries a status stamp and a date, not just a string. When sources disagree about a code, both claims stay on the slip and the code is marked disputed, not working. This is an unofficial fan reference: no account, no sign-up."
+      "body": "A code is only useful on the day you paste it: every slip on the board carries a status stamp and a date, and when the dated sources disagree the slip is marked disputed, not working."
     },
     {
       "id": "how-we-check",
@@ -77,45 +77,27 @@
     {
       "id": "rewards",
       "title": "What codes give",
-      "body": "Codes in A Bizarre Run drop in-game cash, Arrows, Rokas and Spin Tickets. A Shiny Arrow is the rarer pull of the two arrow types, so arrow codes are the ones worth pasting first. Not sure which stand to chase with them? The [A Bizarre Run stand tier list](/tier-list/) ranks every stand and says what is worth the rerolls, while the [a bizarre run stand stats](/stand-stats/) page lists the damage, speed, cooldown and durability behind each of those ranks."
+      "body": "Codes drop in-game cash, Arrows, Rokas and Spin Tickets; a Shiny Arrow is the rarer arrow type, so arrow codes are worth pasting first. Which stand to chase with them: the [A Bizarre Run stand tier list](/tier-list/) ranks every stand, while the [a bizarre run stand stats](/stand-stats/) page lists the damage, speed, cooldown and durability behind each rank."
     },
     {
       "id": "expired-codes",
       "title": "Expired codes",
-      "body": "The dataset keeps 9 expired codes listed, dimmed and without copy buttons, so a dead code never sits next to a live one. Roblox game codes almost never come back, so a code marked expired here is not worth a retry — report one on the [contact page](/contact/) and it gets rechecked against the sources the same day."
+      "body": "All 9 expired codes stay listed, dimmed and without copy buttons, so a dead code never sits next to a live one. Roblox codes almost never come back, so an expired stamp is not worth a retry — report one on the [contact page](/contact/) and it gets rechecked the same day."
     },
     {
       "id": "redeem-guide",
       "title": "How to redeem a code",
-      "body": "Redeeming takes under a minute once you know where the box is. Where the button sits and what an invalid answer means: see the questions below.",
-      "steps": [
-        {
-          "title": "Launch the game",
-          "body": "Open A Bizarre Run in Roblox and stay in the main area until the in-game menu buttons finish loading."
-        },
-        {
-          "title": "Copy a working code",
-          "body": "On the board above, tap the Copy button on a code marked working — the exact string lands on your clipboard."
-        },
-        {
-          "title": "Paste into the codes box",
-          "body": "Tap the Codes button in the game's menu and paste — the box is case-sensitive, so never retype."
-        },
-        {
-          "title": "Confirm",
-          "body": "Rewards land in your inventory immediately. If the box says invalid, the questions below name which kind you have."
-        }
-      ]
+      "body": "Tap Copy on a working slip, open the game's Codes button and paste — the box is case-sensitive, so never retype. Where that button sits, and which kind of invalid answer you have: the [questions below](#section-faq)."
     }
   ],
   "faq": [
     {
       "question": "Why do other sites list different working codes?",
-      "answer": "Because they check on different days and update at different speeds. On 8 December 2026 Bloxdaily confirmed only 2 codes working, while RoCodes, checked 9 December, claimed all 21 work. The board shows each code's per-source claims with dates, and marks codes the sources disagree on as disputed rather than adopting the newest source's claim."
+      "answer": "Because they check on different days and update at different speeds: on 8 December 2026 Bloxdaily confirmed only 2 codes working, while RoCodes, checked 9 December, claimed all 21. The board shows each code's per-source claims with dates and marks disagreement as disputed, not the newest claim."
     },
     {
       "question": "When do new A Bizarre Run codes drop?",
-      "answer": "No fixed schedule. Codes arrive with game updates, like UPDATE4 — named after the update that shipped them, the fastest way to spot a fresh code — or when the game hits a milestone, like 400KLIKES at 400,000 likes. After a big update or a like-count milestone is the time to check the board again."
+      "answer": "No fixed schedule. Codes arrive with game updates (UPDATE4 is named after the update that shipped it) or milestones (400KLIKES at 400,000 likes) — after either, check the board again."
     },
     {
       "question": "Do expired codes ever come back?",
@@ -123,11 +105,11 @@
     },
     {
       "question": "Where is the codes button in A Bizarre Run?",
-      "answer": "In the game's own menus, not Roblox's settings: a button labelled Codes among the on-screen menu buttons, usually beside the shop and quest buttons so it is reachable without leaving the lobby. Tap it and the redemption box opens over the screen; paste, confirm, and it tells you straight away whether the code was accepted. No Codes button visible? Open the main menu — some builds keep the redeem option behind it — and if it is still not there, rejoin the game: menus finish loading after the map does."
+      "answer": "In the game's own menus, not Roblox's settings: a button labelled Codes, usually beside the shop and quest buttons. Tap it and the redemption box opens; paste, and it tells you straight away whether the code was accepted. Not visible? Open the main menu, or rejoin the game — menus finish loading after the map does."
     },
     {
       "question": "The box says 'Invalid code' — which kind is it?",
-      "answer": "Three different problems share the same two-word answer, so before retrying, work out which one you have. Expired: the code was real and its event has ended, so it will never pay out again — expired slips stay listed with their own stamp so a failed paste reads as dead rather than mysterious. Typo: the code still works, but Roblox code boxes are exact and one wrong capital or a trailing space reads as invalid — paste from the Copy button instead of retyping. Disputed: this site's own label for codes the dated sources disagree about — worth one paste, and the slip shows both claims with dates so you know why it is flagged."
+      "answer": "Three problems share the same two words. Expired: the code was real and its event has ended, so it never grants its reward again. Typo: the box is exact — one wrong capital or trailing space reads as invalid, so paste from the Copy button rather than retype. Disputed: the dated sources disagree — worth one paste, and the slip shows both claims with dates."
     },
     {
       "question": "Is this site affiliated with the game or its developers?",
