@@ -110,6 +110,38 @@ export function cacheControlFor(pathname, status) {
   return (status === 200 || status === 304) && (pathname.startsWith("/_next/static/") || pathname.startsWith("/__shipsite/static/")) ? "public, max-age=31536000, immutable" : null;
 }
 
+// Retained public hashed stylesheets. Next's hashed CSS filenames are unique
+// per build, so when a deploy's HTML reaches a visitor before that deploy's
+// assets have propagated to the visitor's colo, the stylesheet request 404s
+// and the page renders unstyled (the assets layer answers the miss, there is
+// no fallback route). The isolate's Cache API keeps each public hashed CSS a
+// colo has served: a production GET miss for exactly such a path restores
+// that exact cached copy. Previews never restore (their assets churn between
+// checks), a cache gap never blocks delivery, and caching a 200 is deferred
+// with the Worker execution context so the response itself is never held.
+async function retainedStyle(request, response, env, ctx) {
+  const url = new URL(request.url);
+  if (env.SHIPSITE_ENVIRONMENT !== "production" || request.method !== "GET" || url.search ||
+      request.headers.has("Authorization") || request.headers.has("Range") ||
+      !/^\/(?:_next\/static\/(?:chunks|css)|__shipsite\/static)\/(?:recipe\.)?[a-z0-9_-]{8,}\.css$/i.test(url.pathname)) return response;
+  try {
+    const cache = globalThis.caches?.default;
+    if (!cache) return response;
+    if (response.status === 404) {
+      const old = await cache.match(url.href);
+      if (old?.status === 200 && old.headers.get("X-Shipsite-Style") === "1" && /^text\/css\b/i.test(old.headers.get("Content-Type"))) return old;
+    }
+    if (ctx?.waitUntil && response.status === 200 && /^text\/css\b/i.test(response.headers.get("Content-Type")) &&
+        !response.headers.has("Set-Cookie") && !/private|no-store/i.test(response.headers.get("Cache-Control"))) {
+      const copy = new Response(response.clone().body, { headers: {
+        "Content-Type": "text/css; charset=utf-8", "Cache-Control": "public, max-age=2592000, immutable", "X-Shipsite-Style": "1",
+      } });
+      ctx.waitUntil(cache.put(url.href, copy).catch(() => {}));
+    }
+  } catch { /* Cache availability never blocks asset delivery. */ }
+  return response;
+}
+
 // Simple per-visitor rate limit for POST /api/_site/contact. Kept in the
 // isolate's memory: it resets on redeploy and is not shared across
 // colos, which is fine for an abuse brake, not for accounting.
@@ -232,7 +264,7 @@ export async function handleContact(request, env) {
 }
 
 export default {
-  async fetch(request, env) {
+  async fetch(request, env, ctx) {
     if (new URL(request.url).pathname === "/api/_site/contact") {
       try {
         return await handleContact(request, env);
@@ -253,7 +285,13 @@ export default {
     const noindexHeaders = preview ? { "X-Robots-Tag": "noindex, nofollow" } : {};
     const secureUrl = httpsRedirectFor(request.url);
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600", ...noindexHeaders } });
-    const response = await env.ASSETS.fetch(request);
+    let response = await env.ASSETS.fetch(request);
+    // Public hashed CSS: a production 200 of a hashed .css is kept in the edge
+    // cache, and a production miss for exactly that path is restored from it
+    // (a deploy that loses its static CSS would otherwise 404 its stylesheet).
+    // Awaited before the response headers below are applied, so the restored
+    // copy leaves with the same security headers as the asset layer's answer.
+    response = await retainedStyle(request, response, env, ctx);
     const headers = new Headers(response.headers);
     const cacheControl = cacheControlFor(new URL(request.url).pathname, response.status);
     if (cacheControl) headers.set("Cache-Control", cacheControl);
