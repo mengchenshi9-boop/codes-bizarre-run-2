@@ -133,7 +133,16 @@
           "title": "The one-stat shortcut",
           "body": "If you only check one stat before rolling: damage for grinding, cooldown for PvP. A stand weak in your mode's priority stat will fight the whole game uphill, whatever its other ratings say."
         }
-      ]
+      ],
+      "table": {
+        "caption": "What to weight first, mode by mode",
+        "columns": ["Mode", "Weight first", "Why"],
+        "rows": [
+          { "cells": ["PvE grinding", "Damage, then cooldown", "Story content is a volume game — damage pays every minute and a short wait between specials keeps clear speed steady"] },
+          { "cells": ["PvP", "Cooldown, then durability", "Players punish mistakes — a long cooldown gives them the window and durability decides how many misreads you survive"] },
+          { "cells": ["Either mode", "Speed", "The swing stat: Silver Chariot's very high speed is a genuine PvP menace despite the frailest body in the game"] }
+        ]
+      }
     },
     {
       "id": "archetype-weighting",
@@ -152,7 +161,16 @@
           "title": "Time-stop and burst stands — weight cooldown first",
           "body": "The World, Star Platinum: The World and King Crimson revolve around one decisive window. Cooldown decides how often that window opens; damage decides whether the combo inside it ends the fight. King Crimson shows the cost of getting the balance wrong: very high damage on a long cooldown gives sharp opponents a beat to punish between stops."
         }
-      ]
+      ],
+      "table": {
+        "caption": "The three archetypes, what to weight first, and who sits in each",
+        "columns": ["Archetype", "Weight first", "Stands"],
+        "rows": [
+          { "cells": ["Melee brawlers", "Speed and durability", "Star Platinum, Star Platinum: The World, Crazy Diamond, Silver Chariot"] },
+          { "cells": ["Ranged and zoning", "Cooldown and damage", "Hierophant Green, Magician's Red, Killer Queen, Purple Haze"] },
+          { "cells": ["Time-stop and burst", "Cooldown first", "The World, Star Platinum: The World, King Crimson"] }
+        ]
+      }
     },
     {
       "id": "balance-patch-history",

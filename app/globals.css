@@ -177,6 +177,17 @@
   margin-top: 1.75rem;
 }
 .doc p, .doc li { line-height: 1.65; }
+/* Reading measure: past ~90 characters a line the eye loses the next
+   line's start, so body copy caps at a 45-90 character measure even when
+   its column is wider. */
+.doc p, .doc li, .contact-aside p, .contact-aside li { max-width: 78ch; }
+/* Titles and leads break between phrases instead of leaving a stubby last
+   line; body text keeps its last line from carrying a single word. */
+.page-title, .doc h2, .doc h3 { text-wrap: balance; }
+/* .doc .hero-lede out-specifies the .doc p pretty rule below, so doc-page
+   leads balance instead of keeping a stubby last line. */
+.doc .hero-lede, .hero-lede { text-wrap: balance; }
+.doc p, .doc li, .contact-aside p, .contact-aside li { text-wrap: pretty; }
 .doc p a, .doc li a, .hero-lede a, .contact-aside a, .contact-email a {
   text-decoration: underline;
   text-underline-offset: 3px;
@@ -385,17 +396,30 @@
 }
 .board-count { color: var(--text-dim); font-size: 0.95rem; margin: 1rem 0 0.75rem; }
 /* the board lists every code, so it scrolls inside its own frame instead of
-   stretching the page: the tool loop stays on the first screen */
+   stretching the page: the tool loop stays on the first screen. The grouped
+   slips share that one frame; each list is the block for one status. */
+.board-groups {
+  max-height: 26rem;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
 .slip-list {
   list-style: none;
   margin: 0;
   padding: 0 0.35rem 0 0;
   display: grid;
   gap: 0.75rem;
-  max-height: 26rem;
-  overflow-y: auto;
-  overscroll-behavior: contain;
 }
+/* a counted status heading lands every screen of slips */
+.board-group-head {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin: 1.35rem 0 0.85rem;
+  font-size: 0.9rem;
+}
+.board-group-head .stamp { font-size: 0.8rem; }
+.board-group-count { color: var(--text-dim); font-variant-numeric: tabular-nums; }
 .slip-head {
   display: flex;
   align-items: center;
@@ -416,6 +440,10 @@
 .board-empty { color: var(--text-dim); padding: 1rem 0.5rem; }
 
 /* ---------- doc pages ---------- */
+/* One spacing token spaces every pair of same-level sections, so the gap
+   between two sections never depends on which section precedes. */
+.doc, .contact-aside { --space-section: 2.7rem; }
+.doc-section + .doc-section { margin-top: var(--space-section); }
 .doc-section { margin-top: 2.25rem; }
 .doc-list { padding-left: 1.25rem; }
 .doc-list li { margin-top: 0.5rem; }
