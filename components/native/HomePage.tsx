@@ -20,12 +20,8 @@ export default function HomePage({ content }: NativeRouteProps) {
           <h1 className="page-title">{content.h1}</h1>
           <p className="hero-lede"><Prose text={content.heroText} /></p>
           <div className="cta-row">
-            {(content.ctas ?? []).map((cta) => (
-              <a
-                key={cta.href}
-                className={cta.primary ? "btn-primary" : "btn-secondary"}
-                href={cta.href}
-              >
+            {(content.ctas ?? []).filter((cta) => cta.primary).map((cta) => (
+              <a key={cta.href} className="btn-primary" href={cta.href}>
                 {cta.label}
               </a>
             ))}
@@ -33,6 +29,15 @@ export default function HomePage({ content }: NativeRouteProps) {
           <div className="hero-tool" id="active-codes">
             <CodesExplorer language={siteConfig.language} />
           </div>
+          {content.ctas?.some((cta) => !cta.primary) ? (
+            <div className="cta-row">
+              {content.ctas.filter((cta) => !cta.primary).map((cta) => (
+                <a key={cta.href} className="btn-secondary" href={cta.href}>
+                  {cta.label}
+                </a>
+              ))}
+            </div>
+          ) : null}
         </div>
         <div className="wrap section prose-col doc">
           {sections.map((section) => (

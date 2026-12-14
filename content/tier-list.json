@@ -1,8 +1,8 @@
 {
   "title": "A Bizarre Run Stand Tier List — Every Stand Ranked",
-  "description": "Ranking every stand in A Bizarre Run from S to C tier, with reasons, standout picks, how to get each S-tier stand item by item, the best stands for PvP and for grinding story mode, and how recent updates shifted the list.",
+  "description": "A Bizarre Run stand tier list: every stand ranked S to C with one-line reasons, the best PvP and grinding picks, and how the latest update shifted the order.",
   "h1": "A Bizarre Run Stand Tier List",
-  "heroText": "Every stand in A Bizarre Run, ranked from S to C with a one-line reason for each. The tiers judge damage, utility and survivability at a stand's full potential — and the date at the top of the table tells you which patch the ranking reflects. If you came here to pick what to roll for, the codes table has free Arrows and Rokas waiting.",
+  "heroText": "Every stand in A Bizarre Run, ranked from S to C with a one-line reason for each. The tiers judge damage, utility and survivability at a stand's full potential — and the date at the top of the table tells you which patch the ranking reflects.",
   "ctas": [
     {
       "label": "Grab free Arrows and Rokas",
@@ -113,7 +113,7 @@
         },
         {
           "title": "King Crimson",
-          "body": "No evolution chain — King Crimson comes straight off a regular Arrow, which makes it the cheapest S-tier to chase. Expect several attempts, so hoard Rokas: each wiped roll costs one. Once your target stand is picked from the steps above, jump straight to [today's checked codes on the homepage](/) and claim the free Arrows and Rokas it needs."
+          "body": "No evolution chain — King Crimson comes straight off a regular Arrow, which makes it the cheapest S-tier to chase. Expect several attempts, so hoard Rokas: each wiped roll costs one."
         }
       ]
     },
@@ -157,9 +157,20 @@
         },
         {
           "title": "Killer Queen",
-          "body": "Bombs control space better than almost anything, forcing opponents to fight on your terms rather than theirs. Once your PvP pick is locked, grab the Arrows and Rokas to roll for it on [today's checked codes table on the homepage](/)."
+          "body": "Bombs control space better than almost anything, forcing opponents to fight on your terms rather than theirs."
         }
-      ]
+      ],
+      "table": {
+        "caption": "The five PvP carriers, and what each takes away from the opponent",
+        "columns": ["Stand", "What it takes away"],
+        "rows": [
+          { "cells": ["Star Platinum: The World", "The opponent's turn — time stop on top of top-end damage ends most fights as an opener"] },
+          { "cells": ["Gold Experience Requiem", "The committed combo — reverting an attacker's move makes a duel nearly unwinnable"] },
+          { "cells": ["King Crimson", "The opening — erased time creates burst most stands have no answer to"] },
+          { "cells": ["Cream", "The engage — void form is near-invincible while it lasts"] },
+          { "cells": ["Killer Queen", "The positioning — bombs force the fight onto the user's terms"] }
+        ]
+      }
     },
     {
       "id": "best-for-grinding",
@@ -168,7 +179,7 @@
       "items": [
         {
           "title": "Star Platinum",
-          "body": "Walk up, punch, win — no timing skills to learn, which is exactly what long grinding sessions need. Nearly the same punch as its evolved form without the S-tier effort to get it."
+          "body": "Its punches land on one target at a time, so it owns the boss fights while Magician's Red clears the crowds — nearly the same punch as its evolved form without the S-tier effort to get it."
         },
         {
           "title": "Magician's Red",
@@ -180,14 +191,23 @@
         },
         {
           "title": "Crazy Diamond",
-          "body": "Self-healing removes downtime between fights entirely, and healing carries team runs — the default pick when you are the one keeping friends alive. When the grind is for evolution currency rather than levels, [today's checked codes on the homepage](/) hand out the Arrows and Rokas your next roll needs."
+          "body": "Self-healing removes downtime between fights entirely, and healing carries team runs — the default pick when you are the one keeping friends alive."
         }
       ]
     },
     {
       "id": "update-shifts",
       "title": "How recent updates shifted the list",
-      "body": "The current ranking reflects the latest balance pass, and three movements in it came straight from patch notes rather than re-testing tastes: The World slipped from S to A after the time-stop duration trim — it still hits hard, but the shortened stop no longer guarantees the kill. Cream dropped from S to A because its void cooldown was raised, thinning out how often the invulnerability window returns. Hierophant Green climbed into B after its ranged damage was buffed, turning it from a stubborn pick into a legitimate zoning option. The full patch context for each change sits on [the updates page](/updates/), and the raw numbers behind each movement — damage, speed, cooldown and durability — are listed on the [a bizarre run stand stats](/stand-stats/) page. How every code's status on the board is checked, day by day, is written up in [How We Check Every Code](/about/)."
+      "body": "The current ranking reflects the latest balance pass, and three movements in it came straight from patch notes rather than re-testing tastes: The World slipped from S to A after the time-stop duration trim — it still hits hard, but the shortened stop no longer guarantees the kill. Cream dropped from S to A because its void cooldown was raised, thinning out how often the invulnerability window returns. Hierophant Green climbed into B after its ranged damage was buffed, turning it from a stubborn pick into a legitimate zoning option. The full patch context for each change sits on [the updates page](/updates/), and the raw numbers behind each movement — damage, speed, cooldown and durability — are listed on the [a bizarre run stand stats](/stand-stats/) page. How every code's status on the board is checked, day by day, is written up in [How We Check Every Code](/about/).",
+      "table": {
+        "caption": "The three movements this balance pass made",
+        "columns": ["Stand", "Move", "Why"],
+        "rows": [
+          { "cells": ["The World", "S → A", "The time-stop duration trim — it still hits hard, but the shortened stop no longer guarantees the kill"] },
+          { "cells": ["Cream", "S → A", "Its void cooldown was raised, thinning out how often the invulnerability window returns"] },
+          { "cells": ["Hierophant Green", "Up to B", "Its ranged damage was buffed, turning a stubborn pick into a legitimate zoning option"] }
+        ]
+      }
     }
   ],
   "faq": [

@@ -24,7 +24,16 @@
           "title": "What we do with it",
           "body": "We re-check the code against our sources, move it to the expired codes list, and stamp the change with the date we confirmed it. Your report is what triggers that check."
         }
-      ]
+      ],
+      "table": {
+        "caption": "The most recent status changes on the board, each one dated the day a source was re-read.",
+        "columns": ["Code", "Change", "Why", "Dated"],
+        "rows": [
+          { "cells": ["UPDATE4", "Confirmed working", "All three sources agree it redeems", "2026-12-09"] },
+          { "cells": ["SORRYFORDATA", "Moved to disputed", "RoCodes says working (2026-12-09), Bloxdaily says expired (2026-12-08)", "2026-12-09"] },
+          { "cells": ["ROKA event", "Moved to expired", "Event window ended; both dated sources agree", "2026-12-09"] }
+        ]
+      }
     },
     {
       "id": "submit-new",

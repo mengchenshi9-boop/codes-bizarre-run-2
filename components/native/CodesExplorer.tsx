@@ -54,6 +54,19 @@ export default function CodesExplorer({ language }: { language: string }) {
     });
   }, [status, query]);
 
+  // The board renders as dated status blocks — working first, then disputed,
+  // then expired — so each screen of slips lands on a counted group heading
+  // instead of one undifferentiated list.
+  const groups = useMemo(() => {
+    const order: Array<CodeRow["status"]> = ["working", "disputed", "expired"];
+    return order
+      .map((groupStatus) => ({
+        status: groupStatus,
+        items: rows.filter((row) => row.status === groupStatus),
+      }))
+      .filter((group) => group.items.length > 0);
+  }, [rows]);
+
   function copyCode(row: CodeRow) {
     const attempt = attemptFor();
     // Feedback first: a clipboard that hangs or is denied must not swallow it.
@@ -71,8 +84,8 @@ export default function CodesExplorer({ language }: { language: string }) {
     }, 2000);
   }
 
-  const statusLabel = (row: CodeRow) =>
-    row.status === "working" ? strings.statusWorking : row.status === "disputed" ? strings.statusDisputed : strings.statusExpired;
+  const statusLabel = (status: CodeRow["status"]) =>
+    status === "working" ? strings.statusWorking : status === "disputed" ? strings.statusDisputed : strings.statusExpired;
 
   // A slip whose dated verdicts (and note) are identical to the slip above it
   // restates the same source lines word for word, which reads the board as a
@@ -90,7 +103,6 @@ export default function CodesExplorer({ language }: { language: string }) {
       data-state="result"
     >
       <h2 id="codes-explorer-title" className="board-title">{strings.toolTitle}</h2>
-      <p className="board-hint">{strings.toolHint}</p>
       <div className="board-controls">
         <div className="control">
           <label className="field-label" htmlFor="explorer-status">{strings.labelStatus}</label>
@@ -137,19 +149,26 @@ export default function CodesExplorer({ language }: { language: string }) {
         {" · "}
         {formatMessage(strings.checkedOn, { date: formatDate(DATASET_CHECKED) })}
       </p>
-      <ul className="slip-list">
-        {rows.map((row, index) => {
-          // One solid primary per board: the first working row carries it,
-          // the other working rows copy just the same but outlined.
-          const isPrimary = index === rows.findIndex((r) => r.status === "working");
-          const label = copied === row.code ? strings.copied : strings.copy;
-          const prev = index > 0 ? rows[index - 1] : null;
-          const sameAsPrev = prev !== null && claimsKey(prev) === claimsKey(row);
-          return (
+      <div className="board-groups">
+        {groups.map((group) => (
+        <div key={group.status} className="board-group">
+          <h3 className="board-group-head">
+            <span className={`stamp stamp-${group.status}`}>{statusLabel(group.status)}</span>
+            <span className="board-group-count">{group.items.length}</span>
+          </h3>
+          <ul className="slip-list">
+            {group.items.map((row, index) => {
+              // One solid primary per board: the first working row carries it,
+              // the other working rows copy just the same but outlined.
+              const isPrimary = group.status === "working" && index === 0;
+              const label = copied === row.code ? strings.copied : strings.copy;
+              const prev = index > 0 ? group.items[index - 1] : null;
+              const sameAsPrev = prev !== null && claimsKey(prev) === claimsKey(row);
+              return (
           <li key={row.code} className="slip">
             <div className="slip-head">
               <span className="slip-code">{row.code}</span>
-              <span className={`stamp stamp-${row.status}`}>{statusLabel(row)}</span>
+              <span className={`stamp stamp-${row.status}`}>{statusLabel(row.status)}</span>
             </div>
             <p className="slip-reward">{row.reward}</p>
             <p className="slip-claims">
@@ -191,10 +210,15 @@ export default function CodesExplorer({ language }: { language: string }) {
               <span className="slip-checked">{formatDate(row.lastChecked)}</span>
             </div>
           </li>
-          );
-        })}
-        {rows.length === 0 ? <li className="board-empty">{strings.emptyResult}</li> : null}
-      </ul>
+              );
+            })}
+          </ul>
+        </div>
+        ))}
+        {rows.length === 0 ? (
+          <ul className="slip-list"><li className="board-empty">{strings.emptyResult}</li></ul>
+        ) : null}
+      </div>
       </div>
     </section>
   );

@@ -27,7 +27,7 @@ const primary = {
   copied: "Copied",
   copyFailed: "Press Ctrl+C to copy",
   emptyResult: "No code matches that filter.",
-  countShowing: "{shown} of {total} codes",
+  countShowing: "{shown}/{total} codes",
   checkedOn: "Checked {date}",
   claimsSameAs: "Same dated verdicts as {code} — read them on the row above.",
   navHome: "Codes",

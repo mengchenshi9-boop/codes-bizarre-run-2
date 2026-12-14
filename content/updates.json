@@ -32,7 +32,15 @@
           "title": "Codes it retired",
           "body": "If the update expired codes — event windows closing, old milestone rewards being switched off — the entry says which ones, so a code that worked last week doesn't ambush you this week."
         }
-      ]
+      ],
+      "table": {
+        "caption": "The codes the newest update and milestone shipped, and what every dated source says about each today.",
+        "columns": ["Code", "Reward", "Confirmed by", "Last checked"],
+        "rows": [
+          { "cells": ["UPDATE4", "2,000 in-game cash", "Pro Game Guides, RoCodes, Bloxdaily", "2026-12-09"] },
+          { "cells": ["400KLIKES", "1 Arrow", "Pro Game Guides, RoCodes, Bloxdaily", "2026-12-09"] }
+        ]
+      }
     },
     {
       "id": "update-history",
