@@ -179,8 +179,9 @@
 .doc p, .doc li { line-height: 1.65; }
 /* Reading measure: past ~90 characters a line the eye loses the next
    line's start, so body copy caps at a 45-90 character measure even when
-   its column is wider. */
-.doc p, .doc li, .contact-aside p, .contact-aside li { max-width: 78ch; }
+   its column is wider. (78ch measured ~102 rendered characters in this
+   face at 1440px, so the cap sits at 68ch ≈ 680px ≈ ≤90 characters.) */
+.doc p, .doc li, .contact-aside p, .contact-aside li, .footer-small p { max-width: 68ch; }
 /* Titles and leads break between phrases instead of leaving a stubby last
    line; body text keeps its last line from carrying a single word. */
 .page-title, .doc h2, .doc h3 { text-wrap: balance; }
@@ -218,6 +219,8 @@
   color: var(--text-dim);
   padding: 0.75rem 0.25rem;
   font-size: 0.95rem;
+  /* reading measure: a caption wraps like body copy, not across the table */
+  max-width: 68ch;
 }
 .data-table th, .data-table td {
   text-align: left;
@@ -256,7 +259,9 @@
 
 .hero { padding-block: 2rem 3rem; }
 .page-title { font-size: clamp(1.9rem, 4.5vw, 2.8rem); line-height: 1.15; margin: 0 0 0.9rem; }
-.hero-lede { max-width: 44rem; color: var(--text-dim); font-size: 1.05rem; }
+/* min(): the lede keeps the hero column's 44rem but never wider than the
+   shared reading measure (68ch), so its lines stay under ~90 characters. */
+.hero-lede { max-width: min(44rem, 68ch); color: var(--text-dim); font-size: 1.05rem; }
 .cta-row {
   display: flex;
   flex-wrap: wrap;
