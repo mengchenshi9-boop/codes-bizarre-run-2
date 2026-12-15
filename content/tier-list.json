@@ -115,19 +115,7 @@
     {
       "id": "codes-for-arrows-rokas",
       "title": "Rolling for an S-tier: which checked codes hand out the Arrows and Rokas",
-      "body": "Rolling your way to an S-tier stand takes Arrows and Rokas, and the codes table on the homepage is the fastest free source of both — of the codes we check every day, these are the ones that pay evolution currency rather than cash. Only 400KLIKES is confirmed working by all three sources we read; the rest are disputed — RoCodes lists them as working, Bloxdaily does not — so they are worth one try each. LAUNCHDAY, 300KLIKES and the ROKA event code also used to hand out Arrows and Rokas, but every source now agrees they have expired. With your target stand picked from the steps above, jump straight to [today's checked codes on the homepage](/) and claim the Arrows and Rokas it needs.",
-      "table": {
-        "caption": "Every currently checked code that rewards Arrows or Rokas, with the status our daily check gives it",
-        "columns": ["Code", "Reward", "Status"],
-        "rows": [
-          { "cells": ["400KLIKES", "1 Arrow", "Working"] },
-          { "cells": ["FREEARROW", "1 Arrow", "Disputed"] },
-          { "cells": ["ARROWBUFF", "2 Arrows", "Disputed"] },
-          { "cells": ["SHINYARROW", "1 Shiny Arrow", "Disputed"] },
-          { "cells": ["RELEASE", "1 Roka", "Disputed"] },
-          { "cells": ["ROKAGIVE", "1 Roka", "Disputed"] }
-        ]
-      }
+      "body": "Rolling to an S-tier stand in A Bizarre Run takes Arrows and Rokas, and the daily-checked codes table on the homepage is the fastest free source of both. Pick your target — the best stand for PvP in A Bizarre Run or the best stand for grinding in A Bizarre Run from the tiers above — then jump straight to [today's checked codes on the homepage](/) and claim the evolution currency it needs."
     },
     {
       "id": "best-for-pvp",
