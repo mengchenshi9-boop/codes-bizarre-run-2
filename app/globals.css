@@ -451,6 +451,21 @@
 .faq-entry h3 { margin-bottom: 0.25rem; }
 .faq-entry p { margin-top: 0; color: var(--text-dim); }
 .faq-entry { margin-top: 1.25rem; }
+/* The page index rides beside the document on wide screens, so no tall box
+   sits between the lead and the first section: every gap between reading
+   blocks stays one spacing token. Below the breakpoint the index stacks
+   above the body exactly as before. */
+@media (min-width: 64rem) {
+  .doc-with-toc { max-width: 66rem; }
+  .doc-with-toc .doc-split:has(> .toc) {
+    display: grid;
+    grid-template-columns: 13.5rem minmax(0, 1fr);
+    column-gap: 2.5rem;
+    align-items: start;
+  }
+  .doc-with-toc .doc-split > .toc { grid-column: 1; }
+  .doc-with-toc .doc-split > .doc-body { grid-column: 2; min-width: 0; }
+}
 .closing { margin-top: 2.5rem; }
 .table-scroll { overflow-x: auto; }
 

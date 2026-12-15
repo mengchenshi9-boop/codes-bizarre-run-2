@@ -90,7 +90,7 @@ export default function StandStatsPage({ content }: NativeRouteProps) {
       <a className="skip-link" href="#main">{strings.skipStandStats}</a>
       <SiteHeader config={siteConfig} />
       <main id="main">
-        <div className="wrap section doc prose-col">
+        <div className="wrap section doc prose-col doc-with-toc">
           <article>
             <h1 className="page-title">{content.h1}</h1>
             <p className="hero-lede"><Prose text={content.heroText} /></p>
@@ -108,32 +108,58 @@ export default function StandStatsPage({ content }: NativeRouteProps) {
               </div>
             ) : null}
             {sections.length > 1 ? (
-              <nav className="toc" aria-label={strings.tocTitle}>
-                <h2>{strings.tocTitle}</h2>
-                {sections.map((section) => (
-                  <a key={section.id} href={`#${section.id}`}>{section.title}</a>
-                ))}
-              </nav>
-            ) : null}
-            {sections.map((section) =>
-              section.id === "stat-table" && (section.items ?? []).length ? (
-                <StatTableSection key={section.id} section={section} />
-              ) : (
-                <DocSection key={section.id} section={section} headingLevel={2} />
-              ),
-            )}
-            {(content.faq ?? []).map((entry) => (
-              <div key={entry.question} className="faq-entry">
-                <h3>{entry.question}</h3>
-                <p><Prose text={entry.answer} /></p>
+              <div className="doc-split">
+                <nav className="toc" aria-label={strings.tocTitle}>
+                  <h2>{strings.tocTitle}</h2>
+                  {sections.map((section) => (
+                    <a key={section.id} href={`#${section.id}`}>{section.title}</a>
+                  ))}
+                </nav>
+                <div className="doc-body">
+                  {sections.map((section) =>
+                    section.id === "stat-table" && (section.items ?? []).length ? (
+                      <StatTableSection key={section.id} section={section} />
+                    ) : (
+                      <DocSection key={section.id} section={section} headingLevel={2} />
+                    ),
+                  )}
+                  {(content.faq ?? []).map((entry) => (
+                    <div key={entry.question} className="faq-entry">
+                      <h3>{entry.question}</h3>
+                      <p><Prose text={entry.answer} /></p>
+                    </div>
+                  ))}
+                  <p className="doc-checked">
+                    Reading this beside the rankings helps: the <a href="/tier-list/">stand tier list</a> judges
+                    the same stands on damage, utility and survivability, the{" "}
+                    <a href="/">codes table</a> has the free Arrows and Rokas to roll for them, and{" "}
+                    <a href="/updates/">the updates page</a> explains what each patch changed in these numbers.
+                  </p>
+                </div>
               </div>
-            ))}
-            <p className="doc-checked">
-              Reading this beside the rankings helps: the <a href="/tier-list/">stand tier list</a> judges
-              the same stands on damage, utility and survivability, the{" "}
-              <a href="/">codes table</a> has the free Arrows and Rokas to roll for them, and{" "}
-              <a href="/updates/">the updates page</a> explains what each patch changed in these numbers.
-            </p>
+            ) : (
+              <>
+                {sections.map((section) =>
+                  section.id === "stat-table" && (section.items ?? []).length ? (
+                    <StatTableSection key={section.id} section={section} />
+                  ) : (
+                    <DocSection key={section.id} section={section} headingLevel={2} />
+                  ),
+                )}
+                {(content.faq ?? []).map((entry) => (
+                  <div key={entry.question} className="faq-entry">
+                    <h3>{entry.question}</h3>
+                    <p><Prose text={entry.answer} /></p>
+                  </div>
+                ))}
+                <p className="doc-checked">
+                  Reading this beside the rankings helps: the <a href="/tier-list/">stand tier list</a> judges
+                  the same stands on damage, utility and survivability, the{" "}
+                  <a href="/">codes table</a> has the free Arrows and Rokas to roll for them, and{" "}
+                  <a href="/updates/">the updates page</a> explains what each patch changed in these numbers.
+                </p>
+              </>
+            )}
           </article>
         </div>
       </main>

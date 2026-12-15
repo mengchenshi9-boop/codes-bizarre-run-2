@@ -51,7 +51,7 @@
         },
         {
           "title": "A — Star Platinum",
-          "body": "Nearly the same punch as its evolved form, minus the time stop that sets S apart."
+          "body": "Hits nearly as hard as its evolved form — what it gives up is the time stop that sets S apart."
         },
         {
           "title": "B — Hierophant Green",
@@ -101,21 +101,16 @@
     {
       "id": "how-to-get-s-tier",
       "title": "How to get each S-tier stand, item by item",
-      "body": "Each of the three S-tier stands is reachable without paying for anything in-game — the currency is Arrows, Rokas and patience. Every road starts the same way: an Arrow rolls you a stand, a Roka resets your stand so you can roll again — which is how you climb from a C-tier pull to an S-tier one — and requiem evolution turns a base stand into its final form. Codes are the fastest free source of both; in-game drops and milestones add more on top. One honest note before you chase the top: the tiers measure return on effort, not permission — a stand you enjoy and have learned will beat an S-tier stand you haven't, so roll for the top if you want to win efficiently and keep your pick if you want to win your way. When a code drop changes which stands are realistic to chase, this page is updated and points back to the codes table. Here is the exact route to each one.",
-      "items": [
-        {
-          "title": "Star Platinum: The World",
-          "body": "Roll Star Platinum with a regular Arrow (it is one of the more common high-tier pulls), keep it, level it up, then evolve it into The World form. The evolution item is the bottleneck — requiem-tier items drop far less often than regular Arrows — so bank every Arrow code before you attempt it, and keep a spare Roka in case an early roll lands on Star Platinum's weaker variants."
-        },
-        {
-          "title": "Gold Experience Requiem",
-          "body": "Roll Gold Experience with a regular Arrow, then evolve it into Requiem form. Two things to budget for: the requiem evolution itself, and the skill-tree investment the standout picks above mention — its full kit only pays off once the tree is maxed, which takes story grinding after the pull."
-        },
-        {
-          "title": "King Crimson",
-          "body": "No evolution chain — King Crimson comes straight off a regular Arrow, which makes it the cheapest S-tier to chase. Expect several attempts, so hoard Rokas: each wiped roll costs one."
-        }
-      ]
+      "body": "Each of the three S-tier stands is reachable without paying for anything in-game — the currency is Arrows, Rokas and patience. Every road starts the same way: an Arrow rolls you a stand, a Roka resets your stand so you can roll again — which is how you climb from a C-tier pull to an S-tier one — and requiem evolution turns a base stand into its final form. Codes are the fastest free source of both; in-game drops and milestones add more on top.\n\nOne honest note before you chase the top: the tiers measure return on effort, not permission — a stand you enjoy and have learned will beat an S-tier stand you haven't, so roll for the top if you want to win efficiently and keep your pick if you want to win your way.\n\nWhen a code drop changes which stands are realistic to chase, this page is updated and points back to the codes table. Here is the exact route to each one.",
+      "table": {
+        "caption": "The route to each S-tier stand, from Arrow roll to final form",
+        "columns": ["S-tier stand", "The route", "What to budget for"],
+        "rows": [
+          { "cells": ["Star Platinum: The World", "Roll Star Platinum with a regular Arrow (it is one of the more common high-tier pulls), keep it, level it up, then evolve it into The World form.", "The evolution item is the bottleneck — requiem-tier items drop far less often than regular Arrows — so bank every Arrow code before you attempt it, and keep a spare Roka in case an early roll lands on Star Platinum's weaker variants."] },
+          { "cells": ["Gold Experience Requiem", "Roll Gold Experience with a regular Arrow, then evolve it into Requiem form.", "Two things to budget for: the requiem evolution itself, and the skill-tree investment the standout picks above mention — its full kit only pays off once the tree is maxed, which takes story grinding after the pull."] },
+          { "cells": ["King Crimson", "No evolution chain — King Crimson comes straight off a regular Arrow, which makes it the cheapest S-tier to chase.", "Expect several attempts, so hoard Rokas: each wiped roll costs one."] }
+        ]
+      }
     },
     {
       "id": "codes-for-arrows-rokas",
@@ -179,7 +174,7 @@
       "items": [
         {
           "title": "Star Platinum",
-          "body": "Its punches land on one target at a time, so it owns the boss fights while Magician's Red clears the crowds — nearly the same punch as its evolved form without the S-tier effort to get it."
+          "body": "Its punches land on one target at a time, so it owns the boss fights while Magician's Red clears the crowds — most of the evolved form's hitting power, without most of the S-tier effort to get it."
         },
         {
           "title": "Magician's Red",
