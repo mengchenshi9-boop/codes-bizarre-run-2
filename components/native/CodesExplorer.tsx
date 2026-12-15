@@ -163,7 +163,9 @@ export default function CodesExplorer({ language }: { language: string }) {
           />
         </div>
       </div>
-      <div className="board-primary-row">
+      {/* capability-actions also marks the board-level primary for the tool
+          sample runner, which presses .capability-actions button.primary. */}
+      <div className="board-primary-row capability-actions">
         <button
           type="button"
           data-tool-primary="true"
