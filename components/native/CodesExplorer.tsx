@@ -92,6 +92,10 @@ export default function CodesExplorer({ language }: { language: string }) {
   function copyAllCodes() {
     const attempt = attemptFor();
     const codes = rows.filter((row) => row.status === "working").map((row) => row.code);
+    // A filter that hides every working code (e.g. Expired only) still leaves
+    // the press enabled — the primary is never greyed out on an input the tool
+    // can read; with nothing to copy the press keeps the board as it is.
+    if (codes.length === 0) return;
     setCopiedAll(true);
     if (navigator.clipboard?.writeText) {
       navigator.clipboard.writeText(codes.join("\n")).then(
@@ -171,7 +175,6 @@ export default function CodesExplorer({ language }: { language: string }) {
           data-tool-primary="true"
           data-shipsite-export="copy"
           className={copiedAll ? "copy-btn is-copied primary" : "copy-btn primary"}
-          disabled={workingCount === 0}
           onClick={() => void copyAllCodes()}
         >
           {copiedAll ? formatMessage(strings.copiedAll, { count: workingCount }) : strings.copyAll}
