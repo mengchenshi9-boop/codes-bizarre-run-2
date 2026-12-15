@@ -12,6 +12,12 @@ import { DATASET_CHECKED, formatDate } from "@/lib/codes-data";
 type StatRow = { stand: string; stats: string[] };
 
 function statRows(section: PageSection): StatRow[] {
+  if (section.table) {
+    return section.table.rows.map((row) => ({
+      stand: row.cells[0] ?? "",
+      stats: row.cells.slice(1),
+    }));
+  }
   return (section.items ?? [])
     .filter((item): item is { title: string; body: string } => typeof item !== "string")
     .map((item) => ({
@@ -21,6 +27,7 @@ function statRows(section: PageSection): StatRow[] {
 }
 
 function statColumns(section: PageSection): string[] {
+  if (section.table) return section.table.columns.slice(1);
   const first = (section.items ?? []).find(
     (item): item is { title: string; body: string } => typeof item !== "string",
   );
@@ -49,10 +56,10 @@ function StatTableSection({ section }: { section: PageSection }) {
           </p>
           <div className="table-scroll">
           <table className="data-table">
-            <caption>{section.title}</caption>
+            <caption>{section.table?.caption ?? section.title}</caption>
             <thead>
               <tr>
-                <th scope="col">Stand</th>
+                <th scope="col">{section.table?.columns[0] ?? "Stand"}</th>
                 {columns.map((column) => (
                   <th key={column} scope="col">{column}</th>
                 ))}
@@ -117,7 +124,7 @@ export default function StandStatsPage({ content }: NativeRouteProps) {
                 </nav>
                 <div className="doc-body">
                   {sections.map((section) =>
-                    section.id === "stat-table" && (section.items ?? []).length ? (
+                    section.id === "stat-table" ? (
                       <StatTableSection key={section.id} section={section} />
                     ) : (
                       <DocSection key={section.id} section={section} headingLevel={2} />
@@ -140,7 +147,7 @@ export default function StandStatsPage({ content }: NativeRouteProps) {
             ) : (
               <>
                 {sections.map((section) =>
-                  section.id === "stat-table" && (section.items ?? []).length ? (
+                  section.id === "stat-table" ? (
                     <StatTableSection key={section.id} section={section} />
                   ) : (
                     <DocSection key={section.id} section={section} headingLevel={2} />
