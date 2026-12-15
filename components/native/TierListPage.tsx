@@ -80,7 +80,7 @@ export default function TierListPage({ content }: NativeRouteProps) {
       <a className="skip-link" href="#main">{strings.skipTierList}</a>
       <SiteHeader config={siteConfig} />
       <main id="main">
-        <div className="wrap section doc prose-col">
+        <div className="wrap section doc prose-col doc-with-toc">
           <article>
             <h1 className="page-title">{content.h1}</h1>
             <p className="hero-lede"><Prose text={content.heroText} /></p>
@@ -98,35 +98,64 @@ export default function TierListPage({ content }: NativeRouteProps) {
               </div>
             ) : null}
             {sections.length > 1 ? (
-              <nav className="toc" aria-label={strings.tocTitle}>
-                <h2>{strings.tocTitle}</h2>
-                {sections.map((section) => (
-                  <a key={section.id} href={`#${section.id}`}>{section.title}</a>
-                ))}
-              </nav>
-            ) : null}
-            {sections.map((section) =>
-              section.id === "tier-table" && (section.items ?? []).length ? (
-                <TierTableSection key={section.id} section={section} />
-              ) : (
-                <DocSection key={section.id} section={section} headingLevel={2} />
-              ),
-            )}
-            {(content.faq ?? []).map((entry) => (
-              <div key={entry.question} className="faq-entry">
-                <h3>{entry.question}</h3>
-                <p><Prose text={entry.answer} /></p>
+              <div className="doc-split">
+                <nav className="toc" aria-label={strings.tocTitle}>
+                  <h2>{strings.tocTitle}</h2>
+                  {sections.map((section) => (
+                    <a key={section.id} href={`#${section.id}`}>{section.title}</a>
+                  ))}
+                </nav>
+                <div className="doc-body">
+                  {sections.map((section) =>
+                    section.id === "tier-table" && (section.items ?? []).length ? (
+                      <TierTableSection key={section.id} section={section} />
+                    ) : (
+                      <DocSection key={section.id} section={section} headingLevel={2} />
+                    ),
+                  )}
+                  {(content.faq ?? []).map((entry) => (
+                    <div key={entry.question} className="faq-entry">
+                      <h3>{entry.question}</h3>
+                      <p><Prose text={entry.answer} /></p>
+                    </div>
+                  ))}
+                  <p className="doc-checked">
+                    Want the numbers behind the tiers?{" "}
+                    <a href="/stand-stats/">A Bizarre Run Stand Stats, Explained</a>{" "}
+                    breaks down each stand's damage, speed, cooldown and durability, and{" "}
+                    <a href="/updates/">the updates page</a> tracks what each patch changed
+                    and which codes it brought, and{" "}
+                    <a href="/about/">How We Check Every Code</a> explains how each
+                    status on the code board is verified.
+                  </p>
+                </div>
               </div>
-            ))}
-            <p className="doc-checked">
-              Want the numbers behind the tiers?{" "}
-              <a href="/stand-stats/">A Bizarre Run Stand Stats, Explained</a>{" "}
-              breaks down each stand's damage, speed, cooldown and durability, and{" "}
-              <a href="/updates/">the updates page</a> tracks what each patch changed
-              and which codes it brought, and{" "}
-              <a href="/about/">How We Check Every Code</a> explains how each
-              status on the code board is verified.
-            </p>
+            ) : (
+              <>
+                {sections.map((section) =>
+                  section.id === "tier-table" && (section.items ?? []).length ? (
+                    <TierTableSection key={section.id} section={section} />
+                  ) : (
+                    <DocSection key={section.id} section={section} headingLevel={2} />
+                  ),
+                )}
+                {(content.faq ?? []).map((entry) => (
+                  <div key={entry.question} className="faq-entry">
+                    <h3>{entry.question}</h3>
+                    <p><Prose text={entry.answer} /></p>
+                  </div>
+                ))}
+                <p className="doc-checked">
+                  Want the numbers behind the tiers?{" "}
+                  <a href="/stand-stats/">A Bizarre Run Stand Stats, Explained</a>{" "}
+                  breaks down each stand's damage, speed, cooldown and durability, and{" "}
+                  <a href="/updates/">the updates page</a> tracks what each patch changed
+                  and which codes it brought, and{" "}
+                  <a href="/about/">How We Check Every Code</a> explains how each
+                  status on the code board is verified.
+                </p>
+              </>
+            )}
           </article>
         </div>
       </main>

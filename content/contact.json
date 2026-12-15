@@ -43,12 +43,17 @@
         {
           "title": "What to include",
           "body": "The code exactly as it appears, and where you saw it — the official Discord announcement, a stream, or the Codes button screen after redeeming it."
-        },
-        {
-          "title": "How we verify",
-          "body": "We look for a second independent mention and test the reward claim against what the code actually grants — Rokas, a Heavenly Arrow, a Spin Ticket or another in-game item — before marking it working. If we cannot confirm it, it sits as unconfirmed with the date we last tried."
         }
-      ]
+      ],
+      "table": {
+        "caption": "How a submitted code is verified before it joins the board",
+        "columns": ["Step", "What happens"],
+        "rows": [
+          { "cells": ["Second source", "We look for a second independent mention of the code."] },
+          { "cells": ["Reward test", "The claim is tested against what the code actually grants — Rokas, a Heavenly Arrow, a Spin Ticket or another in-game item."] },
+          { "cells": ["Verdict", "Confirmed it is marked working; if we cannot confirm it, it sits as unconfirmed with the date we last tried."] }
+        ]
+      }
     },
     {
       "id": "limits",

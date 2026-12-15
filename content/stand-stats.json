@@ -19,79 +19,39 @@
       "id": "what-each-stat-does",
       "title": "What each stat actually does",
       "body": "The four stats answer four different questions about a stand, and reading them together is what tells you how it plays.",
-      "items": [
-        {
-          "title": "Damage",
-          "body": "How much a stand's hits take off, and how quickly it ends a fight. High damage shortens every encounter; low damage means you win on attrition instead."
-        },
-        {
-          "title": "Speed",
-          "body": "How fast the stand attacks and moves. Speed decides who lands hits first and whether you can close distance or escape — the difference between dictating a fight and reacting to one."
-        },
-        {
-          "title": "Cooldown",
-          "body": "How long you wait between a stand's special abilities — time stops, void forms, bombs. Short cooldowns mean your best move is almost always up; long ones mean timing each use carefully."
-        },
-        {
-          "title": "Durability",
-          "body": "How much punishment you take before going down, including self-healing. High durability forgives mistakes; low durability means one bad read ends the fight."
-        }
-      ]
+      "table": {
+        "caption": "The four stats and what each one decides",
+        "columns": ["Stat", "What it tracks, and what it buys you"],
+        "rows": [
+          { "cells": ["Damage", "How much a stand's hits take off, and how quickly it ends a fight. High damage shortens every encounter; low damage means you win on attrition instead."] },
+          { "cells": ["Speed", "How fast the stand attacks and moves. Speed decides who lands hits first and whether you can close distance or escape — the difference between dictating a fight and reacting to one."] },
+          { "cells": ["Cooldown", "How long you wait between a stand's special abilities — time stops, void forms, bombs. Short cooldowns mean your best move is almost always up; long ones mean timing each use carefully."] },
+          { "cells": ["Durability", "How much punishment you take before going down, including self-healing. High durability forgives mistakes; low durability means one bad read ends the fight."] }
+        ]
+      }
     },
     {
       "id": "stat-table",
       "title": "Every stand, all four stats",
       "body": "Ratings are drawn from the same tested dataset behind the tier list — each stand played to full potential and re-checked after balance patches. Read a row left to right to see a stand's shape at a glance: strong stats, weak stats, and what that costs you.",
-      "items": [
-        {
-          "title": "Star Platinum: The World",
-          "body": "Damage: very high · Speed: high · Cooldown: short · Durability: high"
-        },
-        {
-          "title": "Gold Experience Requiem",
-          "body": "Damage: high · Speed: moderate · Cooldown: moderate · Durability: very high"
-        },
-        {
-          "title": "King Crimson",
-          "body": "Damage: very high · Speed: high · Cooldown: long · Durability: moderate"
-        },
-        {
-          "title": "The World",
-          "body": "Damage: high · Speed: high · Cooldown: moderate · Durability: moderate"
-        },
-        {
-          "title": "Cream",
-          "body": "Damage: high · Speed: moderate · Cooldown: long · Durability: very high"
-        },
-        {
-          "title": "Killer Queen",
-          "body": "Damage: low · Speed: moderate · Cooldown: short · Durability: moderate"
-        },
-        {
-          "title": "Star Platinum",
-          "body": "Damage: very high · Speed: high · Cooldown: short · Durability: moderate"
-        },
-        {
-          "title": "Hierophant Green",
-          "body": "Damage: moderate · Speed: low · Cooldown: short · Durability: moderate"
-        },
-        {
-          "title": "Crazy Diamond",
-          "body": "Damage: low · Speed: moderate · Cooldown: moderate · Durability: very high"
-        },
-        {
-          "title": "Silver Chariot",
-          "body": "Damage: moderate · Speed: very high · Cooldown: moderate · Durability: very low"
-        },
-        {
-          "title": "Magician's Red",
-          "body": "Damage: moderate · Speed: moderate · Cooldown: moderate · Durability: moderate"
-        },
-        {
-          "title": "Purple Haze",
-          "body": "Damage: very high · Speed: moderate · Cooldown: long · Durability: low"
-        }
-      ]
+      "table": {
+        "caption": "All twelve stands, rated on the four stats in the tested dataset",
+        "columns": ["Stand", "Damage", "Speed", "Cooldown", "Durability"],
+        "rows": [
+          { "cells": ["Star Platinum: The World", "very high", "high", "short", "high"] },
+          { "cells": ["Gold Experience Requiem", "high", "moderate", "moderate", "very high"] },
+          { "cells": ["King Crimson", "very high", "high", "long", "moderate"] },
+          { "cells": ["The World", "high", "high", "moderate", "moderate"] },
+          { "cells": ["Cream", "high", "moderate", "long", "very high"] },
+          { "cells": ["Killer Queen", "low", "moderate", "short", "moderate"] },
+          { "cells": ["Star Platinum", "very high", "high", "short", "moderate"] },
+          { "cells": ["Hierophant Green", "moderate", "low", "short", "moderate"] },
+          { "cells": ["Crazy Diamond", "low", "moderate", "moderate", "very high"] },
+          { "cells": ["Silver Chariot", "moderate", "very high", "moderate", "very low"] },
+          { "cells": ["Magician's Red", "moderate", "moderate", "moderate", "moderate"] },
+          { "cells": ["Purple Haze", "very high", "moderate", "long", "low"] }
+        ]
+      }
     },
     {
       "id": "stats-in-a-real-fight",
@@ -180,12 +140,12 @@
     {
       "id": "stats-and-tier-list",
       "title": "Reading stats and the tier list together",
-      "body": "The [stand tier list](/tier-list/) ranks all twelve stands from S to C on the same tested dataset as the stat table above, so the two never disagree: the tier list tells you where a stand lands, the stat line tells you why. Read together, the rankings become actionable — a lower-tier stand with one very high stat can still be the right pick for the mode that weights that stat, like Killer Queen, whose low damage keeps it out of the top tiers while its short cooldown makes it a genuine PvP pick. And when a tier list and a stat table come from different datasets, that is the sign to trust neither; ours come from the same rows."
+      "body": "The [stand tier list](/tier-list/) ranks all twelve stands from S to C on the same tested dataset as the stat table above, so the two never disagree: the tier list tells you where a stand lands, the stat line tells you why. Read together, the rankings become actionable — a lower-tier stand with one very high stat can still be the right pick for the mode that weights that stat, like Killer Queen, whose low damage keeps it out of the top tiers while its short cooldown makes it a genuine PvP pick.\n\nAnd when a tier list and a stat table come from different datasets, that is the sign to trust neither; ours come from the same rows."
     },
     {
       "id": "codes-and-stands",
       "title": "How codes connect to stands",
-      "body": "Stands come from Arrows: use one, take the roll, keep the result or move on. Rokas reset your stand so you can roll again — which is how you move from a poor pull to a stand whose stat line you actually want. Both items come from code rewards: the codes we verify hand out Arrows and Rokas directly, and nothing else you need for rolling. One thing we deliberately don't claim: no code on our verified list grants a direct stat boost to your stand, so any page telling you otherwise is making it up. Stat lines are fixed per stand — play unlocks more of the line you rolled, but the line itself never moves, and the only lever codes give you is more rolls."
+      "body": "Stands come from Arrows: use one, take the roll, keep the result or move on. Rokas reset your stand so you can roll again — which is how you move from a poor pull to a stand whose stat line you actually want.\n\nBoth items come from code rewards: the codes we verify hand out Arrows and Rokas directly, and nothing else you need for rolling.\n\nOne thing we deliberately don't claim: no code on our verified list grants a direct stat boost to your stand, so any page telling you otherwise is making it up. Stat lines are fixed per stand — play unlocks more of the line you rolled, but the line itself never moves, and the only lever codes give you is more rolls."
     },
     {
       "id": "next-steps",

@@ -17,27 +17,43 @@ export function LegalDocument({ content, skipKey }: NativeRouteProps & { skipKey
       <a className="skip-link" href="#main">{strings[skipKey]}</a>
       <SiteHeader config={siteConfig} />
       <main id="main">
-        <div className="wrap section doc prose-col">
+        <div className="wrap section doc prose-col doc-with-toc">
           <article>
             <h1 className="page-title">{content.h1}</h1>
             <p className="hero-lede"><Prose text={content.heroText} /></p>
             {sections.length > 1 ? (
-              <nav className="toc" aria-label={strings.tocTitle}>
-                <h2>{strings.tocTitle}</h2>
-                {sections.map((section) => (
-                  <a key={section.id} href={`#${section.id}`}>{section.title}</a>
-                ))}
-              </nav>
-            ) : null}
-            {sections.map((section) => (
-              <DocSection key={section.id} section={section} headingLevel={2} />
-            ))}
-            {(content.faq ?? []).map((entry) => (
-              <div key={entry.question} className="faq-entry">
-                <h3>{entry.question}</h3>
-                <p><Prose text={entry.answer} /></p>
+              <div className="doc-split">
+                <nav className="toc" aria-label={strings.tocTitle}>
+                  <h2>{strings.tocTitle}</h2>
+                  {sections.map((section) => (
+                    <a key={section.id} href={`#${section.id}`}>{section.title}</a>
+                  ))}
+                </nav>
+                <div className="doc-body">
+                  {sections.map((section) => (
+                    <DocSection key={section.id} section={section} headingLevel={2} />
+                  ))}
+                  {(content.faq ?? []).map((entry) => (
+                    <div key={entry.question} className="faq-entry">
+                      <h3>{entry.question}</h3>
+                      <p><Prose text={entry.answer} /></p>
+                    </div>
+                  ))}
+                </div>
               </div>
-            ))}
+            ) : (
+              <>
+                {sections.map((section) => (
+                  <DocSection key={section.id} section={section} headingLevel={2} />
+                ))}
+                {(content.faq ?? []).map((entry) => (
+                  <div key={entry.question} className="faq-entry">
+                    <h3>{entry.question}</h3>
+                    <p><Prose text={entry.answer} /></p>
+                  </div>
+                ))}
+              </>
+            )}
           </article>
         </div>
       </main>
