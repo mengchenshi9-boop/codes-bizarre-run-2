@@ -176,6 +176,14 @@ export default function CodesExplorer({ language }: { language: string }) {
         </button>
       </div>
       <div data-tool-output>
+        {/* The press feedback lives inside the result region too: a visitor
+            (and any reader of the result) sees what the copy did without
+            scrolling back to the button. */}
+        {copiedAll ? (
+          <p className="board-copied" role="status" aria-live="polite">
+            {formatMessage(strings.copiedAll, { count: workingCount })}
+          </p>
+        ) : null}
         <p className="board-count" role="status" aria-live="polite">
         {formatMessage(strings.countShowing, { shown: rows.length, total: CODES.length })}
         {" · "}

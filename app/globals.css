@@ -403,6 +403,7 @@
   padding-right: 2.4rem;
 }
 .board-count { color: var(--text-dim); font-size: 0.95rem; margin: 1rem 0 0.75rem; }
+.board-copied { color: var(--secondary); font-size: 0.95rem; margin: 1rem 0 0; }
 /* the board lists every code, so it scrolls inside its own frame instead of
    stretching the page: the tool loop stays on the first screen. The grouped
    slips share that one frame; each list is the block for one status. */
