@@ -374,6 +374,9 @@
   grid-template-columns: 1fr 1fr;
   gap: 1rem;
 }
+/* the board's one primary: copy every working code in one tap */
+.board-primary-row { display: flex; margin: 1.1rem 0 0; }
+.copy-btn:disabled { opacity: 0.45; cursor: not-allowed; }
 @media (max-width: 640px) {
   .board-controls { grid-template-columns: 1fr; }
   /* narrow screens: the tool must reach the first screen, so the hero
