@@ -25,6 +25,8 @@ const primary = {
   columnChecked: "Last checked",
   copy: "Copy",
   copied: "Copied",
+  copyAll: "Copy all working codes",
+  copiedAll: "Copied {count} codes",
   copyFailed: "Press Ctrl+C to copy",
   emptyResult: "No code matches that filter.",
   countShowing: "{shown}/{total} codes",

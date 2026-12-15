@@ -18,12 +18,12 @@
     {
       "id": "how-stands-are-judged",
       "title": "How stands are judged",
-      "body": "Three axes decide every tier: damage (how fast a stand ends a fight), utility (what it does beyond hitting — control, mobility, support) and survivability (how long it keeps you alive). A stand can be carried by two strong axes or dragged down by one weak one. The meta moves with every patch, so the ranking is re-checked after each balance pass and the last-updated date sits at the top of the table — if the date hasn't moved since a patch landed, the re-check is still in progress. For the raw numbers behind each axis, the [stand stats guide](/stand-stats/) lists every stand's damage, speed, cooldown and durability."
+      "body": "Three axes decide every tier: damage (how fast a stand ends a fight), utility (what it does beyond hitting — control, mobility, support) and survivability (how long it keeps you alive). A stand can be carried by two strong axes or dragged down by one weak one. The meta moves with every patch, so the ranking is re-checked after each balance pass and the last-updated date sits at the top of the table — if the date hasn't moved since a patch landed, the re-check is still in progress. For the raw numbers behind each axis, the [stand stats guide](/stand-stats/) lists every stand's damage, speed, cooldown and durability. A Bizarre Run stand tier list is easy to find; one that names the axes behind every placement is rarer, and that is exactly what this page is."
     },
     {
       "id": "tier-table",
       "title": "The full tier table",
-      "body": "S is where a stand wins more than it loses with little effort; A is strong with a real weakness; B is solid but outclassed; C works but pays more than it returns. One line per stand, no filler.",
+      "body": "S is where a stand wins more than it loses with little effort; A is strong with a real weakness; B is solid but outclassed; C works but pays more than it returns. One line per stand, no filler. The table is the heart of this A Bizarre Run stand tier list: every stand from S to C, one line each, current to the date at the top of the page.",
       "items": [
         {
           "title": "S — Star Platinum: The World",
@@ -78,7 +78,7 @@
     {
       "id": "standout-picks",
       "title": "Standout picks",
-      "body": "Two different questions matter when you pick a stand: what carries a new player from the start, and what pays off only after heavy investment. They are not the same stands.",
+      "body": "Two different questions matter when you pick a stand: what carries a new player from the start, and what pays off only after heavy investment. They are not the same stands. Most A Bizarre Run stand tier list pages stop at the ranking; this one splits the picks by what they cost you in time, because the best stand for a week-one account is rarely the best one at max investment.",
       "items": [
         {
           "title": "Carries a new player: Crazy Diamond",
@@ -101,7 +101,7 @@
     {
       "id": "how-to-get-s-tier",
       "title": "How to get each S-tier stand, item by item",
-      "body": "Each of the three S-tier stands is reachable without paying for anything in-game — the currency is Arrows, Rokas and patience. Every road starts the same way: an Arrow rolls you a stand, a Roka resets your stand so you can roll again — which is how you climb from a C-tier pull to an S-tier one — and requiem evolution turns a base stand into its final form. Codes are the fastest free source of both; in-game drops and milestones add more on top.\n\nOne honest note before you chase the top: the tiers measure return on effort, not permission — a stand you enjoy and have learned will beat an S-tier stand you haven't, so roll for the top if you want to win efficiently and keep your pick if you want to win your way.\n\nWhen a code drop changes which stands are realistic to chase, this page is updated and points back to the codes table. Here is the exact route to each one.",
+      "body": "Each of the three S-tier stands is reachable without paying for anything in-game — the currency is Arrows, Rokas and patience. Every road starts the same way: an Arrow rolls you a stand, a Roka resets your stand so you can roll again — which is how you climb from a C-tier pull to an S-tier one — and requiem evolution turns a base stand into its final form. Codes are the fastest free source of both; in-game drops and milestones add more on top.\n\nOne honest note before you chase the top: the tiers measure return on effort, not permission — a stand you enjoy and have learned will beat an S-tier stand you haven't, so roll for the top if you want to win efficiently and keep your pick if you want to win your way.\n\nWhen a code drop changes which stands are realistic to chase, this page is updated and points back to the codes table. Here is the exact route to each one. No A Bizarre Run stand tier list can hand you the stand itself, so this section turns the top of the ranking into routes you can actually roll.",
       "table": {
         "caption": "The route to each S-tier stand, from Arrow roll to final form",
         "columns": ["S-tier stand", "The route", "What to budget for"],
@@ -115,12 +115,12 @@
     {
       "id": "codes-for-arrows-rokas",
       "title": "Rolling for an S-tier: which checked codes hand out the Arrows and Rokas",
-      "body": "Rolling to an S-tier stand in A Bizarre Run takes Arrows and Rokas, and the daily-checked codes table on the homepage is the fastest free source of both. Pick your target — the best stand for PvP in A Bizarre Run or the best stand for grinding in A Bizarre Run from the tiers above — then jump straight to [today's checked codes on the homepage](/) and claim the evolution currency it needs."
+      "body": "Rolling to an S-tier stand in A Bizarre Run takes Arrows and Rokas, and the daily-checked codes table on the homepage is the fastest free source of both. Pick your target — the best stand for PvP in A Bizarre Run or the best stand for grinding in A Bizarre Run from the tiers above — then jump straight to [today's checked codes on the homepage](/) and claim the evolution currency it needs. An A Bizarre Run stand tier list tells you what to chase; the checked codes table tells you how to afford the chase — Arrows first, Rokas for the rerolls."
     },
     {
       "id": "best-for-pvp",
       "title": "Best stands for PvP",
-      "body": "Player fights reward control and burst: anything that removes an opponent's turn or their ability to answer climbs the PvP ranking faster than raw damage does. From the table above, five stands carry fights.",
+      "body": "Player fights reward control and burst: anything that removes an opponent's turn or their ability to answer climbs the PvP ranking faster than raw damage does. From the table above, five stands carry fights. A generic A Bizarre Run stand tier list mixes the modes; the five below are picked for duels specifically, where a removed turn beats a big health bar every time.",
       "items": [
         {
           "title": "Star Platinum: The World",
@@ -158,7 +158,7 @@
     {
       "id": "best-for-grinding",
       "title": "Best stands for grinding story mode",
-      "body": "Story mode rewards the opposite of PvP: area damage that clears waves quickly and sustain that removes downtime between fights. Speed of clear, not control, is the axis.",
+      "body": "Story mode rewards the opposite of PvP: area damage that clears waves quickly and sustain that removes downtime between fights. Speed of clear, not control, is the axis. The PvP ranking and this one disagree on purpose: an A Bizarre Run stand tier list for story mode weights wave-clear and sustain, not control.",
       "items": [
         {
           "title": "Star Platinum",
@@ -181,7 +181,7 @@
     {
       "id": "update-shifts",
       "title": "How recent updates shifted the list",
-      "body": "The current ranking reflects the latest balance pass, and three movements in it came straight from patch notes rather than re-testing tastes: The World slipped from S to A after the time-stop duration trim — it still hits hard, but the shortened stop no longer guarantees the kill. Cream dropped from S to A because its void cooldown was raised, thinning out how often the invulnerability window returns. Hierophant Green climbed into B after its ranged damage was buffed, turning it from a stubborn pick into a legitimate zoning option. The full patch context for each change sits on [the updates page](/updates/), and the raw numbers behind each movement — damage, speed, cooldown and durability — are listed on the [a bizarre run stand stats](/stand-stats/) page. How every code's status on the board is checked, day by day, is written up in [How We Check Every Code](/about/).",
+      "body": "The current ranking reflects the latest balance pass, and three movements in it came straight from patch notes rather than re-testing tastes: The World slipped from S to A after the time-stop duration trim — it still hits hard, but the shortened stop no longer guarantees the kill. Cream dropped from S to A because its void cooldown was raised, thinning out how often the invulnerability window returns. Hierophant Green climbed into B after its ranged damage was buffed, turning it from a stubborn pick into a legitimate zoning option. The full patch context for each change sits on [the updates page](/updates/), and the raw numbers behind each movement — damage, speed, cooldown and durability — are listed on the [a bizarre run stand stats](/stand-stats/) page. How every code's status on the board is checked, day by day, is written up in [How We Check Every Code](/about/). An A Bizarre Run stand tier list that never moves after a patch is a screenshot, not a ranking — which is why the date at the top of this page matters.",
       "table": {
         "caption": "The three movements this balance pass made",
         "columns": ["Stand", "Move", "Why"],
@@ -196,7 +196,7 @@
   "faq": [
     {
       "question": "How often does the tier list update?",
-      "answer": "Whenever a balance patch changes stand performance — the re-check happens the same day and the table is re-dated. If a patch just landed and the date hasn't moved yet, the re-test is still underway."
+      "answer": "Whenever a balance patch changes stand performance — the re-check happens the same day and the table is re-dated. If a patch just landed and the date hasn't moved yet, the re-test is still underway. An A Bizarre Run stand tier list older than the patch it sits on is worse than no list at all, which is why re-dating the table is part of every update here."
     },
     {
       "question": "Are lower-tier stands actually playable?",

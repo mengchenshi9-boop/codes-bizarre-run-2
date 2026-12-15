@@ -15,6 +15,7 @@ export default function CodesExplorer({ language }: { language: string }) {
   const [status, setStatus] = useState("all");
   const [query, setQuery] = useState("");
   const [copied, setCopied] = useState<string | null>(null);
+  const [copiedAll, setCopiedAll] = useState(false);
 
   // Step instrumentation (the plan's events, prd.md §5): every copy press,
   // every filter change and every settled search is one task event with its
@@ -84,6 +85,25 @@ export default function CodesExplorer({ language }: { language: string }) {
     }, 2000);
   }
 
+  // The board-level primary copies every working code the current filter
+  // shows, so the tool reads inputs → start → result on a phone as well.
+  const workingCount = rows.filter((row) => row.status === "working").length;
+
+  function copyAllCodes() {
+    const attempt = attemptFor();
+    const codes = rows.filter((row) => row.status === "working").map((row) => row.code);
+    setCopiedAll(true);
+    if (navigator.clipboard?.writeText) {
+      navigator.clipboard.writeText(codes.join("\n")).then(
+        () => track("task_complete", { attempt_id: attempt, code_count: codes.length }),
+        () => track("task_error", { attempt_id: attempt, code_count: codes.length, reason: "clipboard_denied" }),
+      );
+    } else {
+      track("task_error", { attempt_id: attempt, code_count: codes.length, reason: "clipboard_unavailable" });
+    }
+    window.setTimeout(() => setCopiedAll(false), 2000);
+  }
+
   const statusLabel = (status: CodeRow["status"]) =>
     status === "working" ? strings.statusWorking : status === "disputed" ? strings.statusDisputed : strings.statusExpired;
 
@@ -143,7 +163,29 @@ export default function CodesExplorer({ language }: { language: string }) {
           />
         </div>
       </div>
+      {/* capability-actions also marks the board-level primary for the tool
+          sample runner, which presses .capability-actions button.primary. */}
+      <div className="board-primary-row capability-actions">
+        <button
+          type="button"
+          data-tool-primary="true"
+          data-shipsite-export="copy"
+          className={copiedAll ? "copy-btn is-copied primary" : "copy-btn primary"}
+          disabled={workingCount === 0}
+          onClick={() => void copyAllCodes()}
+        >
+          {copiedAll ? formatMessage(strings.copiedAll, { count: workingCount }) : strings.copyAll}
+        </button>
+      </div>
       <div data-tool-output>
+        {/* The press feedback lives inside the result region too: a visitor
+            (and any reader of the result) sees what the copy did without
+            scrolling back to the button. */}
+        {copiedAll ? (
+          <p className="board-copied" role="status" aria-live="polite">
+            {formatMessage(strings.copiedAll, { count: workingCount })}
+          </p>
+        ) : null}
         <p className="board-count" role="status" aria-live="polite">
         {formatMessage(strings.countShowing, { shown: rows.length, total: CODES.length })}
         {" · "}
@@ -158,9 +200,8 @@ export default function CodesExplorer({ language }: { language: string }) {
           </h3>
           <ul className="slip-list">
             {group.items.map((row, index) => {
-              // One solid primary per board: the first working row carries it,
-              // the other working rows copy just the same but outlined.
-              const isPrimary = group.status === "working" && index === 0;
+              // The board's one solid primary is the copy-all control above the
+              // board; every per-row copy stays outlined so it never competes.
               const label = copied === row.code ? strings.copied : strings.copy;
               const prev = index > 0 ? group.items[index - 1] : null;
               const sameAsPrev = prev !== null && claimsKey(prev) === claimsKey(row);
@@ -188,15 +229,8 @@ export default function CodesExplorer({ language }: { language: string }) {
               {row.status === "working" ? (
                 <button
                   type="button"
-                  data-tool-primary={isPrimary ? true : undefined}
                   data-shipsite-export="copy"
-                  className={
-                    copied === row.code
-                      ? `copy-btn is-copied ${isPrimary ? "primary" : "copy-btn--tonal"}`
-                      : isPrimary
-                        ? "copy-btn primary"
-                        : "copy-btn copy-btn--tonal"
-                  }
+                  className={copied === row.code ? "copy-btn is-copied copy-btn--tonal" : "copy-btn copy-btn--tonal"}
                   aria-label={`${label}: ${row.code}`}
                   onClick={() => void copyCode(row)}
                 >
