@@ -463,17 +463,36 @@
 /* The page index rides beside the document on wide screens, so no tall box
    sits between the lead and the first section: every gap between reading
    blocks stays one spacing token. Below the breakpoint the index stacks
-   above the body exactly as before. */
+   above the body exactly as before. The CTA row above it uses the same two
+   tracks, so the row's second button and the body text share one column
+   line instead of each block landing its second column wherever its own
+   content happens to put it. */
 @media (min-width: 64rem) {
-  .doc-with-toc { max-width: 66rem; }
+  .doc-with-toc {
+    max-width: 66rem;
+    --doc-track: 17rem; /* fits the widest primary CTA label and the index */
+    --doc-gutter: 2.5rem;
+  }
   .doc-with-toc .doc-split:has(> .toc) {
     display: grid;
-    grid-template-columns: 13.5rem minmax(0, 1fr);
-    column-gap: 2.5rem;
+    grid-template-columns: var(--doc-track) minmax(0, 1fr);
+    column-gap: var(--doc-gutter);
     align-items: start;
   }
   .doc-with-toc .doc-split > .toc { grid-column: 1; }
   .doc-with-toc .doc-split > .doc-body { grid-column: 2; min-width: 0; }
+  /* The card's 1.25rem left padding insets its grid, so track 1 is the
+     shared track minus that inset and track 2 still lands on the body's
+     column line. start keeps the buttons content-sized, as the flex row did. */
+  .doc-with-toc .cta-row {
+    /* -1px cancels the card's own left border so the grid tracks line up
+       with the document split's tracks to the pixel */
+    margin-left: -1px;
+    display: grid;
+    grid-template-columns: calc(var(--doc-track) - 1.25rem) minmax(0, 1fr);
+    column-gap: var(--doc-gutter);
+    justify-items: start;
+  }
 }
 .closing { margin-top: 2.5rem; }
 .table-scroll { overflow-x: auto; }
