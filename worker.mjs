@@ -171,7 +171,11 @@ const eventHex = () => Array.from(crypto.getRandomValues(new Uint8Array(8)), (b)
 function eventProps(raw) {
   if (!raw || typeof raw !== "object" || Array.isArray(raw)) return {};
   const out = {};
+  // The owning project is decided server-side only (SHIPSITE_PROJECT_ID); a
+  // request never names or renames it, in the column or as a prop.
+  const denied = new Set(["shipsite_project_id", "project", "project_id"]);
   for (const [key, value] of Object.entries(raw).slice(0, 12)) {
+    if (denied.has(key)) continue;
     if (!/^[a-z][a-z0-9_]{0,39}$/.test(key)) continue;
     if (typeof value === "number" && Number.isFinite(value)) out[key] = Math.round(value * 1000) / 1000;
     else if (typeof value === "boolean") out[key] = value;
@@ -188,9 +192,17 @@ let eventsSchemaReady = null;
 function ensureEventsSchema(db) {
   if (!eventsSchemaReady) {
     eventsSchemaReady = db.batch([
-      db.prepare("CREATE TABLE IF NOT EXISTS shipsite_events (id TEXT PRIMARY KEY, name TEXT, path TEXT, props TEXT, occurred_at TEXT, sid TEXT NOT NULL DEFAULT '')"),
+      db.prepare("CREATE TABLE IF NOT EXISTS shipsite_events (id TEXT PRIMARY KEY, name TEXT, path TEXT, props TEXT, occurred_at TEXT, sid TEXT NOT NULL DEFAULT '', shipsite_project_id TEXT)"),
       db.prepare("CREATE INDEX IF NOT EXISTS idx_shipsite_events_occurred_at ON shipsite_events (occurred_at)"),
-    ]).then(() => true).catch((error) => { eventsSchemaReady = null; throw error; });
+    ]).then(async () => {
+      // An events table an earlier generation created without the project
+      // column (rows already in it keep NULL: their origin is never
+      // re-attributed) gets it here too; a fresh table already has it.
+      try {
+        await db.prepare("ALTER TABLE shipsite_events ADD COLUMN shipsite_project_id TEXT").run();
+      } catch { /* column already there */ }
+      return true;
+    }).catch((error) => { eventsSchemaReady = null; throw error; });
   }
   return eventsSchemaReady;
 }
@@ -214,8 +226,8 @@ async function handleEvent(request, env) {
   const path = typeof body?.path === "string" && body.path.startsWith("/") && body.path.length <= 200 ? body.path : "/";
   const props = eventProps(body?.props);
   const sid = typeof body?.sid === "string" && /^[0-9a-f]{16}$/.test(body.sid) ? body.sid : "";
-  await env.DB.prepare("INSERT INTO shipsite_events (id, name, path, props, occurred_at, sid) VALUES (?, ?, ?, ?, ?, ?)")
-    .bind(`evt_${eventHex()}`, name, path, JSON.stringify(props), new Date().toISOString(), sid)
+  await env.DB.prepare("INSERT INTO shipsite_events (id, name, path, props, occurred_at, sid, shipsite_project_id) VALUES (?, ?, ?, ?, ?, ?, ?)")
+    .bind(`evt_${eventHex()}`, name, path, JSON.stringify(props), new Date().toISOString(), sid, env.SHIPSITE_PROJECT_ID ?? null)
     .run();
   // Housekeeping now and then: the record keeps 90 days.
   if (Math.random() < 0.02) {
