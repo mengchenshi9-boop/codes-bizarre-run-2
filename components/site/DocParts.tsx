@@ -67,6 +67,20 @@ export function DocSection({ section, headingLevel }: { section: PageSection; he
         <p key={index}><Prose text={paragraph} /></p>
       ))}
       {section.items?.length ? (
+        section.listStyle === "terms" ? (
+          <dl className="doc-terms">
+            {section.items.map((item, index) =>
+              typeof item === "string" ? (
+                <div key={index} className="doc-term"><dt>{item}</dt><dd /></div>
+              ) : (
+                <div key={index} className="doc-term">
+                  <dt>{item.title}</dt>
+                  <dd><Prose text={item.body} /></dd>
+                </div>
+              ),
+            )}
+          </dl>
+        ) : (
         <ul className="doc-list">
           {section.items.map((item, index) =>
             typeof item === "string" ? (
@@ -79,6 +93,7 @@ export function DocSection({ section, headingLevel }: { section: PageSection; he
             ),
           )}
         </ul>
+        )
       ) : null}
       {section.steps?.length ? (
         <ol className="doc-list">
@@ -93,6 +108,20 @@ export function DocSection({ section, headingLevel }: { section: PageSection; he
             ),
           )}
         </ol>
+      ) : null}
+      {section.images?.length ? (
+        <div className="slip-tape">
+          {section.images.map((image) => (
+            <img
+              key={image.src}
+              src={image.src}
+              alt={image.alt}
+              width={480}
+              height={600}
+              loading="lazy"
+            />
+          ))}
+        </div>
       ) : null}
       {section.table ? <SectionTable table={section.table} /> : null}
     </section>

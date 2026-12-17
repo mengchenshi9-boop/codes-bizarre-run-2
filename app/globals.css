@@ -179,9 +179,12 @@
 .doc p, .doc li { line-height: 1.65; }
 /* Reading measure: past ~90 characters a line the eye loses the next
    line's start, so body copy caps at a 45-90 character measure even when
-   its column is wider. (78ch measured ~102 rendered characters in this
-   face at 1440px, so the cap sits at 68ch ≈ 680px ≈ ≤90 characters.) */
-.doc p, .doc li, .contact-aside p, .contact-aside li, .footer-small p { max-width: 68ch; }
+   its column is wider. One fixed width (680px ≈ ≤90 characters), never a
+   font-relative ch cap: ch scales with each element's own font-size, so
+   leads and small notes silently got wider and narrower measures. */
+:root { --measure: 42.5rem; }
+.doc h2, .doc h3, .doc p, .contact-aside p, .footer-small p { max-width: var(--measure); }
+.doc li, .contact-aside li { max-width: calc(var(--measure) - 1.25rem); }
 /* Titles and leads break between phrases instead of leaving a stubby last
    line; body text keeps its last line from carrying a single word. */
 .page-title, .doc h2, .doc h3 { text-wrap: balance; }
@@ -195,10 +198,8 @@
 }
 .doc p { margin-top: 0.75rem; }
 .toc {
-  background: var(--surface);
-  border: 1px solid #3a2a31;
-  border-radius: var(--radius-card);
-  padding: 1.25rem;
+  /* stacks above the body on the same measure: no card box, no indent of its own */
+  padding: 0;
 }
 .toc a {
   display: block;
@@ -220,7 +221,7 @@
   padding: 0.75rem 0.25rem;
   font-size: 0.95rem;
   /* reading measure: a caption wraps like body copy, not across the table */
-  max-width: 68ch;
+  max-width: var(--measure);
 }
 .data-table th, .data-table td {
   text-align: left;
@@ -259,9 +260,9 @@
 
 .hero { padding-block: 2rem 3rem; }
 .page-title { font-size: clamp(1.9rem, 4.5vw, 2.8rem); line-height: 1.15; margin: 0 0 0.9rem; }
-/* min(): the lede keeps the hero column's 44rem but never wider than the
-   shared reading measure (68ch), so its lines stay under ~90 characters. */
-.hero-lede { max-width: min(44rem, 68ch); color: var(--text-dim); font-size: 1.05rem; }
+/* the lede shares the page's single fixed reading measure (see --measure),
+   so its lines stay under ~90 characters at every font size. */
+.hero-lede { max-width: var(--measure); color: var(--text-dim); font-size: 1.05rem; }
 .cta-row {
   display: flex;
   flex-wrap: wrap;
@@ -456,46 +457,68 @@
 .doc-section { margin-top: 2.25rem; }
 .doc-list { padding-left: 1.25rem; }
 .doc-list li { margin-top: 0.5rem; }
+/* term/description list (sections[?] listStyle "terms"): each item is a
+   bold term in its own column beside a short description, so long items
+   scan as rows instead of stacking as a wall of bullets. */
+.doc-terms { margin: 1.25rem 0 0; padding: 0; }
+.doc-term {
+  display: grid;
+  grid-template-columns: minmax(9.5rem, 12rem) 1fr;
+  gap: 0.3rem 1.5rem;
+  padding: 0.85rem 0;
+  border-top: 1px solid #3a2a31;
+}
+.doc-term:first-child { border-top: 0; padding-top: 0.35rem; }
+.doc-terms dt { font-weight: 700; }
+.doc-terms dd { margin: 0; max-width: var(--measure); color: var(--text-dim); }
+@media (max-width: 47.9375rem) {
+  .doc-term { grid-template-columns: 1fr; }
+}
 .doc-checked { color: var(--text-dim); font-size: 0.9rem; }
 .faq-entry h3 { margin-bottom: 0.25rem; }
 .faq-entry p { margin-top: 0; color: var(--text-dim); }
 .faq-entry { margin-top: 1.25rem; }
-/* The page index rides beside the document on wide screens, so no tall box
-   sits between the lead and the first section: every gap between reading
-   blocks stays one spacing token. Below the breakpoint the index stacks
-   above the body exactly as before. The CTA row above it uses the same two
-   tracks, so the row's second button and the body text share one column
-   line instead of each block landing its second column wherever its own
-   content happens to put it. */
-@media (min-width: 64rem) {
-  .doc-with-toc {
-    max-width: 66rem;
-    --doc-track: 17rem; /* fits the widest primary CTA label and the index */
-    --doc-gutter: 2.5rem;
-  }
-  .doc-with-toc .doc-split:has(> .toc) {
-    display: grid;
-    grid-template-columns: var(--doc-track) minmax(0, 1fr);
-    column-gap: var(--doc-gutter);
-    align-items: start;
-  }
-  .doc-with-toc .doc-split > .toc { grid-column: 1; }
-  .doc-with-toc .doc-split > .doc-body { grid-column: 2; min-width: 0; }
-  /* The card's 1.25rem left padding insets its grid, so track 1 is the
-     shared track minus that inset and track 2 still lands on the body's
-     column line. start keeps the buttons content-sized, as the flex row did. */
-  .doc-with-toc .cta-row {
-    /* -1px cancels the card's own left border so the grid tracks line up
-       with the document split's tracks to the pixel */
-    margin-left: -1px;
-    display: grid;
-    grid-template-columns: calc(var(--doc-track) - 1.25rem) minmax(0, 1fr);
-    column-gap: var(--doc-gutter);
-    justify-items: start;
-  }
-}
+/* The page index is the short part, the document is the long one: the index
+   leads above the body, and both share the page's single 44rem measure with
+   the CTA row above them, so no tall track sits stranded beside a mostly
+   empty column and no block lands its own column line. */
 .closing { margin-top: 2.5rem; }
 .table-scroll { overflow-x: auto; }
+
+/* Planned page media: the hero's check-stamp mark sits beside the headline
+   in the space the 44rem measure leaves empty on wide screens, and a
+   section's slip-tape figures render as one square-cut strip. */
+.hero { position: relative; }
+.hero-mark { width: 160px; margin: 0 0 1.25rem; }
+.hero-mark img {
+  display: block;
+  width: 160px;
+  height: 160px;
+  border-radius: 12px;
+}
+.hero-mark figcaption {
+  margin-top: 0.4rem;
+  color: var(--text-dim);
+  font-size: 0.85rem;
+  line-height: 1.4;
+}
+@media (min-width: 64rem) {
+  .hero-mark { position: absolute; top: 0; right: 0; margin: 0; }
+}
+.slip-tape {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 4px;
+  margin-top: 1.25rem;
+}
+.slip-tape img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: 8px;
+}
 
 /* contact page */
 .contact-form { display: grid; gap: 0.9rem; max-width: 40rem; }

@@ -22,15 +22,15 @@
       "items": [
         {
           "title": "What shipped",
-          "body": "The update's actual content — new stands, reworks, fixes, event changes — in one or two plain lines, not pasted patch-note walls."
+          "body": "New stands, reworks, fixes and event changes — in one or two plain lines, never pasted patch-note walls."
         },
         {
           "title": "Codes it added",
-          "body": "Every code the update introduced, listed with its reward and the date we confirmed it working, carried over from our verification notes."
+          "body": "Every code the update introduced, with its reward and the date we confirmed it working."
         },
         {
           "title": "Codes it retired",
-          "body": "If the update expired codes — event windows closing, old milestone rewards being switched off — the entry says which ones, so a code that worked last week doesn't ambush you this week."
+          "body": "If the update expired codes, the entry names them — so a code that worked last week doesn't ambush you this week."
         }
       ],
       "table": {
