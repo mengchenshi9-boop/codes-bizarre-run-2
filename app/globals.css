@@ -485,11 +485,11 @@
 .closing { margin-top: 2.5rem; }
 .table-scroll { overflow-x: auto; }
 
-/* Planned page media: the hero's check-stamp mark sits beside the headline
-   in the space the 44rem measure leaves empty on wide screens, and a
-   section's slip-tape figures render as one square-cut strip. */
+/* Planned page media: a section's slip-tape figures render as one square-cut
+   strip; the hero's check-stamp mark sits below the board with its caption,
+   so the first screen leads with the tool, not an explanation of it. */
 .hero { position: relative; }
-.hero-mark { width: 160px; margin: 0 0 1.25rem; }
+.hero-mark { width: 160px; margin: 1.5rem auto 0; }
 .hero-mark img {
   display: block;
   width: 160px;
@@ -501,9 +501,6 @@
   color: var(--text-dim);
   font-size: 0.85rem;
   line-height: 1.4;
-}
-@media (min-width: 64rem) {
-  .hero-mark { position: absolute; top: 0; right: 0; margin: 0; }
 }
 .slip-tape {
   display: grid;
