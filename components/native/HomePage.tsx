@@ -18,15 +18,6 @@ export default function HomePage({ content }: NativeRouteProps) {
       <main id="main">
         <div className="wrap section hero">
           <h1 className="page-title">{content.h1}</h1>
-          {content.hero ? (
-            <figure className="hero-mark">
-              <img src={content.hero.src} alt={content.hero.alt} width={160} height={160} />
-              {content.hero.caption ? (
-                <figcaption>{content.hero.caption}</figcaption>
-              ) : null}
-            </figure>
-          ) : null}
-          <p className="hero-lede"><Prose text={content.heroText} /></p>
           <div className="cta-row">
             {(content.ctas ?? []).filter((cta) => cta.primary).map((cta) => (
               <a key={cta.href} className="btn-primary" href={cta.href}>
@@ -37,6 +28,9 @@ export default function HomePage({ content }: NativeRouteProps) {
           <div className="hero-tool" id="active-codes">
             <CodesExplorer language={siteConfig.language} />
           </div>
+          {/* the lede summarises the board, so it sits below it: the first
+              screen leads with the h1, the start button and the tool itself */}
+          <p className="hero-lede"><Prose text={content.heroText} /></p>
           {content.ctas?.some((cta) => !cta.primary) ? (
             <div className="cta-row">
               {content.ctas.filter((cta) => !cta.primary).map((cta) => (
@@ -45,6 +39,16 @@ export default function HomePage({ content }: NativeRouteProps) {
                 </a>
               ))}
             </div>
+          ) : null}
+          {/* the check-stamp mark and its caption sit below the board: the
+              first screen leads with the tool, not with an explanation of it */}
+          {content.hero ? (
+            <figure className="hero-mark">
+              <img src={content.hero.src} alt={content.hero.alt} width={160} height={160} />
+              {content.hero.caption ? (
+                <figcaption>{content.hero.caption}</figcaption>
+              ) : null}
+            </figure>
           ) : null}
         </div>
         <div className="wrap section prose-col doc">
