@@ -18,6 +18,14 @@ export default function HomePage({ content }: NativeRouteProps) {
       <main id="main">
         <div className="wrap section hero">
           <h1 className="page-title">{content.h1}</h1>
+          {content.hero ? (
+            <figure className="hero-mark">
+              <img src={content.hero.src} alt={content.hero.alt} width={160} height={160} />
+              {content.hero.caption ? (
+                <figcaption>{content.hero.caption}</figcaption>
+              ) : null}
+            </figure>
+          ) : null}
           <p className="hero-lede"><Prose text={content.heroText} /></p>
           <div className="cta-row">
             {(content.ctas ?? []).filter((cta) => cta.primary).map((cta) => (

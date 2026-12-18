@@ -1,1 +1,114 @@
-{}
+{
+  "/images/gallery-slip-tape-1.png": {
+    "width": 480,
+    "height": 600,
+    "variants": [
+      {
+        "src": "/images/derived/gallery-slip-tape-1.w480.avif",
+        "width": 480,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/gallery-slip-tape-1.w480.webp",
+        "width": 480,
+        "format": "webp"
+      }
+    ]
+  },
+  "/images/gallery-slip-tape-2.png": {
+    "width": 480,
+    "height": 600,
+    "variants": [
+      {
+        "src": "/images/derived/gallery-slip-tape-2.w480.avif",
+        "width": 480,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/gallery-slip-tape-2.w480.webp",
+        "width": 480,
+        "format": "webp"
+      }
+    ]
+  },
+  "/images/gallery-slip-tape-3.png": {
+    "width": 480,
+    "height": 600,
+    "variants": [
+      {
+        "src": "/images/derived/gallery-slip-tape-3.w480.avif",
+        "width": 480,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/gallery-slip-tape-3.w480.webp",
+        "width": 480,
+        "format": "webp"
+      }
+    ]
+  },
+  "/images/gallery-slip-tape-4.png": {
+    "width": 480,
+    "height": 600,
+    "variants": [
+      {
+        "src": "/images/derived/gallery-slip-tape-4.w480.avif",
+        "width": 480,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/gallery-slip-tape-4.w480.webp",
+        "width": 480,
+        "format": "webp"
+      }
+    ]
+  },
+  "/images/gallery-slip-tape-5.png": {
+    "width": 480,
+    "height": 600,
+    "variants": [
+      {
+        "src": "/images/derived/gallery-slip-tape-5.w480.avif",
+        "width": 480,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/gallery-slip-tape-5.w480.webp",
+        "width": 480,
+        "format": "webp"
+      }
+    ]
+  },
+  "/images/gallery-slip-tape-6.png": {
+    "width": 480,
+    "height": 600,
+    "variants": [
+      {
+        "src": "/images/derived/gallery-slip-tape-6.w480.avif",
+        "width": 480,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/gallery-slip-tape-6.w480.webp",
+        "width": 480,
+        "format": "webp"
+      }
+    ]
+  },
+  "/images/hero-check-slip.png": {
+    "width": 720,
+    "height": 720,
+    "variants": [
+      {
+        "src": "/images/derived/hero-check-slip.w480.avif",
+        "width": 480,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/hero-check-slip.w480.webp",
+        "width": 480,
+        "format": "webp"
+      }
+    ]
+  }
+}

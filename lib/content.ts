@@ -60,9 +60,14 @@ export type PageSection = {
   body: string;
   items?: { title: string; body: string }[];
   image?: PageImage;
+  images?: PageImage[];
   video?: PageVideo;
   table?: PageTable;
   steps?: { title: string; body: string; image?: PageImage }[];
+  /** "terms" renders items as a term/description list (dt + dd rows)
+   * instead of a bullet list: each item scans as a bold term beside its
+   * description rather than a long bullet paragraph. */
+  listStyle?: "terms";
 };
 
 export type PageContent = {
