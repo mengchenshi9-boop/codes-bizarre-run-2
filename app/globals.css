@@ -182,7 +182,7 @@
    its column is wider. One fixed width (680px ≈ ≤90 characters), never a
    font-relative ch cap: ch scales with each element's own font-size, so
    leads and small notes silently got wider and narrower measures. */
-:root { --measure: 42.5rem; }
+:root { --measure: 40rem; }
 .doc h2, .doc h3, .doc p, .contact-aside p, .footer-small p { max-width: var(--measure); }
 .doc li, .contact-aside li { max-width: calc(var(--measure) - 1.25rem); }
 /* Titles and leads break between phrases instead of leaving a stubby last

@@ -17,6 +17,7 @@
   "sections": [
     {
       "id": "latest-update",
+      "listStyle": "terms",
       "title": "The newest update, and the codes it brought",
       "body": "The top entry of the log is always the most recent update, dated the day we verified it. It answers the two questions you came with: what actually changed in the game, and which codes that update added. When an update ships new codes, they go live in the new-code block on the homepage the same day we confirm them — each one with its own sources and check date, so you can redeem without wondering whether the code is real.",
       "items": [
@@ -44,6 +45,7 @@
     },
     {
       "id": "update-history",
+      "listStyle": "terms",
       "title": "Every update, line by line",
       "body": "Below the newest entry, the history runs in order: one dated line per update, oldest to newest, so you can see the game's rhythm and find exactly when a code you remember entered or left the pool. A line is deliberately short — it's a record, not an essay.",
       "items": [
