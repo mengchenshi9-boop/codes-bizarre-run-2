@@ -135,7 +135,7 @@
     {
       "id": "balance-patch-history",
       "title": "How recent balance patches moved these stats",
-      "body": "Raw stat values shift with every balance pass — a rating that read very high in one patch can come back merely high in the next — but a stand's shape, what it is strong at and what it pays for that strength, holds between patches. That is why the table above rates the four stats instead of printing raw values: the shape is the part a patch rarely moves. The tier list is re-checked after every patch on the same dataset, and when a pass does shift a number, [the updates page](/updates/) records what changed and which codes it brought — check it before trusting an older guide's numbers."
+      "body": "Raw stat values shift with every balance pass — a rating that read very high in one patch can come back merely high in the next — but a stand's shape, what it is strong at and what it pays for that strength, holds between patches.\n\nThat is why the table above rates the four stats instead of printing raw values: the shape is the part a patch rarely moves.\n\nThe tier list is re-checked after every patch on the same dataset.\n\nWhen a pass does shift a number, [the updates page](/updates/) records what changed and which codes it brought — check it before trusting an older guide's numbers."
     },
     {
       "id": "stats-and-tier-list",

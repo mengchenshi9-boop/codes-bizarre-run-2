@@ -176,7 +176,7 @@
     {
       "id": "update-shifts",
       "title": "How recent updates shifted the list",
-      "body": "The current ranking reflects the latest balance pass, and three movements in it came straight from patch notes rather than re-testing tastes:\n\nThe full patch context for each change sits on [the updates page](/updates/), and the raw numbers behind each movement — damage, speed, cooldown and durability — are listed on the [a bizarre run stand stats](/stand-stats/) page. How every code's status on the board is checked, day by day, is written up in [How We Check Every Code](/about/). An A Bizarre Run stand tier list that never moves after a patch is a screenshot, not a ranking — which is why the date at the top of this page matters.",
+      "body": "The current ranking reflects the latest balance pass, and three movements in it came straight from patch notes rather than re-testing tastes:\n\nThe full patch context for each change sits on [the updates page](/updates/).\n\nThe raw numbers behind each movement — damage, speed, cooldown and durability — are listed on the [a bizarre run stand stats](/stand-stats/) page.\n\nHow every code's status on the board is checked, day by day, is written up in [How We Check Every Code](/about/).\n\nAn A Bizarre Run stand tier list that never moves after a patch is a screenshot, not a ranking — which is why the date at the top of this page matters.",
       "items": [
         {
           "title": "The World — S down to A",
