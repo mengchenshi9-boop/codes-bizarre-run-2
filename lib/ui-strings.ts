@@ -44,6 +44,7 @@ const primary = {
   skipStandStats: "Skip to the stand stats guide",
   skipUpdates: "Skip to the update log",
   skipAbout: "Skip to the verification method",
+  skipRedeem: "Skip to the redeem steps",
   skipContact: "Skip to the contact form",
   skipPrivacy: "Skip to the privacy policy",
   skipTerms: "Skip to the terms of service",

@@ -199,6 +199,17 @@
       "navLabel": "About",
       "lastModified": "2026-12-12",
       "canonical": "/about/"
+    },
+    {
+      "path": "/how-to-redeem-codes/",
+      "contentKey": "how-to-redeem-codes",
+      "role": "guide",
+      "title": "How to Redeem Codes in A Bizarre Run — Step by Step",
+      "description": "Where the Codes button sits in A Bizarre Run, how to paste a code and what each success or invalid message means, with fixes for every failed redeem.",
+      "index": true,
+      "navLabel": "How to Redeem",
+      "lastModified": "2026-12-21",
+      "canonical": "/how-to-redeem-codes/"
     }
   ],
   "nav": [
@@ -217,6 +228,10 @@
     {
       "label": "Updates",
       "href": "/updates/"
+    },
+    {
+      "label": "How to Redeem",
+      "href": "/how-to-redeem-codes/"
     },
     {
       "label": "About",
@@ -957,6 +972,10 @@
         {
           "label": "Working codes",
           "href": "/"
+        },
+        {
+          "label": "How to Redeem",
+          "href": "/how-to-redeem-codes/"
         },
         {
           "label": "Update history",

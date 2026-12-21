@@ -13,6 +13,7 @@ import TierListPage from "./TierListPage";
 import StandStatsPage from "./StandStatsPage";
 import UpdatesPage from "./UpdatesPage";
 import AboutPage from "./AboutPage";
+import RedeemGuidePage from "./RedeemGuidePage";
 
 // AUTO-COMPOSED by the per-route native authoring pass — entries are
 // merged per route from each accepted patch; hand edits are overwritten.
@@ -34,5 +35,6 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/stand-stats/": StandStatsPage,
   "/updates/": UpdatesPage,
   "/about/": AboutPage,
+  "/how-to-redeem-codes/": RedeemGuidePage,
 };
 
