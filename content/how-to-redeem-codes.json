@@ -1,0 +1,70 @@
+{
+  "title": "How to Redeem Codes in A Bizarre Run — Step by Step",
+  "description": "Where the Codes button sits in A Bizarre Run, how to paste a code and what each success or invalid message means, with fixes for every failed redeem.",
+  "h1": "How to Redeem Codes in A Bizarre Run",
+  "heroText": "Redeeming a code in A Bizarre Run takes under a minute once you know where the Codes button lives and why retyping a code often fails. This guide walks the whole flow in the game's own words — open the game, tap Codes, paste, press Redeem — and then explains every message the game can give you back, with a fix for each one. When you're ready, the homepage code board has today's working codes with their rewards and check dates.",
+  "ctas": [
+    {
+      "label": "Get working codes to paste",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "See which stands are worth rolling for",
+      "href": "/tier-list/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "redeem-steps",
+      "title": "The redeem flow, step by step",
+      "body": "Five steps, in order. Don't skip the first — most 'the button isn't there' reports come from looking before the game has finished loading.",
+      "items": [
+        {
+          "title": "Open A Bizarre Run and let the map finish loading",
+          "body": "Launch the game on Roblox and wait until the map has fully loaded before looking for any menu. The in-game buttons appear with the map, not before it."
+        },
+        {
+          "title": "Find the Codes button in the game's own menus",
+          "body": "The Codes button sits beside the shop and quest buttons — it is part of the game's interface, not Roblox settings, so don't go hunting through the Roblox menu for it. If you can't see it, open the main menu, and if it still isn't there, rejoin the game."
+        },
+        {
+          "title": "Tap Codes to open the redemption box",
+          "body": "Tapping the Codes button opens the box where the code goes. It's a plain text field with a Redeem button — nothing else to configure."
+        },
+        {
+          "title": "Copy a working code from the homepage board",
+          "body": "Copy the code from the homepage code board instead of retyping it by hand: the redemption box is case-sensitive, so one wrong capital fails the whole code. The board also shows you which codes are still live, so you're not pasting something already dead."
+        },
+        {
+          "title": "Paste the code and press Redeem",
+          "body": "Paste the code into the box and hit Redeem. The game answers with a message — success, already redeemed, or invalid — and each one means something different. Note that each code can be redeemed once per account, so a second paste of the same code won't pay out again."
+        }
+      ]
+    },
+    {
+      "id": "redeem-messages",
+      "title": "What each redeem message means",
+      "body": "The game gives one of three messages after you press Redeem. Here's what each one is telling you and what to do about it.",
+      "items": [
+        {
+          "title": "Success",
+          "body": "The code went through and the reward is on your account. If it was an Arrow, Roka or Spin Ticket, it's ready to use right away — check where to spend it before rolling, further down this page."
+        },
+        {
+          "title": "Already redeemed",
+          "body": "This account has used that code before. Codes pay out once per account, so there's nothing broken — either move on to the next code on the board, or, if you're sure you never redeemed it on this account, check you're logged into the right Roblox account."
+        },
+        {
+          "title": "Invalid",
+          "body": "The game didn't accept the code. That usually means it's expired, was never confirmed, or the paste picked up a stray character — paste it again cleanly before assuming it's dead. If a clean paste still fails, check the code's status and check date on the homepage: disputed codes are unconfirmed, and expired codes almost never come back, so don't waste more attempts on either."
+        }
+      ]
+    },
+    {
+      "id": "spend-rewards-wisely",
+      "title": "Before you roll: spend the rewards wisely",
+      "body": "Codes hand out Arrows, Rokas and Spin Tickets — the currency of rolling for stands. Before you spend a freshly redeemed roll, the tier list ranks every stand from best to worst so you know what you're rolling toward, and the stand stats guide explains what damage, speed, cooldown and durability actually do in a fight, so the stand you keep is one that fits how you play. If you want to know how this site checks its codes and who runs it, the about page covers that."
+    }
+  ]
+}
