@@ -101,14 +101,36 @@
     {
       "id": "how-to-get-s-tier",
       "title": "How to get each S-tier stand, item by item",
-      "body": "Each of the three S-tier stands is reachable without paying for anything in-game — the currency is Arrows, Rokas and patience. Every road starts the same way: an Arrow rolls you a stand, a Roka resets your stand so you can roll again — which is how you climb from a C-tier pull to an S-tier one — and requiem evolution turns a base stand into its final form. Codes are the fastest free source of both; in-game drops and milestones add more on top.\n\nOne honest note before you chase the top: the tiers measure return on effort, not permission — a stand you enjoy and have learned will beat an S-tier stand you haven't, so roll for the top if you want to win efficiently and keep your pick if you want to win your way.\n\nWhen a code drop changes which stands are realistic to chase, this page is updated and points back to the codes table. Here is the exact route to each one. No A Bizarre Run stand tier list can hand you the stand itself, so this section turns the top of the ranking into routes you can actually roll. Need Arrows and Rokas? [The daily-checked codes table on the homepage](/) is the fastest free source of both. Not redeemed one yet? [How to redeem codes in A Bizarre Run](/how-to-redeem-codes/) walks the whole flow, with a fix for every failed redeem.",
+      "body": "Each of the three S-tier stands is reachable without paying for anything in-game — the currency is Arrows, Rokas and patience. Every road starts the same way: an Arrow rolls you a stand, a Roka resets your stand so you can roll again — which is how you climb from a C-tier pull to an S-tier one — and requiem evolution turns a base stand into its final form. Codes are the fastest free source of both; in-game drops and milestones add more on top.\n\nOne honest note before you chase the top: the tiers measure return on effort, not permission — a stand you enjoy and have learned will beat an S-tier stand you haven't, so roll for the top if you want to win efficiently and keep your pick if you want to win your way.\n\nWhen a code drop changes which stands are realistic to chase, this page is updated and points back to the codes table. Here is the exact route to each one. No A Bizarre Run stand tier list can hand you the stand itself, so this section turns the top of the ranking into routes you can actually roll. Need Arrows and Rokas? [The daily-checked codes table on the homepage](/) is the fastest free source of both. Not redeemed one yet? [How to redeem codes in A Bizarre Run](/how-to-redeem-codes/) walks the whole flow, with a fix for every failed redeem. For every stand, not only the S tier, the [a bizarre run stands](/stands/) guide lists rarity and source in one table.",
       "table": {
         "caption": "The route to each S-tier stand, from Arrow roll to final form",
-        "columns": ["S-tier stand", "The route", "What to budget for"],
+        "columns": [
+          "S-tier stand",
+          "The route",
+          "What to budget for"
+        ],
         "rows": [
-          { "cells": ["Star Platinum: The World", "Roll Star Platinum with a regular Arrow (it is one of the more common high-tier pulls), keep it, level it up, then evolve it into The World form.", "The evolution item is the bottleneck — requiem-tier items drop far less often than regular Arrows — so bank every Arrow code before you attempt it, and keep a spare Roka in case an early roll lands on Star Platinum's weaker variants."] },
-          { "cells": ["Gold Experience Requiem", "Roll Gold Experience with a regular Arrow, then evolve it into Requiem form.", "Two things to budget for: the requiem evolution itself, and the skill-tree investment the standout picks above mention — its full kit only pays off once the tree is maxed, which takes story grinding after the pull."] },
-          { "cells": ["King Crimson", "No evolution chain — King Crimson comes straight off a regular Arrow, which makes it the cheapest S-tier to chase.", "Expect several attempts, so hoard Rokas: each wiped roll costs one."] }
+          {
+            "cells": [
+              "Star Platinum: The World",
+              "Roll Star Platinum with a regular Arrow (it is one of the more common high-tier pulls), keep it, level it up, then evolve it into The World form.",
+              "The evolution item is the bottleneck — requiem-tier items drop far less often than regular Arrows — so bank every Arrow code before you attempt it, and keep a spare Roka in case an early roll lands on Star Platinum's weaker variants."
+            ]
+          },
+          {
+            "cells": [
+              "Gold Experience Requiem",
+              "Roll Gold Experience with a regular Arrow, then evolve it into Requiem form.",
+              "Two things to budget for: the requiem evolution itself, and the skill-tree investment the standout picks above mention — its full kit only pays off once the tree is maxed, which takes story grinding after the pull."
+            ]
+          },
+          {
+            "cells": [
+              "King Crimson",
+              "No evolution chain — King Crimson comes straight off a regular Arrow, which makes it the cheapest S-tier to chase.",
+              "Expect several attempts, so hoard Rokas: each wiped roll costs one."
+            ]
+          }
         ]
       }
     },
@@ -140,13 +162,41 @@
       ],
       "table": {
         "caption": "The five PvP carriers, and what each takes away from the opponent",
-        "columns": ["Stand", "What it takes away"],
+        "columns": [
+          "Stand",
+          "What it takes away"
+        ],
         "rows": [
-          { "cells": ["Star Platinum: The World", "The opponent's turn — time stop on top of top-end damage ends most fights as an opener"] },
-          { "cells": ["Gold Experience Requiem", "The committed combo — reverting an attacker's move makes a duel nearly unwinnable"] },
-          { "cells": ["King Crimson", "The opening — erased time creates burst most stands have no answer to"] },
-          { "cells": ["Cream", "The engage — void form is near-invincible while it lasts"] },
-          { "cells": ["Killer Queen", "The positioning — bombs force the fight onto the user's terms"] }
+          {
+            "cells": [
+              "Star Platinum: The World",
+              "The opponent's turn — time stop on top of top-end damage ends most fights as an opener"
+            ]
+          },
+          {
+            "cells": [
+              "Gold Experience Requiem",
+              "The committed combo — reverting an attacker's move makes a duel nearly unwinnable"
+            ]
+          },
+          {
+            "cells": [
+              "King Crimson",
+              "The opening — erased time creates burst most stands have no answer to"
+            ]
+          },
+          {
+            "cells": [
+              "Cream",
+              "The engage — void form is near-invincible while it lasts"
+            ]
+          },
+          {
+            "cells": [
+              "Killer Queen",
+              "The positioning — bombs force the fight onto the user's terms"
+            ]
+          }
         ]
       }
     },
@@ -193,11 +243,33 @@
       ],
       "table": {
         "caption": "The three movements this balance pass made",
-        "columns": ["Stand", "Move", "Why"],
+        "columns": [
+          "Stand",
+          "Move",
+          "Why"
+        ],
         "rows": [
-          { "cells": ["The World", "S → A", "The time-stop duration trim — it still hits hard, but the shortened stop no longer guarantees the kill"] },
-          { "cells": ["Cream", "S → A", "Its void cooldown was raised, thinning out how often the invulnerability window returns"] },
-          { "cells": ["Hierophant Green", "Up to B", "Its ranged damage was buffed, turning a stubborn pick into a legitimate zoning option"] }
+          {
+            "cells": [
+              "The World",
+              "S → A",
+              "The time-stop duration trim — it still hits hard, but the shortened stop no longer guarantees the kill"
+            ]
+          },
+          {
+            "cells": [
+              "Cream",
+              "S → A",
+              "Its void cooldown was raised, thinning out how often the invulnerability window returns"
+            ]
+          },
+          {
+            "cells": [
+              "Hierophant Green",
+              "Up to B",
+              "Its ranged damage was buffed, turning a stubborn pick into a legitimate zoning option"
+            ]
+          }
         ]
       }
     }

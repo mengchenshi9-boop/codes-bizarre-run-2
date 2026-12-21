@@ -40,6 +40,7 @@ const primary = {
   menuOpen: "Open menu",
   menuClose: "Close menu",
   skipHome: "Skip to the code board",
+  skipStands: "Skip to the stand guide",
   skipTierList: "Skip to the stand tier list",
   skipStandStats: "Skip to the stand stats guide",
   skipUpdates: "Skip to the update log",

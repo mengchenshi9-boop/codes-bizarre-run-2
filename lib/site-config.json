@@ -179,6 +179,17 @@
       "canonical": "/stand-stats/"
     },
     {
+      "path": "/stands/",
+      "contentKey": "stands",
+      "role": "guide",
+      "title": "A Bizarre Run Stands — Every Stand, Rarity and How to Get It",
+      "description": "Every stand in A Bizarre Run in one table: its rarity, whether it comes from an Arrow, a Rokakaaka, a Shiny Arrow, an event or a quest, and how to get it.",
+      "index": true,
+      "navLabel": "Stands",
+      "lastModified": "2026-12-21",
+      "canonical": "/stands/"
+    },
+    {
       "path": "/updates/",
       "contentKey": "updates",
       "role": "guide",
@@ -224,6 +235,10 @@
     {
       "label": "Stand Stats",
       "href": "/stand-stats/"
+    },
+    {
+      "label": "Stands",
+      "href": "/stands/"
     },
     {
       "label": "Updates",
