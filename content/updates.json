@@ -19,7 +19,7 @@
       "id": "latest-update",
       "listStyle": "terms",
       "title": "The newest update, and the codes it brought",
-      "body": "The top entry of the log is always the most recent update, dated the day we verified it. It answers the two questions you came with: what actually changed in the game, and which codes that update added. When an update ships new codes, they go live in the new-code block on the homepage the same day we confirm them — each one with its own sources and check date, so you can redeem without wondering whether the code is real.",
+      "body": "The top entry of the log is always the most recent update, dated the day we verified it. It answers the two questions you came with: what actually changed in the game, and which codes that update added. When an update ships new codes, they go live in the new-code block on the homepage the same day we confirm them — each one with its own sources and check date, so you can redeem without wondering whether the code is real.\n\nReading A Bizarre Run updates this way keeps a code drop separate from the balance changes that shipped with it, so you know whether to paste a code or to rethink your stand loadout.",
       "items": [
         {
           "title": "What shipped",
@@ -36,10 +36,29 @@
       ],
       "table": {
         "caption": "The codes the newest update and milestone shipped, and what every dated source says about each today.",
-        "columns": ["Code", "Reward", "Confirmed by", "Last checked"],
+        "columns": [
+          "Code",
+          "Reward",
+          "Confirmed by",
+          "Last checked"
+        ],
         "rows": [
-          { "cells": ["UPDATE4", "2,000 in-game cash", "Pro Game Guides, RoCodes, Bloxdaily", "2026-12-09"] },
-          { "cells": ["400KLIKES", "1 Arrow", "Pro Game Guides, RoCodes, Bloxdaily", "2026-12-09"] }
+          {
+            "cells": [
+              "UPDATE4",
+              "2,000 in-game cash",
+              "Pro Game Guides, RoCodes, Bloxdaily",
+              "2026-12-09"
+            ]
+          },
+          {
+            "cells": [
+              "400KLIKES",
+              "1 Arrow",
+              "Pro Game Guides, RoCodes, Bloxdaily",
+              "2026-12-09"
+            ]
+          }
         ]
       }
     },

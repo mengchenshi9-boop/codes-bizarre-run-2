@@ -18,7 +18,7 @@ export default function AboutPage({ content, route }: NativeRouteProps) {
     <>
       <a className="skip-link" href="#main">{strings.skipAbout}</a>
       <SiteHeader config={siteConfig} />
-      <main id="main">
+      <main id="main" tabIndex={-1}>
         <div className="wrap section doc prose-col doc-with-toc">
           <article>
             <h1 className="page-title">{content.h1}</h1>

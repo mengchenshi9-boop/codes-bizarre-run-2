@@ -63,7 +63,7 @@ export default function RedeemGuidePage({ content, route }: { content: NativeRou
     <>
       <a className="skip-link" href="#main">{strings.skipRedeem}</a>
       <SiteHeader config={siteConfig} />
-      <main id="main">
+      <main id="main" tabIndex={-1}>
         <div className="wrap section prose-col">
           <article>
             <h1 className="page-title">{content.h1}</h1>

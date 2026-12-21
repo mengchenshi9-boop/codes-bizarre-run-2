@@ -457,6 +457,7 @@
 .doc-section { margin-top: 2.25rem; }
 .doc-list { padding-left: 1.25rem; }
 .doc-list li { margin-top: 0.5rem; }
+.doc-list .doc-item-title { display: block; margin-bottom: 0.15rem; }
 /* term/description list (sections[?] listStyle "terms"): each item is a
    bold term in its own column beside a short description, so long items
    scan as rows instead of stacking as a wall of bullets. */
