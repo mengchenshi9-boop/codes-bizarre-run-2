@@ -66,7 +66,7 @@
       "id": "update-history",
       "listStyle": "terms",
       "title": "Every update, line by line",
-      "body": "Below the newest entry, the history runs in order: one dated line per update, oldest to newest, so you can see the game's rhythm and find exactly when a code you remember entered or left the pool. A line is deliberately short — it's a record, not an essay.",
+      "body": "Below the newest entry, the history runs in order: one dated line per update, oldest to newest, so you can see the game's rhythm and find exactly when a code you remember entered or left the pool. A line is deliberately short — it's a record, not an essay. Reading the A Bizarre Run updates in this order also shows the game's pace: a gap of a few days marks an event week, while a long gap means the code pool stood still.",
       "items": [
         {
           "title": "Date",
@@ -89,17 +89,17 @@
     {
       "id": "codes-per-update",
       "title": "What each update meant for codes",
-      "body": "An update's code record is only useful if it matches what the codes do today, so every entry is rechecked against the homepage codes table. If an update added a code that has since stopped working, the history keeps the record of when it was added, while the table moves it to the expired block — the past stays intact, the present stays honest. The same recheck runs the other way: a code listed as working in an old entry that still redeems today stays flagged working in the table, with its sources and observation dates shown side by side. When sources disagree about a code, we show the disagreement rather than quietly picking a side — how we settle it is covered under verification below. Today's states, with each code's own sources and check date, live in the [codes table on the homepage](/)."
+      "body": "An update's code record is only useful if it matches what the codes do today, so every entry is rechecked against the homepage codes table. If an update added a code that has since stopped working, the history keeps the record of when it was added, while the table moves it to the expired block — the past stays intact, the present stays honest. The same recheck runs the other way: a code listed as working in an old entry that still redeems today stays flagged working in the table, with its sources and observation dates shown side by side. When sources disagree about a code, we show the disagreement rather than quietly picking a side — how we settle it is covered under verification below. Today's states, with each code's own sources and check date, live in the [codes table on the homepage](/). So the A Bizarre Run updates history is a timeline, never a status page: a code's current state always comes from the board, not from the line that introduced it."
     },
     {
       "id": "stand-balance",
       "title": "Stand balance changes, update by update",
-      "body": "When a patch touches stands, the update log records which stands moved and which of their numbers changed. Because a balance change on paper and a balance change in a fight aren't the same thing, the effects are read through the same tested dataset the rankings use: what each changed number does in practice is explained on the [stand stats page](/stand-stats/), and every patch is followed by a re-check of where each stand lands, with the reasoning behind the new order on the [tier list](/tier-list/). Read together, the three tell you not just that King Crimson's cooldown shifted, but what that shift costs you in an actual fight."
+      "body": "When a patch touches stands, the update log records which stands moved and which of their numbers changed. Because a balance change on paper and a balance change in a fight aren't the same thing, the effects are read through the same tested dataset the rankings use: what each changed number does in practice is explained on the [stand stats page](/stand-stats/), and every patch is followed by a re-check of where each stand lands, with the reasoning behind the new order on the [tier list](/tier-list/). Read together, the three tell you not just that King Crimson's cooldown shifted, but what that shift costs you in an actual fight. After a patch that touched your stand, give the new numbers a few fights before rerolling: a longer cooldown hurts a player who spams far more than one who waits for an opening."
     },
     {
       "id": "how-verified",
       "title": "How update notes are verified",
-      "body": "Every entry in this log is checked against named public sources before it's written down — no forum rumours, no secondhand screenshots. Each source is dated with the day we observed it, so you can judge freshness for yourself instead of trusting an undated list.",
+      "body": "Every entry in this log is checked against named public sources before it's written down — no forum rumours, no secondhand screenshots. Each source is dated with the day we observed it, so you can judge freshness for yourself instead of trusting an undated list. Each of the A Bizarre Run updates above carries its own observation date for that reason: an entry checked on the day of the patch is worth more than one rebuilt from memory a week later.",
       "items": [
         {
           "title": "Official sources first",

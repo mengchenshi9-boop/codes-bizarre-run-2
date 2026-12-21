@@ -62,6 +62,54 @@
       ]
     },
     {
+      "id": "redeem-worked-example",
+      "title": "A worked example: one code, start to finish",
+      "listStyle": "terms",
+      "body": "Following the same flow with a real board entry shows how little there is to it. Imagine you opened the homepage, found a code whose status reads working, and want its reward before you start grinding.",
+      "items": [
+        {
+          "title": "Check the row before you copy",
+          "body": "Read the code's status and check date on the homepage board first. A working stamp with a recent date means the claim was confirmed recently; an unconfirmed or expired row is not worth a paste. This ten-second read is what stops most wasted attempts."
+        },
+        {
+          "title": "Copy the exact string",
+          "body": "Select the code on the board and copy it rather than typing it from memory. Because the box is case-sensitive, a single lower-case letter where the code has a capital turns a live code into an invalid one, and the game's message will not tell you which letter was wrong."
+        },
+        {
+          "title": "Redeem it once",
+          "body": "Paste, press Redeem, and expect a success message plus the reward on your account. Nothing further is needed: the payout is automatic. There is no confirmation screen to accept and no second button to find."
+        },
+        {
+          "title": "Move down the board",
+          "body": "Repeat with the next working row, one code per paste. Mixing two codes into the field, or adding a space before or after the paste, is another common cause of the invalid message."
+        }
+      ]
+    },
+    {
+      "id": "redeem-troubleshooting",
+      "title": "Troubleshooting: when the flow still fails",
+      "listStyle": "terms",
+      "body": "If a step above did not behave the way it describes, these are the situations players actually run into and the quickest way past each one.",
+      "items": [
+        {
+          "title": "The Codes button is missing on a phone or tablet",
+          "body": "On a phone or tablet, first make sure the map has finished loading and that no on-screen notice is covering the row of game buttons. Close anything in the way and look again beside the shop button, then open the main menu. Only if it stays absent after a rejoin is it a game-side problem this guide cannot fix."
+        },
+        {
+          "title": "Every code says invalid",
+          "body": "When not one code works, the cause is usually shared rather than per code: extra characters riding along with every paste, or a session joined before newer codes went live. Paste directly from the board without editing, and if that still fails, rejoin for a fresh session and try once more."
+        },
+        {
+          "title": "The reward did not appear",
+          "body": "A success message with nothing visible afterwards is often a display delay. Leave the menu and reopen it, or re-enter the game, before assuming the reward was lost. Rewards are credited to the account that pressed Redeem, so confirm you did not switch Roblox profiles in between."
+        },
+        {
+          "title": "A code worked for a friend but not for you",
+          "body": "Codes pay out once per account, and a code can expire between one player's attempt and another's. Check the row's status and date here rather than relying on a screenshot or a video comment, which can be days or weeks old."
+        }
+      ]
+    },
+    {
       "id": "spend-rewards-wisely",
       "title": "Before you roll: spend the rewards wisely",
       "body": "Codes hand out Arrows, Rokas and Spin Tickets — the currency of rolling for stands. Before you spend a freshly redeemed roll, the tier list ranks every stand from best to worst so you know what you're rolling toward, and the stand stats guide explains what damage, speed, cooldown and durability actually do in a fight, so the stand you keep is one that fits how you play. If you want to know how this site checks its codes and who runs it, the about page covers that."
