@@ -15,7 +15,7 @@ export default function HomePage({ content }: NativeRouteProps) {
     <>
       <a className="skip-link" href="#main">{strings.skipHome}</a>
       <SiteHeader config={siteConfig} />
-      <main id="main">
+      <main id="main" tabIndex={-1}>
         <div className="wrap section hero">
           <h1 className="page-title">{content.h1}</h1>
           <div className="cta-row">
