@@ -21,35 +21,160 @@
       "body": "The four stats answer four different questions about a stand, and reading them together is what tells you how it plays.",
       "table": {
         "caption": "The four stats and what each one decides",
-        "columns": ["Stat", "What it tracks, and what it buys you"],
+        "columns": [
+          "Stat",
+          "What it tracks, and what it buys you"
+        ],
         "rows": [
-          { "cells": ["Damage", "How much a stand's hits take off, and how quickly it ends a fight. High damage shortens every encounter; low damage means you win on attrition instead."] },
-          { "cells": ["Speed", "How fast the stand attacks and moves. Speed decides who lands hits first and whether you can close distance or escape — the difference between dictating a fight and reacting to one."] },
-          { "cells": ["Cooldown", "How long you wait between a stand's special abilities — time stops, void forms, bombs. Short cooldowns mean your best move is almost always up; long ones mean timing each use carefully."] },
-          { "cells": ["Durability", "How much punishment you take before going down, including self-healing. High durability forgives mistakes; low durability means one bad read ends the fight."] }
+          {
+            "cells": [
+              "Damage",
+              "How much a stand's hits take off, and how quickly it ends a fight. High damage shortens every encounter; low damage means you win on attrition instead."
+            ]
+          },
+          {
+            "cells": [
+              "Speed",
+              "How fast the stand attacks and moves. Speed decides who lands hits first and whether you can close distance or escape — the difference between dictating a fight and reacting to one."
+            ]
+          },
+          {
+            "cells": [
+              "Cooldown",
+              "How long you wait between a stand's special abilities — time stops, void forms, bombs. Short cooldowns mean your best move is almost always up; long ones mean timing each use carefully."
+            ]
+          },
+          {
+            "cells": [
+              "Durability",
+              "How much punishment you take before going down, including self-healing. High durability forgives mistakes; low durability means one bad read ends the fight."
+            ]
+          }
         ]
       }
     },
     {
       "id": "stat-table",
       "title": "Every stand, all four stats",
-      "body": "Ratings are drawn from the same tested dataset behind the tier list — each stand played to full potential and re-checked after balance patches. Read a row left to right to see a stand's shape at a glance: strong stats, weak stats, and what that costs you.",
+      "body": "Ratings are drawn from the same tested dataset behind the tier list — each stand played to full potential and re-checked after balance patches. Read a row left to right to see a stand's shape at a glance: strong stats, weak stats, and what that costs you. To find out how rare each one is and which item rolls it, see the [a bizarre run stands](/stands/) guide.",
       "table": {
         "caption": "All twelve stands, rated on the four stats in the tested dataset",
-        "columns": ["Stand", "Damage", "Speed", "Cooldown", "Durability"],
+        "columns": [
+          "Stand",
+          "Damage",
+          "Speed",
+          "Cooldown",
+          "Durability"
+        ],
         "rows": [
-          { "cells": ["Star Platinum: The World", "very high", "high", "short", "high"] },
-          { "cells": ["Gold Experience Requiem", "high", "moderate", "moderate", "very high"] },
-          { "cells": ["King Crimson", "very high", "high", "long", "moderate"] },
-          { "cells": ["The World", "high", "high", "moderate", "moderate"] },
-          { "cells": ["Cream", "high", "moderate", "long", "very high"] },
-          { "cells": ["Killer Queen", "low", "moderate", "short", "moderate"] },
-          { "cells": ["Star Platinum", "very high", "high", "short", "moderate"] },
-          { "cells": ["Hierophant Green", "moderate", "low", "short", "moderate"] },
-          { "cells": ["Crazy Diamond", "low", "moderate", "moderate", "very high"] },
-          { "cells": ["Silver Chariot", "moderate", "very high", "moderate", "very low"] },
-          { "cells": ["Magician's Red", "moderate", "moderate", "moderate", "moderate"] },
-          { "cells": ["Purple Haze", "very high", "moderate", "long", "low"] }
+          {
+            "cells": [
+              "Star Platinum: The World",
+              "very high",
+              "high",
+              "short",
+              "high"
+            ]
+          },
+          {
+            "cells": [
+              "Gold Experience Requiem",
+              "high",
+              "moderate",
+              "moderate",
+              "very high"
+            ]
+          },
+          {
+            "cells": [
+              "King Crimson",
+              "very high",
+              "high",
+              "long",
+              "moderate"
+            ]
+          },
+          {
+            "cells": [
+              "The World",
+              "high",
+              "high",
+              "moderate",
+              "moderate"
+            ]
+          },
+          {
+            "cells": [
+              "Cream",
+              "high",
+              "moderate",
+              "long",
+              "very high"
+            ]
+          },
+          {
+            "cells": [
+              "Killer Queen",
+              "low",
+              "moderate",
+              "short",
+              "moderate"
+            ]
+          },
+          {
+            "cells": [
+              "Star Platinum",
+              "very high",
+              "high",
+              "short",
+              "moderate"
+            ]
+          },
+          {
+            "cells": [
+              "Hierophant Green",
+              "moderate",
+              "low",
+              "short",
+              "moderate"
+            ]
+          },
+          {
+            "cells": [
+              "Crazy Diamond",
+              "low",
+              "moderate",
+              "moderate",
+              "very high"
+            ]
+          },
+          {
+            "cells": [
+              "Silver Chariot",
+              "moderate",
+              "very high",
+              "moderate",
+              "very low"
+            ]
+          },
+          {
+            "cells": [
+              "Magician's Red",
+              "moderate",
+              "moderate",
+              "moderate",
+              "moderate"
+            ]
+          },
+          {
+            "cells": [
+              "Purple Haze",
+              "very high",
+              "moderate",
+              "long",
+              "low"
+            ]
+          }
         ]
       }
     },
@@ -96,11 +221,33 @@
       ],
       "table": {
         "caption": "What to weight first, mode by mode",
-        "columns": ["Mode", "Weight first", "Why"],
+        "columns": [
+          "Mode",
+          "Weight first",
+          "Why"
+        ],
         "rows": [
-          { "cells": ["PvE grinding", "Damage, then cooldown", "Story content is a volume game — damage pays every minute and a short wait between specials keeps clear speed steady"] },
-          { "cells": ["PvP", "Cooldown, then durability", "Players punish mistakes — a long cooldown gives them the window and durability decides how many misreads you survive"] },
-          { "cells": ["Either mode", "Speed", "The swing stat: Silver Chariot's very high speed is a genuine PvP menace despite the frailest body in the game"] }
+          {
+            "cells": [
+              "PvE grinding",
+              "Damage, then cooldown",
+              "Story content is a volume game — damage pays every minute and a short wait between specials keeps clear speed steady"
+            ]
+          },
+          {
+            "cells": [
+              "PvP",
+              "Cooldown, then durability",
+              "Players punish mistakes — a long cooldown gives them the window and durability decides how many misreads you survive"
+            ]
+          },
+          {
+            "cells": [
+              "Either mode",
+              "Speed",
+              "The swing stat: Silver Chariot's very high speed is a genuine PvP menace despite the frailest body in the game"
+            ]
+          }
         ]
       }
     },
@@ -124,11 +271,33 @@
       ],
       "table": {
         "caption": "The three archetypes, what to weight first, and who sits in each",
-        "columns": ["Archetype", "Weight first", "Stands"],
+        "columns": [
+          "Archetype",
+          "Weight first",
+          "Stands"
+        ],
         "rows": [
-          { "cells": ["Melee brawlers", "Speed and durability", "Star Platinum, Star Platinum: The World, Crazy Diamond, Silver Chariot"] },
-          { "cells": ["Ranged and zoning", "Cooldown and damage", "Hierophant Green, Magician's Red, Killer Queen, Purple Haze"] },
-          { "cells": ["Time-stop and burst", "Cooldown first", "The World, Star Platinum: The World, King Crimson"] }
+          {
+            "cells": [
+              "Melee brawlers",
+              "Speed and durability",
+              "Star Platinum, Star Platinum: The World, Crazy Diamond, Silver Chariot"
+            ]
+          },
+          {
+            "cells": [
+              "Ranged and zoning",
+              "Cooldown and damage",
+              "Hierophant Green, Magician's Red, Killer Queen, Purple Haze"
+            ]
+          },
+          {
+            "cells": [
+              "Time-stop and burst",
+              "Cooldown first",
+              "The World, Star Platinum: The World, King Crimson"
+            ]
+          }
         ]
       }
     },

@@ -1,0 +1,172 @@
+{
+  "title": "A Bizarre Run Stands — Every Stand, Rarity and How to Get It",
+  "description": "Every stand in A Bizarre Run in one table: its rarity and how to get it with an Arrow, a Rokakaaka or a Shiny Arrow, plus what each item does and how the two evolutions work.",
+  "h1": "A Bizarre Run Stands: every stand, its rarity and how to get it",
+  "heroText": "A Bizarre Run has twelve stands, and the table below lists every one of them with its rarity and the item that gets it: an Arrow, a Rokakaaka, a Shiny Arrow, an event or a quest. The [stand tier list](/tier-list/) ranks the same twelve from S to C, and the [a bizarre run stand stats](/stand-stats/) page gives the numbers behind each.",
+  "ctas": [
+    {
+      "label": "Today's working codes",
+      "href": "/"
+    },
+    {
+      "label": "See the tier list",
+      "href": "/tier-list/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "every-stand",
+      "title": "Every stand, its rarity and how to get it",
+      "body": "The same twelve stands as the tier list and the stat table, each with its rarity and the item that rolls it. Rarity here means how hard the stand is to land, not its tier: a common stand can still rank high.\n\nRarity words describe how often a stand lands relative to the others; the game does not publish exact pull rates, so this page does not quote any. When a balance pass changes a stand, [the updates page](/updates/) records it.",
+      "table": {
+        "caption": "All twelve A Bizarre Run stands with rarity and how to get each",
+        "columns": [
+          "Stand",
+          "Rarity",
+          "How to get it",
+          "Note"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Star Platinum: The World",
+              "Very rare (evolved)",
+              "Arrow, then an evolution",
+              "Roll Star Platinum with a regular Arrow, keep it, level it up, then evolve it into The World form."
+            ]
+          },
+          {
+            "cells": [
+              "Gold Experience Requiem",
+              "Very rare (evolved)",
+              "Arrow, then a Requiem evolution",
+              "Roll Gold Experience with an Arrow, then evolve it into Gold Experience Requiem."
+            ]
+          },
+          {
+            "cells": [
+              "King Crimson",
+              "Rare",
+              "Arrow or Rokakaaka",
+              "An Arrow roll; reroll with a Rokakaaka until it lands."
+            ]
+          },
+          {
+            "cells": [
+              "The World",
+              "Rare",
+              "Arrow or Rokakaaka",
+              "An Arrow roll; reroll with a Rokakaaka until it lands."
+            ]
+          },
+          {
+            "cells": [
+              "Cream",
+              "Uncommon",
+              "Arrow or Rokakaaka",
+              "An Arrow roll; reroll with a Rokakaaka until it lands."
+            ]
+          },
+          {
+            "cells": [
+              "Killer Queen",
+              "Uncommon",
+              "Arrow or Rokakaaka",
+              "An Arrow roll; reroll with a Rokakaaka until it lands."
+            ]
+          },
+          {
+            "cells": [
+              "Star Platinum",
+              "Common",
+              "Arrow",
+              "A regular Arrow roll (one of the more common high-tier pulls); level it up to evolve it into The World form."
+            ]
+          },
+          {
+            "cells": [
+              "Hierophant Green",
+              "Common",
+              "Arrow or Rokakaaka",
+              "An Arrow roll; reroll with a Rokakaaka until it lands."
+            ]
+          },
+          {
+            "cells": [
+              "Crazy Diamond",
+              "Common",
+              "Arrow or Rokakaaka",
+              "An Arrow roll; reroll with a Rokakaaka until it lands."
+            ]
+          },
+          {
+            "cells": [
+              "Silver Chariot",
+              "Common",
+              "Arrow or Rokakaaka",
+              "An Arrow roll; reroll with a Rokakaaka until it lands."
+            ]
+          },
+          {
+            "cells": [
+              "Magician's Red",
+              "Common",
+              "Arrow or Rokakaaka",
+              "An Arrow roll; reroll with a Rokakaaka until it lands."
+            ]
+          },
+          {
+            "cells": [
+              "Purple Haze",
+              "Uncommon",
+              "Arrow or Rokakaaka",
+              "An Arrow roll; reroll with a Rokakaaka until it lands."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "arrow",
+      "title": "Arrow",
+      "body": "The Arrow is the base item: use one and it rolls a stand for your character. Most of the twelve come from it, and the common stands land most often. Arrow codes are worth pasting first, because every Arrow is another roll."
+    },
+    {
+      "id": "rokakaaka",
+      "title": "Rokakaaka",
+      "body": "A Rokakaaka (Roka) rerolls the stand you already have, so it is how you chase a rare stand such as King Crimson or The World without starting a new character. Codes sometimes give Rokas; [the home page](/) lists which ones do today."
+    },
+    {
+      "id": "shiny-arrow",
+      "title": "Shiny Arrow",
+      "body": "The Shiny Arrow is the rarer arrow type: it is harder to come by than a regular Arrow, so it is worth one try when you have it. Do not expect it to replace rerolling, because the road to an S-tier stand is still Arrows, Rokas and patience."
+    },
+    {
+      "id": "evolutions-events-quests",
+      "title": "Evolutions and events",
+      "body": "Two stands in the table are evolutions rather than plain rolls: Star Platinum grows into Star Platinum: The World once it is levelled, and requiem evolution turns a rolled Gold Experience into Gold Experience Requiem. Roll the base stand first, then evolve it.\n\nNo stand in the current twelve is quest-only. Events matter for the items instead: a ROKA event or a new-stand release brings its own codes, and [the updates page](/updates/) records which ones and when they expired."
+    }
+  ],
+  "faq": [
+    {
+      "question": "How many stands are in A Bizarre Run?",
+      "answer": "Twelve. The table above lists every stand in the game, the same twelve the [tier list](/tier-list/) ranks from S to C."
+    },
+    {
+      "question": "What is the rarest stand in A Bizarre Run?",
+      "answer": "The two evolved stands, Star Platinum: The World and Gold Experience Requiem, because you need the base stand first and then its evolution. Expect several attempts, so hoard Rokas."
+    },
+    {
+      "question": "What does a Rokakaaka do?",
+      "answer": "It rerolls your current stand. Use it when an Arrow lands on a common stand and you want another try at a rare one."
+    },
+    {
+      "question": "What does a Shiny Arrow do?",
+      "answer": "It is the rarer arrow type, so it is worth one try when you have one. Your stands still come from Arrows and Roka rerolls."
+    },
+    {
+      "question": "Where do I get Arrows and Rokakaaka?",
+      "answer": "From the game and from codes: [the home page](/) lists today's working codes and which ones give Arrows, Rokas or Shiny Arrows."
+    }
+  ]
+}
