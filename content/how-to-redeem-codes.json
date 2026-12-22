@@ -17,102 +17,155 @@
   "sections": [
     {
       "id": "redeem-steps",
-      "title": "The redeem flow, step by step",
-      "body": "Five steps, in order. Don't skip the first — most 'the button isn't there' reports come from looking before the game has finished loading.\n\nKnowing how to redeem A Bizarre Run codes in this order saves the most common detour: the button only appears after the map has loaded.",
-      "items": [
+      "title": "Redeem steps: the redeem flow, step by step",
+      "body": "To redeem A Bizarre Run codes: open the game, wait for the map to load, tap the Codes button beside the shop, paste a code copied from this site's [homepage code board](/), and press Redeem. That is the whole answer. The steps below add the one detail each one needs — and the reason to copy instead of typing is simple: the box is exact, so one wrong capital fails a live code.",
+      "steps": [
         {
           "title": "Open A Bizarre Run and let the map finish loading",
           "body": "Launch the game on Roblox and wait until the map has fully loaded before looking for any menu. The in-game buttons appear with the map, not before it."
         },
         {
-          "title": "Find the Codes button in the game's own menus",
-          "body": "The Codes button sits beside the shop and quest buttons — it is part of the game's interface, not Roblox settings, so don't go hunting through the Roblox menu for it. If you can't see it, open the main menu, and if it still isn't there, rejoin the game."
+          "title": "Tap the Codes button beside the shop",
+          "body": "The Codes button sits beside the shop and quest buttons — it is part of the game's interface, not Roblox settings, so there is no need to open the Roblox menu. If it is not visible, open the main menu; if it still is missing, rejoin the game."
         },
         {
-          "title": "Tap Codes to open the redemption box",
-          "body": "Tapping the Codes button opens the box where the code goes. It's a plain text field with a Redeem button — nothing else to configure."
+          "title": "Copy a working code from the code board",
+          "body": "On the [homepage board](/), tap Copy on a slip whose status reads working and whose check date is recent. Copying puts the exact string on your clipboard — no capitals to get right, no spaces to add by accident."
         },
         {
-          "title": "Copy a working code from the homepage board",
-          "body": "Copy the code from the homepage code board instead of retyping it by hand: the redemption box is case-sensitive, so one wrong capital fails the whole code. The board also shows you which codes are still live, so you're not pasting something already dead."
-        },
-        {
-          "title": "Paste the code and press Redeem",
-          "body": "Paste the code into the box and hit Redeem. The game answers with a message — success, already redeemed, or invalid — and each one means something different. Note that each code can be redeemed once per account, so a second paste of the same code won't pay out again."
+          "title": "Paste, then press Redeem",
+          "body": "Paste into the box and press Redeem. Each code pays out once per account, so a second paste of the same code will not reward again. The game answers with one of three messages, covered next."
         }
       ]
     },
     {
       "id": "redeem-messages",
-      "title": "What each redeem message means",
-      "body": "The game gives one of three messages after you press Redeem. Here's what each one is telling you and what to do about it.",
+      "title": "Three failures and the cause of each",
+      "body": "After Redeem, the game answers Success, Already redeemed or Invalid. The first two are clear. Invalid has three different causes, and the fix depends on which one it is — so read the cause before trying again.",
+      "table": {
+        "caption": "What each answer means and what to do about it",
+        "columns": [
+          "Answer",
+          "Cause",
+          "Fix"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Success",
+              "The code was live and this account had not used it. The reward is already credited.",
+              "Nothing — find where the reward lands, below."
+            ],
+            "status": "working"
+          },
+          {
+            "cells": [
+              "Already redeemed",
+              "This account used the code before. Codes pay out once per account.",
+              "Move to the next working slip. If you are sure you never used it, check you are on the right Roblox account."
+            ]
+          },
+          {
+            "cells": [
+              "Invalid — typo",
+              "The paste differs from the code: a lower-case letter, a trailing space, or two codes in one field.",
+              "Go back to the board and copy again. Do not edit the paste."
+            ],
+            "status": "unconfirmed"
+          },
+          {
+            "cells": [
+              "Invalid — expired",
+              "The code was real, but its event has ended. Expired codes almost never come back.",
+              "Stop trying it. Use a working slip instead."
+            ],
+            "status": "expired"
+          },
+          {
+            "cells": [
+              "Invalid — unconfirmed",
+              "The code is listed but no source has confirmed a payout, so the game may never have had it.",
+              "Paste once from the board; if it fails, drop it and check its status later."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "copy-first",
+      "title": "Copy first: why not to type by hand",
+      "body": "When every code says invalid, the cause is almost never the codes. It is the typing. The redeem box compares what you entered against the exact code string, character for character: UPDATE4 is not update4, and UPDATE4 followed by a space is not UPDATE4 either. The game's message does not say which character was wrong, so a one-letter slip looks exactly like a dead code and sends players hunting for new codes that are not needed.",
       "items": [
         {
-          "title": "Success",
-          "body": "The code went through and the reward is on your account. If it was an Arrow, Roka or Spin Ticket, it's ready to use right away — check where to spend it before rolling, further down this page."
+          "title": "Repair step 1: clear the box completely",
+          "body": "Delete everything in the field, including anything you cannot see. A leftover character from an earlier attempt is the most common reason every code fails after the first."
         },
         {
-          "title": "Already redeemed",
-          "body": "This account has used that code before. Codes pay out once per account, so there's nothing broken — either move on to the next code on the board, or, if you're sure you never redeemed it on this account, check you're logged into the right Roblox account."
+          "title": "Repair step 2: copy from the board, do not edit",
+          "body": "Tap Copy on a working slip on the [homepage board](/). Paste straight into the empty box with one tap and do not retype or trim anything. Do not paste two codes at once — one code per Redeem."
         },
         {
-          "title": "Invalid",
-          "body": "The game didn't accept the code. That usually means it's expired, was never confirmed, or the paste picked up a stray character — paste it again cleanly before assuming it's dead. If a clean paste still fails, check the code's status and check date on the homepage: disputed codes are unconfirmed, and expired codes almost never come back, so don't waste more attempts on either."
+          "title": "Repair step 3: rejoin and try once",
+          "body": "If a clean paste from a working slip still says invalid, leave the game and rejoin. A session started before a code went live sometimes does not accept it; a fresh one does."
+        },
+        {
+          "title": "The same code, typed by hand",
+          "body": "Type Update4 instead and press Redeem. The answer is Invalid, even though the code is live. The code did not change; the input did. That single wrong capital is why this guide says copy, every time. Repeat once per working slip, one code per paste. Working slips have already been checked the way this example was; disputed and expired rows are listed so you know to skip them."
+        },
+        {
+          "title": "What a good paste looks like: input and checked output",
+          "body": "The same flow with a real board entry shows how little there is to it. Take UPDATE4, the code named after the update that shipped it: the board lists it as working, checked 9 December 2026, reward 2,000 in-game cash. Board row: UPDATE4 — working — 2,000 in-game cash — checked 2026-12-09. Tap Copy, open the Codes box in-game, paste. The field reads UPDATE4 and nothing else. Press Redeem. The game answers Success and 2,000 cash is on the account. The site's check for this code — three dated sources confirming it working on 8 and 9 December — matches the result, which is what a working stamp means: someone already got this output."
+        },
+        {
+          "title": "Repair step 4: read the slip's status and date",
+          "body": "Still failing? Check the row on the board. Disputed means the site could not confirm a payout, and expired means it is over — neither is worth another attempt, so move to a slip marked working with a recent check date."
         }
       ]
     },
     {
-      "id": "redeem-worked-example",
-      "title": "A worked example: one code, start to finish",
-      "listStyle": "terms",
-      "body": "Following the same flow with a real board entry shows how little there is to it. Imagine you opened the homepage, found a code whose status reads working, and want its reward before you start grinding.",
+      "id": "claim-rewards",
+      "title": "Where to claim rewards after redeeming",
+      "body": "There is nowhere extra to claim. A Success message means the reward is already on the account that pressed Redeem — no confirmation screen, no mailbox to open. Where it shows up depends on the reward: cash sits in your in-game balance; an Arrow, Roka or Spin Ticket goes to your inventory, ready to use on your next roll.",
       "items": [
         {
-          "title": "Check the row before you copy",
-          "body": "Read the code's status and check date on the homepage board first. A working stamp with a recent date means the claim was confirmed recently; an unconfirmed or expired row is not worth a paste. This ten-second read is what stops most wasted attempts."
+          "title": "Cash",
+          "body": "Shown in the balance at the top of the screen. If it has not changed yet, close and reopen the menu — the display sometimes lags a few seconds behind the credit."
         },
         {
-          "title": "Copy the exact string",
-          "body": "Select the code on the board and copy it rather than typing it from memory. Because the box is case-sensitive, a single lower-case letter where the code has a capital turns a live code into an invalid one, and the game's message will not tell you which letter was wrong."
+          "title": "Arrows, Rokas and Spin Tickets",
+          "body": "In your inventory as items. Use an Arrow or a Spin Ticket when you next roll for a stand; a Roka resets a stand you no longer want. Nothing needs to be accepted first."
         },
         {
-          "title": "Redeem it once",
-          "body": "Paste, press Redeem, and expect a success message plus the reward on your account. Nothing further is needed: the payout is automatic. There is no confirmation screen to accept and no second button to find."
+          "title": "Spent a roll and want to know if the stand is a keeper",
+          "body": "The [stand tier list](/tier-list/) ranks every stand from best to worst, and the [stand stats guide](/stand-stats/) explains what damage, speed, cooldown and durability do in a real fight. Roll first, then check the result against both."
         },
         {
-          "title": "Move down the board",
-          "body": "Repeat with the next working row, one code per paste. Mixing two codes into the field, or adding a space before or after the paste, is another common cause of the invalid message."
+          "title": "Still nothing after a Success",
+          "body": "Leave the menu and reopen it, or re-enter the game. Rewards go to the account that pressed Redeem, so confirm you did not switch Roblox profiles in between. About how this site checks its codes and who runs it: the [about page](/about)."
         }
       ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "How do I redeem codes in A Bizarre Run on a phone?",
+      "answer": "The same way as on desktop: wait for the map to load, tap the Codes button beside the shop, paste a code copied from the board, press Redeem. On a phone, copy on this site first, then switch to the Roblox app — the clipboard carries over. If the Codes button is hidden, close any on-screen notice covering the button row and look again."
     },
     {
-      "id": "redeem-troubleshooting",
-      "title": "Troubleshooting: when the flow still fails",
-      "listStyle": "terms",
-      "body": "If a step above did not behave the way it describes, these are the situations players actually run into and the quickest way past each one.",
-      "items": [
-        {
-          "title": "The Codes button is missing on a phone or tablet",
-          "body": "On a phone or tablet, first make sure the map has finished loading and that no on-screen notice is covering the row of game buttons. Close anything in the way and look again beside the shop button, then open the main menu. Only if it stays absent after a rejoin is it a game-side problem this guide cannot fix."
-        },
-        {
-          "title": "Every code says invalid",
-          "body": "When not one code works, the cause is usually shared rather than per code: extra characters riding along with every paste, or a session joined before newer codes went live. Paste directly from the board without editing, and if that still fails, rejoin for a fresh session and try once more."
-        },
-        {
-          "title": "The reward did not appear",
-          "body": "A success message with nothing visible afterwards is often a display delay. Leave the menu and reopen it, or re-enter the game, before assuming the reward was lost. Rewards are credited to the account that pressed Redeem, so confirm you did not switch Roblox profiles in between."
-        },
-        {
-          "title": "A code worked for a friend but not for you",
-          "body": "Codes pay out once per account, and a code can expire between one player's attempt and another's. Check the row's status and date here rather than relying on a screenshot or a video comment, which can be days or weeks old."
-        }
-      ]
+      "question": "Can I redeem a code more than once?",
+      "answer": "No. Each code pays out once per Roblox account. A second attempt answers Already redeemed, which is not an error — it means the first one worked. There is no way to reset that, so one paste per code is enough."
     },
     {
-      "id": "spend-rewards-wisely",
-      "title": "Before you roll: spend the rewards wisely",
-      "body": "Codes hand out Arrows, Rokas and Spin Tickets — the currency of rolling for stands. Before you spend a freshly redeemed roll, the tier list ranks every stand from best to worst so you know what you're rolling toward, and the stand stats guide explains what damage, speed, cooldown and durability actually do in a fight, so the stand you keep is one that fits how you play. If you want to know how this site checks its codes and who runs it, the about page covers that."
+      "question": "Why does a code work for my friend but not for me?",
+      "answer": "Either your account already used it, it expired between their attempt and yours, or your paste differs from theirs. Check the slip's status and check date on the board rather than a screenshot or video comment, which can be days or weeks old."
+    },
+    {
+      "question": "Is there a limit on how many codes I can redeem in a day?",
+      "answer": "No daily limit is known. You can redeem every working code in one session, one per paste, as long as each is live and new to your account."
+    },
+    {
+      "question": "What does 'disputed' mean on the code board?",
+      "answer": "At least one source lists the code but none has confirmed a recent payout. It is shown so you know it is unverified, not dead: you can try one clean paste, but do not spend more attempts on it. Only slips marked working have been confirmed by a dated check."
     }
   ]
 }
