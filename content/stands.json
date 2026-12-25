@@ -2,7 +2,7 @@
   "title": "A Bizarre Run Stands — Every Stand, Rarity and How to Get It",
   "description": "Every stand in A Bizarre Run in one table: its rarity and how to get it with an Arrow, a Rokakaaka or a Shiny Arrow, plus what each item does and how the two evolutions work.",
   "h1": "A Bizarre Run Stands: every stand, its rarity and how to get it",
-  "heroText": "A Bizarre Run has twelve stands, and the table below lists every one of them with its rarity and the item that gets it: an Arrow, a Rokakaaka, a Shiny Arrow, an event or a quest. The [stand tier list](/tier-list/) ranks the same twelve from S to C, and the [a bizarre run stand stats](/stand-stats/) page gives the numbers behind each.",
+  "heroText": "Short answer: A Bizarre Run has twelve stands — an Arrow rolls one, a Rokakaaka rerolls it. Start with the code board just below: it shows today's Arrow and Roka codes with the date each was last checked, and copies a code in one tap so you can redeem it in game. The table under the guide is the full a bizarre run stand list — a bizarre run all stands with rarity and how to get each — and the [stand tier list](/tier-list/) ranks the same twelve from S to C, while the [stand stats page](/stand-stats/) gives the numbers behind each.",
   "ctas": [
     {
       "label": "Today's working codes",
@@ -145,6 +145,111 @@
       "id": "evolutions-events-quests",
       "title": "Evolutions and events",
       "body": "Two stands in the table are evolutions rather than plain rolls: Star Platinum grows into Star Platinum: The World once it is levelled, and requiem evolution turns a rolled Gold Experience into Gold Experience Requiem. Roll the base stand first, then evolve it.\n\nNo stand in the current twelve is quest-only. Events matter for the items instead: a ROKA event or a new-stand release brings its own codes, and [the updates page](/updates/) records which ones and when they expired."
+    },
+    {
+      "id": "reroll-steps",
+      "title": "How to reroll a stand with a Rokakaaka, step by step",
+      "body": "A reroll in A Bizarre Run is one item: a Rokakaaka (usually written Roka) deletes the stand your account currently has and rolls a fresh one from the same pool an Arrow uses. You cannot reroll without giving up the current stand, so treat every Roka as a decision, not a free spin. The steps below are the whole loop, and step 1 is the code board at the top of this page — it checks each code against three dated sources and copies it in one tap.",
+      "steps": [
+        {
+          "title": "Claim a Roka code on the board above",
+          "body": "Find a code whose reward reads \"1 Roka\" and press its copy button. A code only counts once per account, so if you have already redeemed it, the game rejects it and you need a different one."
+        },
+        {
+          "title": "Redeem it in game",
+          "body": "Open A Bizarre Run, press the Settings/codes button, paste the code into the box exactly as copied and confirm. The game announces the reward — check the message names a Roka before you go further."
+        },
+        {
+          "title": "Decide whether the stand is worth keeping",
+          "body": "Look at what you rolled against the tier list and the stat table linked above. A C-tier stand with weak damage is the normal case for a reroll; a B-tier stand with a move set you enjoy is often worth keeping, because a Roka rolls from the same pool and can land lower."
+        },
+        {
+          "title": "Use the Rokakaaka from your inventory",
+          "body": "Equip the Roka and use it: the game replaces your stand with a new random roll. The old stand is gone — there is no undo and no confirmation prompt that saves it."
+        },
+        {
+          "title": "Check the result, then stop or repeat",
+          "body": "Each Roka is one roll, so judge the new stand before reaching for another code. If you have no Roka left, an Arrow on a fresh account is the only other way back into the pool."
+        }
+      ]
+    },
+    {
+      "id": "today-codes",
+      "title": "Where today's Arrow and Roka codes are claimed, with the check dates spelled out",
+      "body": "The board on this page is the tool: it is the same dataset the [home page](/) shows, with every code's reward, its status and — because a code list without dates is guesswork — the date each source last claimed it. When two dated sources disagree, the board marks the code disputed instead of quietly picking a side. The worked example below is exactly what the board returns, from the code as entered to the checked verdict it shows.",
+      "table": {
+        "caption": "Worked example: two real board entries, checked 2026-12-09 (RoCodes) and 2026-12-08 (Pro Game Guides, Bloxdaily)",
+        "columns": ["Code as entered", "Reward", "Verdict shown", "Why"],
+        "rows": [
+          {
+            "cells": ["400KLIKES", "1 Arrow", "working", "All three dated sources agree it works: Pro Game Guides 2026-12-08, RoCodes 2026-12-09, Bloxdaily 2026-12-08."],
+            "status": "working",
+            "observedAt": "2026-12-09"
+          },
+          {
+            "cells": ["RELEASE", "1 Roka", "disputed", "RoCodes claimed working on 2026-12-09; Bloxdaily listed it expired on 2026-12-08. The board shows both dates rather than hiding the disagreement."],
+            "status": "unconfirmed",
+            "observedAt": "2026-12-09"
+          }
+        ],
+        "lastCheckedAt": "2026-12-09"
+      },
+      "items": [
+        {
+          "title": "Read the verdict column, not just the code",
+          "body": "Working means every dated source that lists the code agrees it still redeems. Disputed means the sources disagree — it may still work, so it is worth one try, but budget for the rejection message."
+        },
+        {
+          "title": "Check the date before you spend the attempt",
+          "body": "A claim dated two days ago is weaker evidence than yesterday's. The board sorts and shows this so you can prefer codes checked most recently — a game can expire a code any day without notice."
+        },
+        {
+          "title": "One redemption per account",
+          "body": "Codes are once per account in A Bizarre Run. If the game says the code was already used, that is final — no reroll of the code itself exists."
+        }
+      ]
+    },
+    {
+      "id": "before-you-reroll",
+      "title": "Before you reroll: check the tier list and the stat numbers first",
+      "body": "The most common reroll mistake is spending a Roka on a stand that was actually fine, or rerolling into a worse one and having nothing left. Both are avoided by reading two pages of verified data before the item is used — the same pages this guide links to throughout.",
+      "items": [
+        {
+          "title": "The [stand tier list](/tier-list/)",
+          "body": "It ranks all twelve stands from S to C with the reasoning attached, so you can see whether your roll is genuinely weak or just unfashionable. A stand one tier below the top with a move you like is usually worth keeping over an unknown reroll."
+        },
+        {
+          "title": "The [stand stats page](/stand-stats/)",
+          "body": "It gives each stand's damage, cooldown, durability and range in numbers. Compare your roll's numbers against the tier you expected: a mid-tier stand with fast cooldowns outgrinds a higher-tier stand with slow ones in PvE."
+        },
+        {
+          "title": "The evolution path",
+          "body": "Some stands improve — Star Platinum becomes its The World form and Gold Experience becomes GER. Rerolling away an evolvable stand can cost you the best version of it, so check the evolution section above before discarding."
+        }
+      ]
+    },
+    {
+      "id": "reroll-faq-section",
+      "title": "Reroll FAQ: can you choose a specific stand?",
+      "body": "This is the question the reroll system gets most, and the answer shapes everything else on this page.",
+      "items": [
+        {
+          "title": "Can a Roka give me a specific stand, like Star Platinum?",
+          "body": "No. Both an Arrow and a Rokakaaka roll from the same pool of twelve stands at random, and the game publishes no pull rates, pity counter or target selection. Every stand listed in the table above is reachable from a reroll, but none of them is selectable."
+        },
+        {
+          "title": "Does rerolling improve the odds each time?",
+          "body": "Nothing in the game's own messaging says so, and no official note documents a pity system. Treat each Roka as one independent roll — plan the number of rerolls you can afford rather than assuming the next one is luckier."
+        },
+        {
+          "title": "Can I get my old stand back after rerolling?",
+          "body": "No. The Roka consumes the current stand without a save or undo. If the previous stand mattered, the tier list and stats checks above are the only protection, and they happen before the item is used."
+        },
+        {
+          "title": "What is the cheapest way to reroll repeatedly?",
+          "body": "Claim every unexpired Roka code on the board first (RELEASE and ROKAGIVE are the standing Roka rewards, subject to each one's check date), then use Arrows on a fresh account where a reroll and a first roll are the same action."
+        }
+      ]
     }
   ],
   "faq": [
