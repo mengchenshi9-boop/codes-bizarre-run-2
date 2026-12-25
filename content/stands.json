@@ -178,7 +178,7 @@
       "title": "Where today's Arrow and Roka codes are claimed, with the check dates spelled out",
       "body": "The board on this page is the tool: it is the same dataset the [home page](/) shows, with every code's reward, its status and — because a code list without dates is guesswork — the date each source last claimed it. When two dated sources disagree, the board marks the code disputed instead of quietly picking a side. The worked example below is exactly what the board returns, from the code as entered to the checked verdict it shows.",
       "table": {
-        "caption": "Worked example: two real board entries, checked 2026-12-09 (RoCodes) and 2026-12-08 (Pro Game Guides, Bloxdaily)",
+        "caption": "Worked example: two real board entries (source claims: RoCodes, Pro Game Guides, Bloxdaily)",
         "columns": ["Code as entered", "Reward", "Verdict shown", "Why"],
         "rows": [
           {
