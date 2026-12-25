@@ -2,6 +2,7 @@ import type { NativeRouteProps } from "./registry";
 import { siteConfig } from "@/lib/site-config";
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import { DocSection, Prose } from "@/components/site/DocParts";
+import CodesExplorer from "./CodesExplorer";
 import { uiStringsFor } from "@/lib/ui-strings";
 
 /** A Bizarre Run Stands — the guide page: every stand with its rarity and
@@ -22,6 +23,7 @@ export default function StandsPage({ content }: NativeRouteProps) {
             {content.heroText ? (
               <p className="hero-lede"><Prose text={content.heroText} /></p>
             ) : null}
+            <CodesExplorer language={siteConfig.language} />
             {ctas.length ? (
               <div className="cta-row">
                 {ctas.map((cta, index) => (
