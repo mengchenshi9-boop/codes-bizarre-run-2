@@ -2,7 +2,6 @@ import type { NativeRouteProps } from "./registry";
 import { siteConfig } from "@/lib/site-config";
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import { DocSection, Prose } from "@/components/site/DocParts";
-import CodesExplorer from "./CodesExplorer";
 import { uiStringsFor } from "@/lib/ui-strings";
 
 /** A Bizarre Run Stands — the guide page: every stand with its rarity and
@@ -20,10 +19,8 @@ export default function StandsPage({ content }: NativeRouteProps) {
         <div className="wrap section doc prose-col doc-with-toc">
           <article>
             <h1 className="page-title">{content.h1}</h1>
-            {content.heroText ? (
-              <p className="hero-lede"><Prose text={content.heroText} /></p>
-            ) : null}
-            <CodesExplorer language={siteConfig.language} />
+            {/* the guide teaches; the tool lives on the home page: this CTA
+                hands the reader to the board there instead of embedding it */}
             {ctas.length ? (
               <div className="cta-row">
                 {ctas.map((cta, index) => (
@@ -36,6 +33,9 @@ export default function StandsPage({ content }: NativeRouteProps) {
                   </a>
                 ))}
               </div>
+            ) : null}
+            {content.heroText ? (
+              <p className="hero-lede"><Prose text={content.heroText} /></p>
             ) : null}
             <div className="doc-split">
               <nav className="toc" aria-label={strings.tocTitle}>

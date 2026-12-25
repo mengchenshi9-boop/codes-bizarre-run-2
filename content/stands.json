@@ -2,11 +2,11 @@
   "title": "A Bizarre Run Stands — Every Stand, Rarity and How to Get It",
   "description": "Every stand in A Bizarre Run in one table: its rarity and how to get it with an Arrow, a Rokakaaka or a Shiny Arrow, plus what each item does and how the two evolutions work.",
   "h1": "A Bizarre Run Stands: every stand, its rarity and how to get it",
-  "heroText": "Short answer: A Bizarre Run has twelve stands — an Arrow rolls one, a Rokakaaka rerolls it. Start with the code board just below: it shows today's Arrow and Roka codes with the date each was last checked, and copies a code in one tap so you can redeem it in game. The table under the guide is the full a bizarre run stand list — a bizarre run all stands with rarity and how to get each — and the [stand tier list](/tier-list/) ranks the same twelve from S to C, while the [stand stats page](/stand-stats/) gives the numbers behind each.",
+  "heroText": "Short answer: A Bizarre Run has twelve stands — an Arrow rolls one, a Rokakaaka rerolls it. The table below is the full stand list, with each stand's rarity and how to get it.",
   "ctas": [
     {
       "label": "Today's working codes",
-      "href": "/"
+      "href": "/#codes-explorer"
     },
     {
       "label": "See the tier list",
@@ -149,10 +149,10 @@
     {
       "id": "reroll-steps",
       "title": "How to reroll a stand with a Rokakaaka, step by step",
-      "body": "A reroll in A Bizarre Run is one item: a Rokakaaka (usually written Roka) deletes the stand your account currently has and rolls a fresh one from the same pool an Arrow uses. You cannot reroll without giving up the current stand, so treat every Roka as a decision, not a free spin. The steps below are the whole loop, and step 1 is the code board at the top of this page — it checks each code against three dated sources and copies it in one tap.",
+      "body": "A reroll in A Bizarre Run is one item: a Rokakaaka (usually written Roka) deletes the stand your account currently has and rolls a fresh one from the same pool an Arrow uses. You cannot reroll without giving up the current stand, so treat every Roka as a decision, not a free spin. The steps below are the whole loop, and step 1 is the [code board on the home page](/) — it checks each code against three dated sources and copies it in one tap.",
       "steps": [
         {
-          "title": "Claim a Roka code on the board above",
+          "title": "Claim a Roka code from the home page board",
           "body": "Find a code whose reward reads \"1 Roka\" and press its copy button. A code only counts once per account, so if you have already redeemed it, the game rejects it and you need a different one."
         },
         {
@@ -176,7 +176,7 @@
     {
       "id": "today-codes",
       "title": "Where today's Arrow and Roka codes are claimed, with the check dates spelled out",
-      "body": "The board on this page is the tool: it is the same dataset the [home page](/) shows, with every code's reward, its status and — because a code list without dates is guesswork — the date each source last claimed it. When two dated sources disagree, the board marks the code disputed instead of quietly picking a side. The worked example below is exactly what the board returns, from the code as entered to the checked verdict it shows.",
+      "body": "The [home page board](/) is the tool: it shows every code's reward, its status and — because a code list without dates is guesswork — the date each source last claimed it. When two dated sources disagree, the board marks the code disputed instead of quietly picking a side. The worked example below is exactly what the board returns, from the code as entered to the checked verdict it shows.",
       "table": {
         "caption": "Worked example: two real board entries (source claims: RoCodes, Pro Game Guides, Bloxdaily)",
         "columns": ["Code as entered", "Reward", "Verdict shown", "Why"],
@@ -247,7 +247,7 @@
         },
         {
           "title": "What is the cheapest way to reroll repeatedly?",
-          "body": "Claim every unexpired Roka code on the board first (RELEASE and ROKAGIVE are the standing Roka rewards, subject to each one's check date), then use Arrows on a fresh account where a reroll and a first roll are the same action."
+          "body": "Claim every unexpired Roka code on the home page board first (RELEASE and ROKAGIVE are the standing Roka rewards, subject to each one's check date), then use Arrows on a fresh account where a reroll and a first roll are the same action."
         }
       ]
     }
