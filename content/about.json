@@ -1,73 +1,97 @@
 {
-  "title": "How We Check Every Code — Codes Bizarre Run",
-  "description": "How Codes Bizarre Run verifies every A Bizarre Run code: tested in-game daily, cross-checked against update notes, and moved to expired when dead. See our method.",
-  "h1": "How We Check Every Code",
-  "heroText": "Every code list you find claims to be current, and every player has pasted one anyway only to watch it fail. This page explains who runs Codes Bizarre Run, exactly how each code earns its place on the homepage table, what happens when sources disagree, and how to reach us when a code stops working. If you came here to redeem, the A Bizarre Run codes table is where the daily-checked results live.",
+  "title": "How to Read A Bizarre Run Code Statuses | Codes Bizarre Run",
+  "description": "Learn what working, disputed and expired mean on the A Bizarre Run codes board. Compare dated reports for SORRYFORDATA and see how to redeem a code.",
+  "h1": "How to read A Bizarre Run code statuses",
+  "heroText": "A working label tells you what sources reported, not whether you can claim the reward now. Compare the dates on the board, then try the code in A Bizarre Run.",
   "ctas": [
     {
-      "label": "Get today's working codes",
+      "label": "Open the codes board",
       "href": "/",
       "primary": true
     },
     {
-      "label": "Rank every stand before you roll",
-      "href": "/tier-list/"
+      "label": "See redemption steps",
+      "href": "/how-to-redeem-codes/"
     }
   ],
   "sections": [
     {
       "id": "who-runs-this",
-      "title": "Who runs this site, and why it exists",
-      "body": "Codes Bizarre Run is a codes tracker for A Bizarre Run kept current every day by a small editorial team that plays the game itself. It exists because the big code pages contradict each other — one site will list a code as working that another site killed weeks ago — and none of them show their work. This is the only A Bizarre Run codes site that discloses, for every single code, where the claim came from, what other sources say when they conflict, and the date the code was last checked. You can click through and judge each code yourself instead of taking a list's word for it."
+      "title": "About Codes Bizarre Run",
+      "body": "Codes Bizarre Run is an unofficial, fan-run tracker. We put reports from different code lists side by side so you can see where they agree and decide which codes to try first."
     },
     {
       "id": "how-codes-are-verified",
-      "title": "How a code gets verified, step by step",
-      "body": "Every code on the homepage has been through the same three steps before it can carry a working status.",
+      "title": "What the labels mean",
+      "body": "Start with the status next to the code, then read the individual source reports.",
       "items": [
         {
-          "title": "1. Tested in-game",
-          "body": "A person opens A Bizarre Run, taps the Codes button, pastes the code and presses Redeem. Only what the game itself says — success message, already-redeemed message or invalid-code message — counts as the result. No code is listed as working on the strength of a claim alone."
+          "title": "Working",
+          "body": "Sources report that the code works. Try these codes first."
         },
         {
-          "title": "2. Cross-checked against update notes",
-          "body": "The test result is checked against the game's own update notes and announcements, so a code tied to a weekly update or a milestone drop gets its context confirmed rather than guessed at."
+          "title": "Disputed",
+          "body": "Reports conflict, or a source leaves the code out. Check which applies."
         },
         {
-          "title": "3. Moved to expired when it dies",
-          "body": "When a code stops working on re-test, it leaves the working table and moves into the expired block at the bottom of the page. Expired codes stay listed so you can stop retrying an old code you copied weeks ago and know it's genuinely dead, not mistyped."
+          "title": "Expired",
+          "body": "Sources report that the code no longer works. Try a different code instead."
         }
       ]
     },
     {
       "id": "disputed-and-expired",
-      "title": "Why some codes are marked disputed",
-      "body": "Sometimes two sources disagree about the same code — one lists it as live, another reports it dead. Where that happens, we don't pick a side quietly: both claims are shown side by side on the code's entry, with each source named, and the newer source takes precedence over the older one until our own in-game test settles it. A disputed code is a code we haven't been able to call yet, and the label says so rather than hiding it. Codes that fail testing outright get their own expired block instead, so a contested code and a dead one never blur into each other."
+      "title": "Why SORRYFORDATA is disputed",
+      "body": "RoCodes and Bloxdaily gave opposite verdicts for SORRYFORDATA. The newer report says working, but the board keeps the disputed label because the sources disagree.",
+      "table": {
+        "caption": "SORRYFORDATA on the codes board",
+        "columns": [
+          "Source",
+          "Verdict",
+          "Source checked"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "RoCodes",
+              "Working",
+              "Dec 9, 2026"
+            ]
+          },
+          {
+            "cells": [
+              "Bloxdaily",
+              "Expired",
+              "Dec 8, 2026"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "refresh-schedule",
-      "title": "How often the table is refreshed",
-      "body": "The codes table is checked every day, and the time of that full-table check is shown at the top of the homepage — so you always know how fresh the list you're reading is. Between checks, new drops from weekly updates and milestone rewards are tracked through the updates log, which records what was added and when so you don't have to keep refreshing the table on spec."
+      "title": "How to read the dates",
+      "body": "A source date tells you when someone read that list. The code’s date is the most recent source check: Dec 9, 2026 for SORRYFORDATA. Neither date tells you when the code expires or when a player last redeemed it."
     },
     {
       "id": "how-to-use-the-site",
-      "title": "How to get the most out of a code",
-      "body": "The short version: grab a working code on the homepage and redeem it, then decide what to spend the rewards on before you roll. Code rewards hand out Arrows, Rokas and Spin Tickets, and those go a lot further on a stand worth the spin — so check the tier list and the stand stats breakdown first, then roll. Spending a Roka on a C-tier stand is the most common waste we see. Not redeemed one yet? [How to redeem codes in A Bizarre Run](/how-to-redeem-codes/) walks the whole flow, with a fix for every failed redeem."
+      "title": "Not listed vs. already redeemed",
+      "body": "“Not listed” means a source omitted the code, not that it reported the code as expired. “Already redeemed” is a message from the game: your account has claimed that reward. It says nothing about whether another player can claim it."
     },
     {
       "id": "found-a-broken-code",
-      "title": "Found a broken or wrong code? Tell us",
-      "body": "Daily checking is a discipline, not a guarantee — a code can die between checks, or a source can turn out to be wrong. If you redeem something that fails, or spot a detail on the table that doesn't match what your game shows, report it via the contact page and the code gets re-checked. Reader reports are one of the reasons the table stays honest, so please use it."
+      "title": "Report a mismatch",
+      "body": "If the game rejects a code marked working, check the spelling and remove any extra spaces. If it still fails, [send us the code](/contact/) with the date you tried it and the exact message you saw."
     }
   ],
   "faq": [
     {
       "question": "Is Codes Bizarre Run affiliated with the game's developers?",
-      "answer": "No. This is an unofficial fan-run tracker. Codes are released by the game's own channels; we test, source and timestamp them, but we don't speak for the developers and nothing here is official."
+      "answer": "No. The developers release codes. We summarize public reports and don’t speak for the developers."
     },
     {
       "question": "Does using the site cost anything?",
-      "answer": "No. The codes table, tier list, stand stats and updates log are all free to read with no account or sign-up — the site is supported by ads."
+      "answer": "No. You can read the board and the guides without paying or creating an account."
     }
   ]
 }
