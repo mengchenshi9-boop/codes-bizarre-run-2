@@ -153,23 +153,23 @@
       "steps": [
         {
           "title": "Claim a Roka code from the home page board",
-          "body": "Find a code whose reward reads \"1 Roka\" and press its copy button. A code only counts once per account, so if you have already redeemed it, the game rejects it and you need a different one."
+          "body": "Find a code whose reward reads \"1 Roka\" and press its copy button.\n\nA code only counts once per account, so if you have already redeemed it, the game rejects it and you need a different one."
         },
         {
           "title": "Redeem it in game",
-          "body": "Open A Bizarre Run, press the Settings/codes button, paste the code into the box exactly as copied and confirm. The game announces the reward — check the message names a Roka before you go further."
+          "body": "Open A Bizarre Run, press the Settings/codes button, paste the code into the box exactly as copied and confirm.\n\nThe game announces the reward — check the message names a Roka before you go further."
         },
         {
           "title": "Decide whether the stand is worth keeping",
-          "body": "Look at what you rolled against the tier list and the stat table linked above. A C-tier stand with weak damage is the normal case for a reroll; a B-tier stand with a move set you enjoy is often worth keeping, because a Roka rolls from the same pool and can land lower."
+          "body": "Look at what you rolled against the tier list and the stat table linked above.\n\nA C-tier stand with weak damage is the normal case for a reroll; a B-tier stand with a move set you enjoy is often worth keeping, because a Roka rolls from the same pool and can land lower."
         },
         {
           "title": "Use the Rokakaaka from your inventory",
-          "body": "Equip the Roka and use it: the game replaces your stand with a new random roll. The old stand is gone — there is no undo and no confirmation prompt that saves it."
+          "body": "Equip the Roka and use it: the game replaces your stand with a new random roll.\n\nThe old stand is gone — there is no undo and no confirmation prompt that saves it."
         },
         {
           "title": "Check the result, then stop or repeat",
-          "body": "Each Roka is one roll, so judge the new stand before reaching for another code. If you have no Roka left, an Arrow on a fresh account is the only other way back into the pool."
+          "body": "Each Roka is one roll, so judge the new stand before reaching for another code.\n\nIf you have no Roka left, an Arrow on a fresh account is the only other way back into the pool."
         }
       ]
     },
