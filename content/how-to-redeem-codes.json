@@ -114,7 +114,7 @@
         },
         {
           "title": "What a good paste looks like: input and checked output",
-          "body": "The same flow with a real board entry shows how little there is to it. Take UPDATE4, the code named after the update that shipped it: the board lists it as working, checked 9 December 2026, reward 2,000 in-game cash. Board row: UPDATE4 — working — 2,000 in-game cash — checked 2026-12-09. Tap Copy, open the Codes box in-game, paste. The field reads UPDATE4 and nothing else. Press Redeem. The game answers Success and 2,000 cash is on the account. The site's check for this code — three dated sources confirming it working on 8 and 9 December — matches the result, which is what a working stamp means: someone already got this output."
+          "body": "The same flow with a real board entry shows how little there is to it. Take UPDATE4, the code named after the update that shipped it: the board lists it as working, checked 9 December 2026, reward 2,000 in-game cash.\n\nBoard row: UPDATE4 — working — 2,000 in-game cash — checked 2026-12-09.\n\nTap Copy, open the Codes box in-game, paste. The field reads UPDATE4 and nothing else.\n\nPress Redeem. The game answers Success and 2,000 cash is on the account.\n\nThe site's check for this code — three dated sources confirming it working on 8 and 9 December — matches the result, which is what a working stamp means: someone already got this output."
         },
         {
           "title": "Repair step 4: read the slip's status and date",

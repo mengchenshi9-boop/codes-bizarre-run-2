@@ -27,6 +27,20 @@ export function Prose({ text }: { text: string }) {
   );
 }
 
+/** An item/step body may carry the copy's own blank-line paragraph breaks;
+ * each break renders as its own paragraph so a long item scans as a short
+ * lead above its detail instead of one wall of text. */
+function BodyParagraphs({ text }: { text: string }) {
+  const paragraphs = String(text ?? "").split(/\n\n+/).filter(Boolean);
+  return (
+    <>
+      {paragraphs.map((paragraph, index) => (
+        <p key={index}><Prose text={paragraph} /></p>
+      ))}
+    </>
+  );
+}
+
 type SectionTableProps = { table: PageTable };
 
 function SectionTable({ table }: SectionTableProps) {
@@ -88,7 +102,7 @@ export function DocSection({ section, headingLevel }: { section: PageSection; he
             ) : (
               <li key={index}>
                 <strong className="doc-item-title">{item.title}</strong>
-                <p><Prose text={item.body} /></p>
+                <BodyParagraphs text={item.body} />
               </li>
             ),
           )}
@@ -103,7 +117,7 @@ export function DocSection({ section, headingLevel }: { section: PageSection; he
             ) : (
               <li key={index}>
                 <strong className="doc-item-title">{step.title}</strong>
-                <p><Prose text={step.body} /></p>
+                <BodyParagraphs text={step.body} />
               </li>
             ),
           )}

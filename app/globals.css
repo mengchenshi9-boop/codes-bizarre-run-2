@@ -476,6 +476,16 @@ ol.doc-list { counter-reset: doc-step; }
 ol.doc-list > li { counter-increment: doc-step; }
 ol.doc-list .doc-item-title::before { content: counter(doc-step) ". "; color: var(--accent, inherit); }
 .doc-list li:has(> .doc-item-title) p { margin: 0; max-width: var(--measure); color: var(--text-dim); }
+.doc-list li:has(> .doc-item-title) p + p { margin-top: 0.45rem; }
+/* where the copy splits an item into a lead above its detail, the lead reads
+   at full text colour so the item scans lead first without losing the detail */
+.doc-list li:has(> .doc-item-title):has(p + p) p:first-of-type { color: var(--text); }
+/* below the 1200px loop width the two-track row puts a two-line title beside
+   a nine-line body and strands most of the title track: the title leads above
+   the body instead, so the item reads as one column of content */
+@media (max-width: 74.9375rem) {
+  .doc-list li:has(> .doc-item-title) { grid-template-columns: 1fr; gap: 0.15rem; }
+}
 /* term/description list (sections[?] listStyle "terms"): each item is a
    bold term in its own column beside a short description, so long items
    scan as rows instead of stacking as a wall of bullets. */
