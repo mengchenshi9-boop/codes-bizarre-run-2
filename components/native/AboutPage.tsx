@@ -5,10 +5,15 @@ import { DocSection, Prose } from "@/components/site/DocParts";
 import { uiStringsFor } from "@/lib/ui-strings";
 import { formatDate } from "@/lib/codes-data";
 
-/** How We Check Every Code — the trust page: the daily per-code
- * verification, conflict disclosure and accuracy policy behind the code
- * board's statuses. Renders the approved copy in content/about.json
- * as written, in the same document family as /stand-stats/ and /updates/. */
+function AboutLinks() {
+  return (
+    <p className="doc-checked">
+      Compare reports on the <a href="/">A Bizarre Run codes board</a>, then follow the{" "}
+      <a href="/how-to-redeem-codes/">redemption steps</a> to try a code in the game.
+    </p>
+  );
+}
+
 export default function AboutPage({ content, route }: NativeRouteProps) {
   const strings = uiStringsFor(siteConfig.language);
   const sections = content.sections ?? [];
@@ -26,7 +31,7 @@ export default function AboutPage({ content, route }: NativeRouteProps) {
              * lastModified the sitemap lists for this page. */}
             {route.lastModified ? (
               <p className="doc-checked">
-                Method last reviewed:{" "}
+                Guide updated:{" "}
                 <time dateTime={route.lastModified}>{formatDate(route.lastModified)}</time>
               </p>
             ) : null}
@@ -62,12 +67,7 @@ export default function AboutPage({ content, route }: NativeRouteProps) {
                       <p><Prose text={entry.answer} /></p>
                     </div>
                   ))}
-                  <p className="doc-checked">
-                    Seen the method in action?{" "}
-                    <a href="/updates/">The updates log</a> records every code a patch
-                    brought or retired, and <a href="/tier-list/">the stand tier list</a>{" "}
-                    shows where the stands your codes summon rank right now.
-                  </p>
+                  <AboutLinks />
                 </div>
               </div>
             ) : (
@@ -81,12 +81,7 @@ export default function AboutPage({ content, route }: NativeRouteProps) {
                     <p><Prose text={entry.answer} /></p>
                   </div>
                 ))}
-                <p className="doc-checked">
-                  Seen the method in action?{" "}
-                  <a href="/updates/">The updates log</a> records every code a patch
-                  brought or retired, and <a href="/tier-list/">the stand tier list</a>{" "}
-                  shows where the stands your codes summon rank right now.
-                </p>
+                <AboutLinks />
               </>
             )}
           </article>
