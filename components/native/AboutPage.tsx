@@ -15,6 +15,8 @@ function AboutLinks() {
 }
 
 export default function AboutPage({ content, route }: NativeRouteProps) {
+  // Keep unrelated editorial copy out of the serialized client props.
+  const { language, brandName, brandLogo, nav, footerGroups, footerNote } = siteConfig;
   const strings = uiStringsFor(siteConfig.language);
   const sections = content.sections ?? [];
   const ctas = content.ctas ?? [];
@@ -22,7 +24,7 @@ export default function AboutPage({ content, route }: NativeRouteProps) {
   return (
     <>
       <a className="skip-link" href="#main">{strings.skipAbout}</a>
-      <SiteHeader config={siteConfig} />
+      <SiteHeader config={{ language, brandName, brandLogo, nav }} />
       <main id="main" tabIndex={-1}>
         <div className="wrap section doc prose-col doc-with-toc">
           <article>
@@ -87,7 +89,7 @@ export default function AboutPage({ content, route }: NativeRouteProps) {
           </article>
         </div>
       </main>
-      <SiteFooter config={siteConfig} />
+      <SiteFooter config={{ language, nav, footerGroups, footerNote }} />
     </>
   );
 }
