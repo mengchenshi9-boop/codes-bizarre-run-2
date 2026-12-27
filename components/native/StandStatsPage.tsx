@@ -4,7 +4,6 @@ import { siteConfig } from "@/lib/site-config";
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import { DocSection, Prose } from "@/components/site/DocParts";
 import { uiStringsFor } from "@/lib/ui-strings";
-import { DATASET_CHECKED, formatDate } from "@/lib/codes-data";
 
 /** One stand's stat line, split on the approved words' own separators
  * ("Damage: very high · Speed: high · …") so each stat lands in its own
@@ -49,11 +48,6 @@ function StatTableSection({ section }: { section: PageSection }) {
       ))}
       {rows.length && columns.length ? (
         <div>
-          {/* The stats copy promises the same re-checked dataset date the
-           * tier list shows: this is that date. */}
-          <p className="doc-checked">
-            Table last updated: <time dateTime={DATASET_CHECKED}>{formatDate(DATASET_CHECKED)}</time>
-          </p>
           <div className="table-scroll">
           <table className="data-table">
             <caption>{section.table?.caption ?? section.title}</caption>
@@ -79,7 +73,7 @@ function StatTableSection({ section }: { section: PageSection }) {
         </div>
         </div>
       ) : (
-        <DocSection section={section} headingLevel={2} />
+        <DocSection section={section} headingLevel={["what-each-stat-does", "stats-in-a-real-fight"].includes(section.id) ? 2 : 3} />
       )}
     </section>
   );
@@ -127,7 +121,7 @@ export default function StandStatsPage({ content }: NativeRouteProps) {
                     section.id === "stat-table" ? (
                       <StatTableSection key={section.id} section={section} />
                     ) : (
-                      <DocSection key={section.id} section={section} headingLevel={2} />
+                      <DocSection key={section.id} section={section} headingLevel={["what-each-stat-does", "stats-in-a-real-fight"].includes(section.id) ? 2 : 3} />
                     ),
                   )}
                   {(content.faq ?? []).map((entry) => (
@@ -136,12 +130,6 @@ export default function StandStatsPage({ content }: NativeRouteProps) {
                       <p><Prose text={entry.answer} /></p>
                     </div>
                   ))}
-                  <p className="doc-checked">
-                    Reading this beside the rankings helps: the <a href="/tier-list/">stand tier list</a> judges
-                    the same stands on damage, utility and survivability, the{" "}
-                    <a href="/">codes table</a> has the free Arrows and Rokas to roll for them, and{" "}
-                    <a href="/updates/">the updates page</a> explains what each patch changed in these numbers.
-                  </p>
                 </div>
               </div>
             ) : (
@@ -150,7 +138,7 @@ export default function StandStatsPage({ content }: NativeRouteProps) {
                   section.id === "stat-table" ? (
                     <StatTableSection key={section.id} section={section} />
                   ) : (
-                    <DocSection key={section.id} section={section} headingLevel={2} />
+                    <DocSection key={section.id} section={section} headingLevel={["what-each-stat-does", "stats-in-a-real-fight"].includes(section.id) ? 2 : 3} />
                   ),
                 )}
                 {(content.faq ?? []).map((entry) => (
@@ -159,12 +147,6 @@ export default function StandStatsPage({ content }: NativeRouteProps) {
                     <p><Prose text={entry.answer} /></p>
                   </div>
                 ))}
-                <p className="doc-checked">
-                  Reading this beside the rankings helps: the <a href="/tier-list/">stand tier list</a> judges
-                  the same stands on damage, utility and survivability, the{" "}
-                  <a href="/">codes table</a> has the free Arrows and Rokas to roll for them, and{" "}
-                  <a href="/updates/">the updates page</a> explains what each patch changed in these numbers.
-                </p>
               </>
             )}
           </article>

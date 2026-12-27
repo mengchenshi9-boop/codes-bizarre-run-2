@@ -2,7 +2,7 @@
   "title": "A Bizarre Run Stand Stats — What Each Stat Means",
   "description": "Every stand's damage, speed, cooldown and durability explained, plus which stats matter most for PvE grinding and PvP in A Bizarre Run.",
   "h1": "A Bizarre Run Stand Stats, Explained",
-  "heroText": "Four numbers sit behind every stand in A Bizarre Run: damage, speed, cooldown and durability. This a bizarre run stand stats guide explains what each one actually does in a fight, rates all twelve stands in the current dataset on all four numbers, and tells you which stats to weight when you're grinding story content versus fighting other players. If you'd rather start from the rankings, the tier list puts the same stands in order from S to C, and the [stands guide](/stands/) covers every stand's rarity and how to get it.",
+  "heroText": "Favor damage for one clean hit and a shorter cooldown if a second can land. [Check reward codes](/).",
   "ctas": [
     {
       "label": "Get free Arrows and Rokas",
@@ -17,8 +17,8 @@
   "sections": [
     {
       "id": "what-each-stat-does",
-      "title": "What each stat actually does",
-      "body": "The four stats answer four different questions about a stand, and reading them together is what tells you how it plays.",
+      "title": "Damage or cooldown? Check whether a second hit can land",
+      "body": "Watch what happens just after your first hit. If the target gets away while your move is still unavailable, a shorter cooldown could give you another chance. If the move is already ready and you swing at empty space, look at distance and attack speed before changing stands.\n\nRead the A Bizarre Run stand stats below with one specific move in mind. Count a hit when the attack connects, not when its icon lights up. For a barrage, count the whole use once so that a flurry of punches doesn’t look like several chances to reuse the move.",
       "table": {
         "caption": "The four stats and what each one decides",
         "columns": [
@@ -54,11 +54,73 @@
       }
     },
     {
-      "id": "stat-table",
-      "title": "Every stand, all four stats",
-      "body": "Ratings are drawn from the same tested dataset behind the tier list — each stand played to full potential and re-checked after balance patches. Read a row left to right to see a stand's shape at a glance: strong stats, weak stats, and what that costs you. To find out how rare each one is and which item rolls it, see the [a bizarre run stands](/stands/) guide.",
+      "id": "pve-vs-pvp",
+      "title": "Which part of the fight costs you time?",
+      "body": "In story mode, watch the last enemy in a group. If it survives your opening attack with a sliver of health, more damage might save a whole attack. If the group already falls in one use, watch the start of the next wave instead. Do you arrive before your move comes back?\n\nIn PvP, an opponent can bait a swing and step back. Watch where they are when your attack would connect. A fast attack may catch them during a brief opening even if you have to wait longer to use it again.",
       "table": {
-        "caption": "All twelve stands, rated on the four stats in the tested dataset",
+        "columns": [
+          "Mode",
+          "What to watch"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Grinding",
+              "If you wait between groups, prioritize cooldown. If you wait for enemies to appear, a faster reset may save nothing."
+            ]
+          },
+          {
+            "cells": [
+              "Boss fights",
+              "Check whether you can safely stay close. Durability may buy you more attacks than a stronger opener."
+            ]
+          },
+          {
+            "cells": [
+              "PvP",
+              "Watch the counterattack. If you lose the trade before you can swing again, compare speed and durability."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "archetype-weighting",
+      "title": "Where to look when a follow-up misses",
+      "body": "Try the same approach from the same distance before you change your setup. A melee stand starting beside a target and a ranged stand firing across the room face different problems. Moving closer on your second attempt changes the comparison.",
+      "table": {
+        "columns": [
+          "Situation",
+          "Check before switching"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Close combat",
+              "With Silver Chariot, watch for a counter after a miss. Fast attacks won’t protect a fragile stand during a bad trade."
+            ]
+          },
+          {
+            "cells": [
+              "Ranged attacks",
+              "Distinguish lingering damage from a fresh attack. A later damage tick doesn’t tell you when the move became available."
+            ]
+          },
+          {
+            "cells": [
+              "Time stop",
+              "Watch how much of the opening you spend moving into reach. Starting closer could leave time for another attack without changing cooldown."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "stat-table",
+      "title": "What the ratings are based on",
+      "body": "These are editorial comparisons of twelve stands by the way their abilities work. Damage describes the payoff from connecting, speed describes how quickly you can attack, and cooldown describes the wait before reuse. Read durability as room to recover from mistakes. For example, healing and surviving a heavy blow can both keep you fighting, but only if you survive long enough to heal.\n\nThe table doesn’t include a test log, move timings, damage totals or a verified game version. It can’t establish that every stand was tested under identical conditions or checked again after a patch. “Very high” is a relative label, not a multiplier. Two stands with that label needn’t deal equal damage.",
+      "table": {
+        "caption": "All twelve stands: relative ratings, not measured values",
         "columns": [
           "Stand",
           "Damage",
@@ -179,147 +241,104 @@
       }
     },
     {
-      "id": "stats-in-a-real-fight",
-      "title": "What each stat means in a real fight, with one example per stat",
-      "body": "A definition tells you what a stat tracks; a fight tells you what it buys. Here is each of the four stats with one stand from the table above doing the work.",
-      "items": [
-        {
-          "title": "Damage: Star Platinum: The World ends exchanges early",
-          "body": "Very high damage on high speed means its fights are over before the opponent's plan starts. Purple Haze plays the same card at range: very high damage-over-time clears a pack whether or not it lives to see the end of it."
-        },
-        {
-          "title": "Speed: Silver Chariot never lets the fight start",
-          "body": "Very high speed on the frailest body in the table (very low durability) means it lands the first hit, the second and the third — the fight it wins is the one the other stand never gets to begin."
-        },
-        {
-          "title": "Cooldown: Star Platinum: The World vs King Crimson",
-          "body": "A short cooldown keeps the time stop nearly always up; King Crimson's long one means every time erase has to be timed, which is exactly where a good opponent gets their window."
-        },
-        {
-          "title": "Durability: Cream and Crazy Diamond turn mistakes into recoveries",
-          "body": "Very high durability — Cream on raw bulk behind its void form, Crazy Diamond on self-healing that wins trades it was losing — turns a misread into a recovered position instead of a loss."
-        }
-      ]
-    },
-    {
-      "id": "pve-vs-pvp",
-      "title": "Which stats to weight: PvE grinding vs PvP",
-      "body": "The same four stats don't carry equal weight in both halves of the game, and the table above shows why.",
-      "items": [
-        {
-          "title": "For PvE grinding, weight damage and cooldown",
-          "body": "Story content is a volume game: the faster each fight ends, the faster you grind, so damage is the stat that pays every minute. Cooldown matters next, because a short wait between specials keeps clear speed steady across long sessions. Silver Chariot's speed is wasted on mobs that die in a few hits, while Purple Haze's very high damage-over-time clears packs regardless of its weak durability — story enemies rarely live long enough to punish it."
-        },
-        {
-          "title": "For PvP, weight cooldown and durability",
-          "body": "Players punish mistakes, so the stats that decide fights shift. Cooldown becomes the deciding axis — King Crimson's long wait between time erases gives good opponents a window, which is why burst damage alone doesn't make it effortless there. Durability decides how many misreads you survive: Cream and Gold Experience Requiem are hard to kill for exactly this reason, and Crazy Diamond's self-healing turns traded damage in its favour. Speed is the swing stat — Silver Chariot's very high speed makes it a genuine PvP menace despite the frailest body in the game."
-        },
-        {
-          "title": "The one-stat shortcut",
-          "body": "If you only check one stat before rolling: damage for grinding, cooldown for PvP. A stand weak in your mode's priority stat will fight the whole game uphill, whatever its other ratings say."
-        }
-      ],
-      "table": {
-        "caption": "What to weight first, mode by mode",
-        "columns": [
-          "Mode",
-          "Weight first",
-          "Why"
-        ],
-        "rows": [
-          {
-            "cells": [
-              "PvE grinding",
-              "Damage, then cooldown",
-              "Story content is a volume game — damage pays every minute and a short wait between specials keeps clear speed steady"
-            ]
-          },
-          {
-            "cells": [
-              "PvP",
-              "Cooldown, then durability",
-              "Players punish mistakes — a long cooldown gives them the window and durability decides how many misreads you survive"
-            ]
-          },
-          {
-            "cells": [
-              "Either mode",
-              "Speed",
-              "The swing stat: Silver Chariot's very high speed is a genuine PvP menace despite the frailest body in the game"
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "archetype-weighting",
-      "title": "Stat weighting by stand archetype (melee, ranged, time-stop)",
-      "body": "The same four stats don't matter equally to every stand — weight them by what the stand is for. Three archetypes cover the current dataset:",
-      "items": [
-        {
-          "title": "Melee brawlers — weight speed and durability",
-          "body": "Star Platinum, Star Platinum: The World, Crazy Diamond and Silver Chariot all live inside the opponent's range. Speed decides who starts each exchange and durability decides who survives losing one; damage is welcome, but these stands usually carry enough of it."
-        },
-        {
-          "title": "Ranged and zoning stands — weight cooldown and damage",
-          "body": "Hierophant Green, Magician's Red, Killer Queen and Purple Haze control space from outside melee range, so their specials are the whole kit: a short cooldown keeps the pressure on and damage decides whether the zone actually kills. Durability is the stat they can afford to be weak in — if enemies reach them, the fight has already gone wrong."
-        },
-        {
-          "title": "Time-stop and burst stands — weight cooldown first",
-          "body": "The World, Star Platinum: The World and King Crimson revolve around one decisive window. Cooldown decides how often that window opens; damage decides whether the combo inside it ends the fight. King Crimson shows the cost of getting the balance wrong: very high damage on a long cooldown gives sharp opponents a beat to punish between stops."
-        }
-      ],
-      "table": {
-        "caption": "The three archetypes, what to weight first, and who sits in each",
-        "columns": [
-          "Archetype",
-          "Weight first",
-          "Stands"
-        ],
-        "rows": [
-          {
-            "cells": [
-              "Melee brawlers",
-              "Speed and durability",
-              "Star Platinum, Star Platinum: The World, Crazy Diamond, Silver Chariot"
-            ]
-          },
-          {
-            "cells": [
-              "Ranged and zoning",
-              "Cooldown and damage",
-              "Hierophant Green, Magician's Red, Killer Queen, Purple Haze"
-            ]
-          },
-          {
-            "cells": [
-              "Time-stop and burst",
-              "Cooldown first",
-              "The World, Star Platinum: The World, King Crimson"
-            ]
-          }
-        ]
-      }
-    },
-    {
       "id": "balance-patch-history",
-      "title": "How recent balance patches moved these stats",
-      "body": "Raw stat values shift with every balance pass — a rating that read very high in one patch can come back merely high in the next — but a stand's shape, what it is strong at and what it pays for that strength, holds between patches.\n\nThat is why the table above rates the four stats instead of printing raw values: the shape is the part a patch rarely moves.\n\nThe tier list is re-checked after every patch on the same dataset.\n\nWhen a pass does shift a number, [the updates page](/updates/) records what changed and which codes it brought — check it before trusting an older guide's numbers."
+      "title": "How to check a rating after an update",
+      "body": "Use the [update history](/updates/) to look for a change to the move you rely on. A new code or a recent date on a code report tells you nothing about the length of a cooldown. If you can’t find a relevant change, the current timing is still an open question.\n\nFor a repeatable check, pick one enemy and one starting spot. Keep your upgrades and buffs the same. Use the move, watch for the ready signal and try again immediately. Note whether the target stayed in reach until contact. If it moved, repeat against a stationary target to separate a timing problem from a positioning problem.",
+      "table": {
+        "columns": [
+          "Observation",
+          "What you can conclude"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Still waiting when the target leaves",
+              "The wait rules out a repeat in this opening. You don’t yet know how much shorter it would need to be."
+            ]
+          },
+          {
+            "cells": [
+              "Ready before the target leaves",
+              "You can start again. Check the impact before counting another hit."
+            ]
+          },
+          {
+            "cells": [
+              "Second hit connects",
+              "A repeat fits under those conditions. A different opponent could close the opening sooner."
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "stats-and-tier-list",
-      "title": "Reading stats and the tier list together",
-      "body": "The [stand tier list](/tier-list/) ranks all twelve stands from S to C on the same tested dataset as the stat table above, so the two never disagree: the tier list tells you where a stand lands, the stat line tells you why. Read together, the rankings become actionable — a lower-tier stand with one very high stat can still be the right pick for the mode that weights that stat, like Killer Queen, whose low damage keeps it out of the top tiers while its short cooldown makes it a genuine PvP pick.\n\nAnd when a tier list and a stat table come from different datasets, that is the sign to trust neither; ours come from the same rows."
+      "title": "When to use the tier list",
+      "body": "The [stand tier list](/tier-list/) gives an overall ranking from S to C. Use it to narrow your choices, then compare the columns that matter for your encounter. Adding up labels would give durability just as much weight in an untouched clear as in a close trade."
+    },
+    {
+      "id": "stats-in-a-real-fight",
+      "title": "One fight, two possible outcomes",
+      "body": "Compare Star Platinum: The World’s time stop with King Crimson’s time erase. To see what a shorter wait could buy, count the attacks you land during one opening. Count the strike you set up with the ability, not the act of stopping or erasing time.\n\nStart both attempts with one landed strike against a target that survives. Suppose Star Platinum: The World can begin another attack before the target escapes, while King Crimson must wait too long to repeat. Allow no other moves. These are inputs to the example, not measured timings. Change just one thing: when the target escapes relative to the second strike.",
+      "table": {
+        "columns": [
+          "Assumption",
+          "Star Platinum: The World",
+          "King Crimson"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "A. Contact before escape",
+              "Ready → contact → escape. First hit plus follow-up: 1 + 1 = 2 hits.",
+              "Escape before reuse. First hit only: 1 + 0 = 1 hit."
+            ]
+          },
+          {
+            "cells": [
+              "B. Escape before contact",
+              "Ready → escape → miss. First hit only: 1 + 0 = 1 hit.",
+              "Escape before reuse. First hit only: 1 + 0 = 1 hit."
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "codes-and-stands",
-      "title": "How codes connect to stands",
-      "body": "Stands come from Arrows: use one, take the roll, keep the result or move on. Rokas reset your stand so you can roll again — which is how you move from a poor pull to a stand whose stat line you actually want.\n\nBoth items come from code rewards: the codes we verify hand out Arrows and Rokas directly, and nothing else you need for rolling.\n\nOne thing we deliberately don't claim: no code on our verified list grants a direct stat boost to your stand, so any page telling you otherwise is making it up. Stat lines are fixed per stand — play unlocks more of the line you rolled, but the line itself never moves, and the only lever codes give you is more rolls. Not redeemed one yet? [How to redeem codes in A Bizarre Run](/how-to-redeem-codes/) walks the whole flow, with a fix for every failed redeem."
+      "title": "Check the result before spending an Arrow",
+      "body": "In A, the shorter wait buys one extra hit. In B, both attempts end with one. If you see B in your fights, compare the damage you can deliver on that first strike. The hit count alone can’t name a winner: two light hits could still do less damage than one heavy hit.\n\nBefore you reset with a Roka, check the [stands guide](/stands/) for rarity and how to get the stand you want. An Arrow gives you a roll, not a guarantee of the stand in the example.",
+      "table": {
+        "columns": [
+          "Step",
+          "What to check"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "1. Choose a reward",
+              "Look for an Arrow if you need a roll. Cash and a reset serve different purposes."
+            ]
+          },
+          {
+            "cells": [
+              "2. Search by code",
+              "Enter UPDATE4 in the search field. Replace it with 400KLIKES to compare the rewards."
+            ]
+          },
+          {
+            "cells": [
+              "3. Compare reports",
+              "Read each source’s verdict alongside its date. A source that leaves a code out hasn’t necessarily marked it expired."
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "next-steps",
-      "title": "Next steps",
-      "body": "Ready to roll for a stand with the stat line you want? The [codes list on the homepage](/) is where the free Arrows and Rokas come from — each code carries its own sources, conflict notes and check date. Once you've pulled something, see where it lands with the reasons behind every ranking on the [stand tier list](/tier-list/), which uses the same dataset as the stat table above. When a balance pass shifts a number, [the updates page](/updates/) records what changed and which codes it brought."
+      "title": "Check the code against dated reports",
+      "body": "[Open the home code board](/) and try UPDATE4. The board lists 2,000 cash. [Pro Game Guides](https://progameguides.com/roblox/a-bizarre-run-codes/) and [Bloxdaily](https://bloxdaily.com/a-bizarre-run/) marked it working on December 8, 2026. [RoCodes](https://rocodes.gg/codes/a-bizarre-run) reported the same on December 9.\n\nAgreement tells you what those sources reported on those dates. Only redemption in the game can tell you whether the code still works for your account. If the game rejects it, follow the [redemption steps](/how-to-redeem-codes/) to check for a copying error."
     }
   ],
   "faq": []
