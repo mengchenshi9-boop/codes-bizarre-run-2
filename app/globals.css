@@ -455,12 +455,12 @@
 .doc, .contact-aside { --space-section: 2.7rem; }
 .doc-section + .doc-section { margin-top: var(--space-section); }
 .doc-section { margin-top: 2.25rem; }
-.doc-list { padding-left: 1.25rem; }
-.doc-list li { margin-top: 0.5rem; }
-.doc-list .doc-item-title { display: block; margin-bottom: 0.15rem; }
+:is(.doc-list, .doc-steps) { padding-left: 1.25rem; }
+:is(.doc-list, .doc-steps) li { margin-top: 0.5rem; }
+:is(.doc-list, .doc-steps) .doc-item-title { display: block; margin-bottom: 0.15rem; }
 /* a list whose items each open with a bold phrase: the phrase takes its own
    column beside the body (like the term list), so each item scans as a row */
-.doc-list li:has(> .doc-item-title) {
+:is(.doc-list, .doc-steps) li:has(> .doc-item-title) {
   display: grid;
   grid-template-columns: minmax(10rem, 13rem) 1fr;
   align-items: start;
@@ -469,22 +469,22 @@
   padding: 0.85rem 0;
   border-top: 1px solid #3a2a31;
 }
-.doc-list li:has(> .doc-item-title):first-child { border-top: 0; padding-top: 0.35rem; }
-.doc-list li:has(> .doc-item-title) .doc-item-title { margin-bottom: 0; }
+:is(.doc-list, .doc-steps) li:has(> .doc-item-title):first-child { border-top: 0; padding-top: 0.35rem; }
+:is(.doc-list, .doc-steps) li:has(> .doc-item-title) .doc-item-title { margin-bottom: 0; }
 /* an ordered list keeps its step numbers, which a grid item loses with its marker */
-ol.doc-list { counter-reset: doc-step; }
-ol.doc-list > li { counter-increment: doc-step; }
-ol.doc-list .doc-item-title::before { content: counter(doc-step) ". "; color: var(--accent, inherit); }
-.doc-list li:has(> .doc-item-title) p { margin: 0; max-width: var(--measure); color: var(--text-dim); }
-.doc-list li:has(> .doc-item-title) p + p { margin-top: 0.45rem; }
+ol:is(.doc-list, .doc-steps) { counter-reset: doc-step; }
+ol:is(.doc-list, .doc-steps) > li { counter-increment: doc-step; }
+ol:is(.doc-list, .doc-steps) .doc-item-title::before { content: counter(doc-step) ". "; color: var(--accent, inherit); }
+:is(.doc-list, .doc-steps) li:has(> .doc-item-title) p { margin: 0; max-width: var(--measure); color: var(--text-dim); }
+:is(.doc-list, .doc-steps) li:has(> .doc-item-title) p + p { margin-top: 0.45rem; }
 /* where the copy splits an item into a lead above its detail, the lead reads
    at full text colour so the item scans lead first without losing the detail */
-.doc-list li:has(> .doc-item-title):has(p + p) p:first-of-type { color: var(--text); }
+:is(.doc-list, .doc-steps) li:has(> .doc-item-title):has(p + p) p:first-of-type { color: var(--text); }
 /* below the 1200px loop width the two-track row puts a two-line title beside
    a nine-line body and strands most of the title track: the title leads above
    the body instead, so the item reads as one column of content */
 @media (max-width: 74.9375rem) {
-  .doc-list li:has(> .doc-item-title) { grid-template-columns: 1fr; gap: 0.15rem; }
+  :is(.doc-list, .doc-steps) li:has(> .doc-item-title) { grid-template-columns: 1fr; gap: 0.15rem; }
 }
 /* term/description list (sections[?] listStyle "terms"): each item is a
    bold term in its own column beside a short description, so long items

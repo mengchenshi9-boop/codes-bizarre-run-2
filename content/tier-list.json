@@ -202,6 +202,7 @@
     },
     {
       "id": "best-for-grinding",
+      "listStyle": "terms",
       "title": "Best stands for grinding story mode",
       "body": "Story mode rewards the opposite of PvP: area damage that clears waves quickly and sustain that removes downtime between fights. Speed of clear, not control, is the axis. The PvP ranking and this one disagree on purpose: an A Bizarre Run stand tier list for story mode weights wave-clear and sustain, not control.",
       "items": [
