@@ -110,14 +110,14 @@ export function DocSection({ section, headingLevel }: { section: PageSection; he
         )
       ) : null}
       {section.steps?.length ? (
-        <ol className="doc-list">
+        <ol className="doc-steps">
           {section.steps.map((step, index) =>
             typeof step === "string" ? (
               <li key={index}><Prose text={step} /></li>
             ) : (
               <li key={index}>
                 <strong className="doc-item-title">{step.title}</strong>
-                <BodyParagraphs text={step.body} />
+                <div className="doc-item-body"><BodyParagraphs text={step.body} /></div>
               </li>
             ),
           )}
