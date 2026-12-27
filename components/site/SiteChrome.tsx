@@ -10,7 +10,7 @@ import { uiStringsFor } from "@/lib/ui-strings";
  * aria-current from usePathname, a menu drawer on a phone. SiteEvents rides
  * here (it renders nothing) so every page that shows the header reports
  * page_view and export presses to the site's own record. */
-export function SiteHeader({ config, currentPath }: { config: SiteConfig; currentPath?: string }) {
+export function SiteHeader({ config, currentPath }: { config: Pick<SiteConfig, "language" | "brandName" | "brandLogo" | "nav">; currentPath?: string }) {
   const pathname = currentPath ?? usePathname();
   const strings = uiStringsFor(config.language);
   const [open, setOpen] = useState(false);
@@ -76,7 +76,7 @@ export function SiteHeader({ config, currentPath }: { config: SiteConfig; curren
 }
 
 /** The site's shared footer: config.footerGroups, the smallprint, the note. */
-export function SiteFooter({ config }: { config: SiteConfig }) {
+export function SiteFooter({ config }: { config: Pick<SiteConfig, "language" | "footerGroups" | "footerNote" | "nav"> }) {
   const strings = uiStringsFor(config.language);
   const groups =
     config.footerGroups && config.footerGroups.length
