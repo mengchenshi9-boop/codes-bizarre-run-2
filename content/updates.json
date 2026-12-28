@@ -98,6 +98,7 @@
     },
     {
       "id": "how-verified",
+      "listStyle": "terms",
       "title": "How update notes are verified",
       "body": "Every entry in this log is checked against named public sources before it's written down — no forum rumours, no secondhand screenshots. Each source is dated with the day we observed it, so you can judge freshness for yourself instead of trusting an undated list. Each of the A Bizarre Run updates above carries its own observation date for that reason: an entry checked on the day of the patch is worth more than one rebuilt from memory a week later.",
       "items": [
