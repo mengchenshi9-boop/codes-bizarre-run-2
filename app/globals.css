@@ -174,8 +174,8 @@
 .doc h3 {
   font-family: var(--font-head);
   font-size: 1.1rem;
-  margin-top: 1.75rem;
 }
+.doc h3:where(:not(.doc-item-title)) { margin-top: 1.75rem; }
 .doc p, .doc li { line-height: 1.65; }
 /* Reading measure: past ~90 characters a line the eye loses the next
    line's start, so body copy caps at a 45-90 character measure even when

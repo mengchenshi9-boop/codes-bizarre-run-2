@@ -73,6 +73,7 @@ function SectionTable({ table }: SectionTableProps) {
  * paragraphs, then its list or table. */
 export function DocSection({ section, headingLevel }: { section: PageSection; headingLevel: 2 | 3 }) {
   const Heading = headingLevel === 2 ? "h2" : "h3";
+  const StepHeading = headingLevel === 2 ? "h3" : "h4";
   const paragraphs = (section.body ?? "").split(/\n\n+/).filter(Boolean);
   return (
     <section id={section.id} className="doc-section" aria-labelledby={`section-${section.id}`}>
@@ -116,7 +117,11 @@ export function DocSection({ section, headingLevel }: { section: PageSection; he
               <li key={index}><Prose text={step} /></li>
             ) : (
               <li key={index}>
-                <strong className="doc-item-title">{step.title}</strong>
+                {step.body?.includes("\n\n") ? (
+                  <StepHeading className="doc-item-title">{step.title}</StepHeading>
+                ) : (
+                  <strong className="doc-item-title">{step.title}</strong>
+                )}
                 <div className="doc-item-body"><BodyParagraphs text={step.body} /></div>
               </li>
             ),
