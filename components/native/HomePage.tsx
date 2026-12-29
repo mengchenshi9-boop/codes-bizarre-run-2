@@ -1,6 +1,6 @@
 import { siteConfig } from "@/lib/site-config";
 import type { NativeRouteProps } from "./registry";
-import CodesExplorer from "./CodesExplorer";
+import CodesExplorer, { CodeExample } from "./CodesExplorer";
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import { DocSection, sectionAnchorId, Prose } from "@/components/site/DocParts";
 import { uiStringsFor } from "@/lib/ui-strings";
@@ -18,19 +18,16 @@ export default function HomePage({ content }: NativeRouteProps) {
       <main id="main" tabIndex={-1}>
         <div className="wrap section hero">
           <h1 className="page-title">{content.h1}</h1>
-          <div className="cta-row">
-            {(content.ctas ?? []).filter((cta) => cta.primary).map((cta) => (
-              <a key={cta.href} className="btn-primary" href={cta.href}>
-                {cta.label}
-              </a>
-            ))}
-          </div>
+          <p className="hero-lede"><Prose text={content.heroText} /></p>
           <div className="hero-tool" id="active-codes">
             <CodesExplorer language={siteConfig.language} />
           </div>
-          {/* the lede summarises the board, so it sits below it: the first
-              screen leads with the h1, the start button and the tool itself */}
-          <p className="hero-lede"><Prose text={content.heroText} /></p>
+          <div className="prose-col doc">
+            {sections.slice(0, 2).map((section) => (
+              <DocSection key={section.id} section={{ ...section, id: sectionAnchorId(section.id) }} headingLevel={2} />
+            ))}
+            <CodeExample />
+          </div>
           {content.ctas?.some((cta) => !cta.primary) ? (
             <div className="cta-row">
               {content.ctas.filter((cta) => !cta.primary).map((cta) => (
@@ -52,7 +49,7 @@ export default function HomePage({ content }: NativeRouteProps) {
           ) : null}
         </div>
         <div className="wrap section prose-col doc">
-          {sections.map((section) => (
+          {sections.slice(2).map((section) => (
             <DocSection
               key={section.id}
               section={{ ...section, id: sectionAnchorId(section.id) }}

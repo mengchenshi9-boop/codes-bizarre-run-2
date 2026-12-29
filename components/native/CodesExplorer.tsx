@@ -46,6 +46,16 @@ export default function CodesExplorer({ language }: { language: string }) {
     track("task_start", { entry: "search", results, attempt_id: attemptFor() });
   }
 
+  useEffect(() => {
+    function showExample() {
+      setStatus("all");
+      setQuery(example.code);
+      document.getElementById("explorer-search")?.focus();
+    }
+    window.addEventListener("show-code-example", showExample);
+    return () => window.removeEventListener("show-code-example", showExample);
+  }, []);
+
   const rows = useMemo(() => {
     const q = query.trim().toLowerCase();
     return CODES.filter((row) => {
@@ -258,5 +268,26 @@ export default function CodesExplorer({ language }: { language: string }) {
       </div>
       </div>
     </section>
+  );
+}
+
+const example = CODES.find(row => row.code === "SORRYFORDATA")!;
+
+export function CodeExample() {
+  return (
+    <>
+      <div className="ss-scroll">
+        <table>
+          <caption>{example.code}: {example.status}</caption>
+          <thead><tr><th>Source</th><th>Report</th><th>Date read</th></tr></thead>
+          <tbody>
+            {example.claims.map(({source, claim, checked}) => (
+              <tr key={source}><th scope="row">{source}</th><td>{claim}</td><td>{formatDate(checked)}</td></tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p><a href="#explorer-search" onClick={() => window.dispatchEvent(new Event("show-code-example"))}>Try {example.code} on the board</a></p>
+    </>
   );
 }

@@ -64,6 +64,8 @@
   border: 1px solid #7a5f6b;
   border-radius: var(--radius-card);
   padding: 1.25rem;
+}
+.board:not(#codes-explorer) {
   box-shadow: 0 20px 48px rgba(0, 0, 0, 0.45);
 }
 .chip {

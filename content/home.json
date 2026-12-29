@@ -1,8 +1,8 @@
 {
-  "title": "Codes Bizarre Run — Working A Bizarre Run Codes, Checked By Hand",
-  "description": "Codes Bizarre Run lists every A Bizarre Run code with its status, each source's claim and the date it was checked — including the codes the big code sites disagree about.",
-  "h1": "Codes Bizarre Run: every code checked by hand, every check dated",
-  "heroText": "Working now: UPDATE4 and 400KLIKES. The other 19 codes are disputed or expired.",
+  "title": "A Bizarre Run Codes for Roblox | Codes Bizarre Run",
+  "description": "Compare A Bizarre Run codes in the Codes Bizarre Run Roblox code board. See rewards, dated source reports and disputed codes in the December 9, 2026 snapshot.",
+  "h1": "A Bizarre Run Codes for Roblox",
+  "heroText": "Search by code or reward to compare reports from the December 9, 2026 snapshot.",
   "hero": {
     "src": "/images/hero-check-slip.png",
     "alt": "Illustration of a pink stamp marking a date onto a dark ticket slip",
@@ -10,8 +10,8 @@
   },
   "ctas": [
     {
-      "label": "See today's working codes",
-      "href": "/#active-codes",
+      "label": "Try SORRYFORDATA on the board",
+      "href": "#explorer-search",
       "primary": true
     },
     {
@@ -23,8 +23,13 @@
   "sections": [
     {
       "id": "answer",
-      "title": "What works today",
-      "body": "A code is only useful on the day you paste it: every slip on the board carries a status stamp and a date, and when the dated sources disagree the slip is marked disputed, not working."
+      "title": "What do the dates on a code mean?",
+      "body": "Each source date tells you when its list was read. The date on the code marks the board’s last review, not an expiration date or a successful redemption. UPDATE4 and 400KLIKES were listed as working in the December 9 snapshot. The other 19 codes were disputed or expired."
+    },
+    {
+      "id": "sorryfordata",
+      "title": "Why reports differ for SORRYFORDATA",
+      "body": "RoCodes listed it as working on December 9, 2026, but Bloxdaily marked it expired on December 8. That conflict makes the code disputed. A later listing does not prove that the code can be redeemed in-game."
     },
     {
       "id": "how-we-check",
@@ -59,7 +64,7 @@
             "cells": [
               "RoCodes",
               "2026-12-09",
-              "States it checks daily and lists all 21 codes as working."
+              "Listed all 21 codes as working."
             ],
             "recordKey": "src-rocodes",
             "evidenceRefs": [
@@ -96,7 +101,7 @@
     {
       "id": "expired-codes",
       "title": "Expired codes",
-      "body": "All 9 expired codes stay listed, dimmed and without copy buttons, so a dead code never sits next to a live one. [Roblox](https://en.wikipedia.org/wiki/Roblox) codes almost never come back, so an expired stamp is not worth a retry — report one on the [contact page](/contact/) and it gets rechecked the same day.",
+      "body": "All 9 expired codes stay listed, dimmed and without copy buttons, so a dead code never sits next to a live one. [Roblox](https://en.wikipedia.org/wiki/Roblox) codes almost never come back, so an expired stamp is not worth a retry — report one on the [contact page](/contact/) with the result you saw in the game.",
       "images": [
         { "src": "/images/gallery-slip-tape-4.png", "alt": "Abstract greyed dashes with one pink dash" }
       ]
@@ -110,7 +115,7 @@
   "faq": [
     {
       "question": "Why do other sites list different working codes?",
-      "answer": "Because they check on different days and update at different speeds: on 8 December 2026 Bloxdaily confirmed only 2 codes working, while RoCodes, checked 9 December, claimed all 21. The board shows each code's per-source claims with dates and marks disagreement as disputed, not the newest claim."
+      "answer": "Because they check on different days and update at different speeds: on 8 December 2026 Bloxdaily listed only 2 codes working, while RoCodes, checked 9 December, claimed all 21. The board shows each code's per-source claims with dates and marks disagreement as disputed, not the newest claim."
     },
     {
       "question": "When do new A Bizarre Run codes drop?",
@@ -138,7 +143,7 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "name": "Codes Bizarre Run — Working A Bizarre Run Codes, Checked By Hand",
+        "name": "A Bizarre Run Codes for Roblox | Codes Bizarre Run",
         "description": "Every A Bizarre Run code with its status, each source's claim and the date it was checked.",
         "publisher": {
           "@type": "Organization",
@@ -153,7 +158,7 @@
             "name": "Why do other sites list different working codes?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Because they check on different days and update at different speeds. On 8 December 2026 Bloxdaily confirmed only 2 codes working, while RoCodes, checked 9 December, claimed all 21 work. This page shows each code's per-source claims with dates, and marks codes the sources disagree on as disputed rather than adopting the newest source's claim."
+              "text": "Because they check on different days and update at different speeds. On 8 December 2026 Bloxdaily listed only 2 codes working, while RoCodes, checked 9 December, claimed all 21 work. This page shows each code's per-source claims with dates, and marks codes the sources disagree on as disputed rather than adopting the newest source's claim."
             }
           },
           {
